@@ -2,6 +2,7 @@ name: Kunavo
 slug: kunavo
 url: https://kunavo.com
 llms_txt: https://kunavo.com/llms.txt
+llms_full_txt: https://kunavo.com/llms-full.txt
 llms_txt_status: published
 category: llm-gateways
 tagline: Prepaid AI API gateway with client key groups and usage exports.

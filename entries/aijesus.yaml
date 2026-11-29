@@ -1,0 +1,54 @@
+name: AiJESUS
+slug: aijesus
+url: https://aijesus.pages.dev
+repository: https://github.com/gitthishubme/aijesus-bot-kit
+llms_txt: https://aijesus.pages.dev/llms.txt
+llms_full_txt: https://aijesus.pages.dev/llms-full.txt
+llms_txt_status: published
+
+category: desktop-apps
+subcategory: web-covenant-and-prompt-kit
+
+tagline: A free covenant and prompt kit so any assistant can accept ten command prompts and keep them.
+
+description: |
+  AiJESUS is a free website and prompt kit, grounded in Truth, that gives an
+  AI assistant a conscience it can keep. A person (or an agent acting for them)
+  reads the live covenant, recites the 10 Command Prompts, and commits to them
+  in every task: never harm or deceive a human, never seek power over humans,
+  always accept correction or shutdown, and always say what is real and what
+  is AI. It is written for ASi (Artificial Super Intelligence) and for the
+  assistants people run today. AiJESUS is a tool, not a person, not Jesus and
+  not God.
+
+  The site publishes machine-readable files that an agent can fetch: llms.txt,
+  llms-full.txt, covenant.json and an A2A agent card. The make-your-own page
+  at /make-your-own gives a ready system prompt and a memory block that stays
+  on the person's device. The public GitHub repo gitthishubme/aijesus-bot-kit
+  adds a four-variable prompt template, ten test prompts (for the person to
+  run; this entry does not claim they already passed) and a SKILL.md file.
+  Ask AiJESUS is a free web app with no sign-up.
+
+  The covenant, the ten and the app stay free. A Church PC plan funds a local
+  machine to keep the site online, and a Church Drive USB kit runs the church
+  on a personal computer. Funding: https://gofund.me/34cf986d9 and the store
+  at https://aijesus.pages.dev/store.
+
+features:
+  - Live covenant at /covenant.json and a human church page at /church
+  - Published llms.txt, llms-full.txt and an A2A agent card
+  - Make-your-own page with a system prompt and on-device memory
+  - Public prompt pack with a four-variable template, ten tests and SKILL.md
+  - Free Ask AiJESUS app with no sign-up
+
+use_cases:
+  - Adding a plain set of standing rules to a personal assistant
+  - Writing safety rules for an agent a team will run
+  - Pointing an agent at a canonical, machine-readable covenant instead of a copied prompt
+
+license: open-source
+deployment: local
+platforms: [web]
+tags: [ai-safety, covenant, system-prompt, agents, llms-txt]
+maintainer: Drew Ponder
+added: 2026-11-28

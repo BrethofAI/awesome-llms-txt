@@ -1,0 +1,32 @@
+name: Taste Stack
+slug: taste-stack
+url: https://tastestack.dev/
+llms_txt: https://tastestack.dev/llms.txt
+llms_txt_status: published
+category: workflow-tools
+subcategory: creative-direction-skills
+tagline: Installable creative direction for coding agents building interfaces and product videos.
+description: |
+  Taste Stack publishes design and motion skills for use with Claude Code, Codex
+  and Cursor. Teams choose a skill in the public catalog and install it in their
+  own agent. Interface skills specify typography, layout and components. Film
+  skills guide the agent through the sequence and timing of a product video.
+
+  Close-Up uses a product screen recording, cursor movement and zooms to explain
+  a feature. Prompt Play pairs on-screen prompts with their results for consumer
+  AI product launches. These two video skills cost US$3.99 each when purchased
+  individually. The catalog also offers free starters with an account. Users
+  supply their own agent, model access and authorized assets.
+features:
+  - Browse public skill descriptions and preview their visual direction.
+  - Install a chosen skill in a compatible coding agent and apply it to a project.
+  - Follow a public Close-Up guide covering timed storyboards, frame checks and local MP4 rendering.
+use_cases:
+  - Turn a product recording into a short feature walkthrough with Close-Up.
+  - Show the prompts and outputs of an AI product in a Prompt Play launch video.
+  - Give related interface screens consistent typography, layout and motion.
+license: freemium
+deployment: local
+tags: [agent-skills, product-videos, creative-direction, interface-design]
+maintainer: Taste Stack team
+added: 2026-11-30

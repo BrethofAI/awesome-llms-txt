@@ -1,0 +1,13 @@
+name: Website to Markdown & llms.txt Generator
+slug: web-to-markdown-llms-txt
+url: https://apify.com/thriving_adder/web-to-markdown-llms-txt
+llms_txt: https://apify.com/llms.txt
+llms_txt_status: published
+status: stub
+
+category: web-search-for-agents
+tagline: Converts web pages to clean Markdown with RAG chunks and builds llms.txt / llms-full.txt from a sitemap.
+
+license: freemium
+deployment: saas
+added: 2026-11-30

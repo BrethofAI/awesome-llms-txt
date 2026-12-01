@@ -91,12 +91,12 @@
    "ok_streak": 2
   },
   "brethof-brain": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last": {
-    "state": "ok",
+    "state": "not_a_file",
     "code": 200
    },
-   "ok_streak": 2
+   "ok_streak": 0
   },
   "brethof-voice-pro": {
    "fail_streak": 0,
@@ -110,8 +110,8 @@
    "ok_streak": 2,
    "fail_streak": 0,
    "last": {
-    "state": "ok",
-    "code": 200
+    "state": "transient",
+    "code": -1
    }
   },
   "cerebras-inference": {

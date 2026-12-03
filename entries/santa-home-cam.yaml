@@ -22,14 +22,14 @@ description: |
   are never used for AI training, and one-time credit packs start at $7.99 with
   no subscriptions and automatic credit refunds on render failure.
 features:
-  - Three modes: Living Room Santa, Front Porch / Ring Doorbell Santa, and Dec 1-24 Holiday Elf
-  - 2 free daily static night-vision previews to verify room layout, real gift wrap, and multilingual TO: NAME gift tags before paying
+  - "Three modes: Living Room Santa, Front Porch / Ring Doorbell Santa, and Dec 1-24 Holiday Elf"
+  - "2 free daily static night-vision previews to verify room layout, real gift wrap, and multilingual TO: NAME gift tags before paying"
   - In-browser Auto 155-degree Ring Doorbell Lens transform for flat smartphone porch photos
   - Dual-keyframe perspective anchoring and child-safe fullscreen playback view without watermarks or AI labels
   - Zero children's faces required, 24-hour automatic photo deletion, one-time credit packs from $7.99 (no subscription)
 use_cases:
   - Create realistic Christmas Eve Santa caught on camera footage inside a family's actual living room
-  - Generate a 2:10 AM Ring doorbell Santa clip from an ordinary smartphone front porch photo
+  - "Generate a 2:10 AM Ring doorbell Santa clip from an ordinary smartphone front porch photo"
   - Produce nightly Dec 1-24 Elf on the Shelf caught moving on security camera clips
 license: freemium
 deployment: saas

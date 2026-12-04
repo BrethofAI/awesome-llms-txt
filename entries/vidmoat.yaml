@@ -1,0 +1,41 @@
+name: Vidmoat
+slug: vidmoat
+url: https://www.vidmoat.com
+llms_txt: https://developer.vidmoat.com/llms.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: ai-video-editor
+
+tagline: Hosted AI video editor with a real timeline, a REST API and a remote MCP server.
+
+description: |
+  Vidmoat is a hosted AI video editor. You describe an edit in plain English,
+  the built-in agent carries it out on a real multi-track timeline, and you
+  review or adjust it by hand before rendering to MP4. It runs in the browser,
+  from Telegram (@vidmoat_bot) and over MCP, all on the same projects and plan.
+
+  For developers there is a REST API with an OpenAPI 3.1 spec, a remote MCP
+  server (Streamable HTTP, OAuth or API key) and a developer portal. Agents can
+  create projects, import footage, apply timeline commands, preview frames and
+  render. Test keys are free on every plan; live API and MCP keys need the Studio plan.
+
+features:
+  - Describe edits in chat and review them on a real, editable timeline
+  - Captions, silence removal, auto-reframe, color grading and audio ducking
+  - REST API with OpenAPI spec at https://api.vidmoat.com/openapi.json
+  - Remote MCP server at https://api.vidmoat.com/api/mcp (registry name com.vidmoat/vidmoat)
+  - Developer docs and llms.txt at https://developer.vidmoat.com
+
+use_cases:
+  - Letting a coding or chat agent edit and render video on a hosted timeline
+  - Turning long footage into short vertical clips with captions
+  - Building video steps into an automation through the REST API
+
+license: freemium
+deployment: saas
+platforms: [web, windows, macos]
+tags: [video-editing, mcp, rest-api, openapi, captions, agents]
+
+maintainer: Buzz Innovations Ltd (Vidmoat)
+added: 2026-12-04

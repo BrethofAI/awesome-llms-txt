@@ -2,7 +2,7 @@
 
 > A curated list of AI tools, platforms, and services that publish `llms.txt` — making them discoverable to AI agents doing research on behalf of human users.
 
-**134 entries** — 77 with full descriptions, 57 stubs. **107** currently publish a working `llms.txt`.
+**134 entries** — 77 with full descriptions, 57 stubs. **106** currently publish a working `llms.txt`.
 
 ## Why this list exists
 
@@ -283,14 +283,14 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 ## Agent Memory
 
-- **[Brethof Brain](https://brethof.ai/brain/)** — ✅ llms.txt  
-  Memory for AI agents that is already there when a session starts — curated records, rules and the full history of what was said; on your own machine or in our cloud, encrypted under a key only you hold. Disclosure: maintained by us.  
-  <sub>★ 2 · last push 2026-11-20</sub>
 - **[Claude Code memory (built in)](https://code.claude.com/docs/en/memory)** — ✅ llms.txt  
   Claude Code's own memory: CLAUDE.md (or AGENTS.md) instruction files you write, plus auto memory — notes Claude writes itself from your corrections — both loaded at the start of every session.
 - **[Mem0](https://mem0.ai)** — ✅ llms.txt  
   Persistent memory layer for AI agents — remembers user facts, preferences, and context across sessions.  
   <sub>★ 69.4k · v2.2.1 (2026-09-25)</sub>
+- **[Brethof Brain](https://brethof.ai/brain/)** — ❌ llms.txt  
+  Memory for AI agents that is already there when a session starts — curated records, rules and the full history of what was said; on your own machine or in our cloud, encrypted under a key only you hold. Disclosure: maintained by us.  
+  <sub>★ 2 · last push 2026-11-20</sub>
 
 ## Embeddings
 

@@ -91,7 +91,7 @@
    "ok_streak": 2
   },
   "brethof-brain": {
-   "fail_streak": 2,
+   "fail_streak": 3,
    "last": {
     "state": "not_a_file",
     "code": 200

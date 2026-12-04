@@ -3,7 +3,7 @@ slug: brethof-brain
 url: https://brethof.ai/brain/
 repository: https://github.com/BrethofAI/brethof-brain-client
 llms_txt: https://brethof.ai/brain/llms.txt
-llms_txt_status: published
+llms_txt_status: missing
 
 category: agent-memory
 subcategory: agent-memory-system

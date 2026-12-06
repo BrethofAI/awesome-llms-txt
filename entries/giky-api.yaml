@@ -1,0 +1,46 @@
+name: Giky API
+slug: giky-api
+url: https://gikyapi.com/
+llms_txt: https://gikyapi.com/llms.txt
+llms_full_txt: https://gikyapi.com/llms-full.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: async-video-generation-api
+
+tagline: Generate video clips and images in an application with one asynchronous REST task workflow.
+
+description: |
+  Giky API is a hosted service for developers building with video and image
+  generation. Video configurations can accept a text prompt or a reference
+  image when the selected model supports that input. A public model catalog
+  lists available configurations, input requirements and USD prices.
+
+  The quickstart at https://gikyapi.com/docs/quickstart/ shows how to make an
+  API key, send a Bearer-authenticated POST to /v1/tasks, then poll
+  GET /v1/tasks/{id} for status and output URLs. A product team could supply a
+  still of its own ceramic mug and ask for a slow camera orbit to illustrate
+  an image-to-video request. Input and output settings vary by model.
+
+  Reading the catalog does not require an API key. Creating generation jobs
+  requires an API key and prepaid USD credits. The billing documentation at
+  https://gikyapi.com/docs/billing/ explains how the configuration price and
+  task settlement apply. Inspect the price and request parameters before
+  submitting a generation job.
+
+features:
+  - Text-to-video and image-to-video on supported configurations
+  - Text-to-image and image-to-image on supported configurations
+  - Public model input schemas, pricing and availability
+  - Bearer-authenticated REST submission and task-result retrieval
+
+use_cases:
+  - Turn a product still into a motion concept inside a creative application.
+  - Generate images and candidate clips through one task lifecycle.
+  - Check configuration costs before a workflow requests a render.
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [api, video-generation, image-to-video, task-polling, usage-based]
+added: 2026-12-06

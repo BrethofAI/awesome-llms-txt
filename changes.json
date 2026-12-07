@@ -1,216 +1,288 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "since": true,
  "changes": [
   {
    "slug": "agent-qa",
    "name": "agent-qa",
    "kind": "release",
-   "detail": "v0.3.10 → v0.3.12 (2026-11-24)"
+   "detail": "v0.3.12 → v0.3.14 (2026-12-05)"
+  },
+  {
+   "slug": "agno",
+   "name": "Agno",
+   "kind": "release",
+   "detail": "v3.2.1 → v3.3.0 (2026-12-02)"
   },
   {
    "slug": "anthropic-sdk",
    "name": "Anthropic SDK",
    "kind": "release",
-   "detail": "v2.12.0 → v2.14.0 (2026-11-24)"
+   "detail": "v2.14.0 → v2.17.0 (2026-12-03)"
   },
   {
-   "slug": "arize-phoenix",
-   "name": "Arize Phoenix",
-   "kind": "release",
-   "detail": "arize-phoenix-v22.0.1 → arize-phoenix-v22.1.0 (2026-11-26)"
+   "slug": "brethof-brain",
+   "name": "Brethof Brain",
+   "kind": "gone",
+   "detail": "GitHub no longer has BrethofAI/brethof-brain-client"
+  },
+  {
+   "slug": "brethof-brain",
+   "name": "Brethof Brain",
+   "kind": "title",
+   "detail": "homepage title was «brethof-brain — memory for AI agents that answers before you ask», now «Brethof Keel: your AI agents stop starting from zero»"
   },
   {
    "slug": "claude-agent-sdk",
    "name": "Claude Agent SDK",
    "kind": "release",
-   "detail": "v0.2.187 → v0.2.189 (2026-11-25)"
+   "detail": "v0.2.189 → v0.2.190 (2026-12-04)"
   },
   {
-   "slug": "cline",
-   "name": "Cline",
+   "slug": "comfyui",
+   "name": "ComfyUI",
    "kind": "release",
-   "detail": "v4.1.27 → v4.1.28 (2026-11-26)"
+   "detail": "v0.46.0 → v0.47.0 (2026-12-02)"
   },
   {
    "slug": "crewai",
    "name": "CrewAI",
    "kind": "release",
-   "detail": "1.15.44 → 1.15.45 (2026-11-24)"
+   "detail": "1.15.45 → 1.15.50 (2026-12-04)"
   },
   {
    "slug": "docling",
    "name": "Docling",
    "kind": "release",
-   "detail": "v2.151.1 → v2.154.0 (2026-11-26)"
+   "detail": "v2.154.0 → v2.156.0 (2026-12-02)"
   },
   {
-   "slug": "f5-tts",
-   "name": "F5-TTS",
+   "slug": "exllamav3",
+   "name": "ExLlamaV3",
    "kind": "release",
-   "detail": "1.1.22 → 1.2.0 (2026-11-26)"
+   "detail": "v1.6.7 → v1.7.0 (2026-12-04)"
   },
   {
    "slug": "gemini-cli",
    "name": "Gemini CLI",
    "kind": "release",
-   "detail": "v0.70.0 → v0.71.1 (2026-11-24)"
+   "detail": "v0.71.1 → v0.72.0 (2026-12-02)"
   },
   {
    "slug": "google-adk",
    "name": "Agent Development Kit (ADK)",
    "kind": "release",
-   "detail": "v2.15.0 → v2.15.1 (2026-11-25)"
+   "detail": "v2.15.1 → v2.16.0 (2026-12-03)"
   },
   {
    "slug": "huggingface-transformers",
    "name": "HuggingFace Transformers",
    "kind": "release",
-   "detail": "v5.24.0 → v5.24.1 (2026-11-24)"
+   "detail": "v5.24.1 → v5.26.0 (2026-12-04)"
   },
   {
    "slug": "inspect-ai",
    "name": "Inspect",
    "kind": "release",
-   "detail": "0.3.291 → 0.3.292 (2026-11-23)"
+   "detail": "0.3.292 → 0.3.295 (2026-12-04)"
   },
   {
-   "slug": "kilo-code",
-   "name": "Kilo Code",
+   "slug": "koboldcpp",
+   "name": "KoboldCpp",
    "kind": "release",
-   "detail": "v7.8.32 → v7.8.40 (2026-11-27)"
+   "detail": "v1.125.1 → v1.126.1 (2026-12-04)"
+  },
+  {
+   "slug": "lancedb",
+   "name": "LanceDB",
+   "kind": "release",
+   "detail": "v0.41.0 → v0.42.1 (2026-11-30)"
+  },
+  {
+   "slug": "langchain",
+   "name": "LangChain",
+   "kind": "release",
+   "detail": "langchain==1.5.2 → langchain==1.5.3.dev1 (2026-12-04)"
   },
   {
    "slug": "langflow",
    "name": "Langflow",
    "kind": "release",
-   "detail": "v1.13.3 → v1.13.4 (2026-11-24)"
+   "detail": "v1.13.4 → v1.13.5 (2026-12-01)"
   },
   {
    "slug": "langfuse",
    "name": "Langfuse",
    "kind": "release",
-   "detail": "v4.83.0 → v4.88.0 (2026-11-26)"
+   "detail": "v4.88.0 → v4.94.0 (2026-12-04)"
+  },
+  {
+   "slug": "langgraph",
+   "name": "LangGraph",
+   "kind": "release",
+   "detail": "1.2.24 → 1.2.25 (2026-12-01)"
   },
   {
    "slug": "litellm",
    "name": "LiteLLM",
    "kind": "release",
-   "detail": "v1.110.2 → v1.111.1 (2026-11-29)"
+   "detail": "v1.111.1 → v1.112.2 (2026-12-04)"
   },
   {
    "slug": "llama-cpp",
    "name": "llama.cpp",
    "kind": "release",
-   "detail": "v1.0.0 → v1.1.0 (2026-11-26)"
+   "detail": "v1.1.0 → v1.1.1 (2026-12-04)"
   },
   {
    "slug": "localai",
    "name": "LocalAI",
    "kind": "release",
-   "detail": "v5.0.1 → v5.1.0 (2026-11-29)"
+   "detail": "v5.1.0 → v5.2.0 (2026-12-05)"
   },
   {
    "slug": "mastra",
    "name": "Mastra",
    "kind": "release",
-   "detail": "@mastra/core@1.84.0 → @mastra/core@1.86.0 (2026-11-25)"
+   "detail": "@mastra/core@1.86.0 → @mastra/core@1.87.0 (2026-12-03)"
+  },
+  {
+   "slug": "microsoft-agent-framework",
+   "name": "Microsoft Agent Framework",
+   "kind": "release",
+   "detail": "no release → python-1.26.0 (2026-11-13)"
+  },
+  {
+   "slug": "microsoft-agent-framework",
+   "name": "Microsoft Agent Framework",
+   "kind": "licence",
+   "detail": "None → MIT"
+  },
+  {
+   "slug": "milvus",
+   "name": "Milvus",
+   "kind": "release",
+   "detail": "v3.0.6 → v3.0.7 (2026-11-30)"
   },
   {
    "slug": "n8n",
    "name": "n8n",
    "kind": "release",
-   "detail": "n8n@2.48.7 → n8n@2.49.8 (2026-11-27)"
+   "detail": "n8n@2.49.8 → n8n@3.4.4 (2026-12-04)"
   },
   {
    "slug": "ollama",
    "name": "Ollama",
    "kind": "release",
-   "detail": "v0.40.17 → v0.40.19 (2026-11-26)"
+   "detail": "v0.40.19 → v0.40.21 (2026-12-04)"
   },
   {
    "slug": "open-interpreter",
    "name": "Open Interpreter",
    "kind": "release",
-   "detail": "rust-v0.0.61 → rust-v0.0.65 (2026-11-28)"
+   "detail": "rust-v0.0.65 → rust-v0.0.70 (2026-12-04)"
   },
   {
    "slug": "openai-agents-sdk",
    "name": "OpenAI Agents SDK",
    "kind": "release",
-   "detail": "v0.25.0 → v0.26.0 (2026-11-24)"
+   "detail": "v0.26.0 → v0.26.2 (2026-12-01)"
   },
   {
    "slug": "openai-codex",
    "name": "OpenAI Codex",
    "kind": "release",
-   "detail": "rust-v0.171.0 → rust-v0.172.0 (2026-11-24)"
+   "detail": "rust-v0.172.0 → rust-v0.174.0 (2026-12-04)"
   },
   {
    "slug": "openclaw",
    "name": "OpenClaw",
    "kind": "release",
-   "detail": "v2026.11.6 → v2026.11.12 (2026-11-29)"
+   "detail": "v2026.11.12 → v2026.12.4 (2026-12-07)"
   },
   {
-   "slug": "openwebui",
-   "name": "Open WebUI",
+   "slug": "opencode",
+   "name": "OpenCode",
    "kind": "release",
-   "detail": "v0.13.4 → v0.13.5 (2026-11-25)"
+   "detail": "v1.19.6 → v2.4.5 (2026-12-04)"
   },
   {
    "slug": "opik",
    "name": "Opik",
    "kind": "release",
-   "detail": "2.2.152 → 2.3.7 (2026-11-27)"
+   "detail": "2.3.7 → 2.4.7 (2026-12-04)"
   },
   {
-   "slug": "orkas",
-   "name": "Orkas",
+   "slug": "piper",
+   "name": "Piper",
    "kind": "release",
-   "detail": "v2026.11.16 → v2026.11.26 (2026-11-26)"
+   "detail": "v1.8.0 → v1.9.0 (2026-12-03)"
+  },
+  {
+   "slug": "promptfoo",
+   "name": "Promptfoo",
+   "kind": "release",
+   "detail": "0.126.0 → 0.127.0 (2026-12-02)"
+  },
+  {
+   "slug": "qdrant",
+   "name": "Qdrant",
+   "kind": "release",
+   "detail": "v1.20.2 → v1.20.3 (2026-12-01)"
   },
   {
    "slug": "qwen-code",
    "name": "Qwen Code",
    "kind": "release",
-   "detail": "v0.28.4 → v0.29.1 (2026-11-29)"
+   "detail": "v0.29.1 → v0.29.5 (2026-12-06)"
   },
   {
-   "slug": "trl",
-   "name": "TRL (HuggingFace)",
+   "slug": "surrealdb",
+   "name": "SurrealDB",
    "kind": "release",
-   "detail": "v1.18.2 → v1.19.0 (2026-11-25)"
+   "detail": "v4.0.1 → v4.0.2 (2026-12-04)"
+  },
+  {
+   "slug": "tinker",
+   "name": "Tinker",
+   "kind": "release",
+   "detail": "v0.7.1 → v0.8.0 (2026-12-05)"
   },
   {
    "slug": "unsloth",
    "name": "Unsloth",
    "kind": "release",
-   "detail": "v0.1.922-beta → v0.1.925-beta (2026-11-25)"
+   "detail": "v0.1.925-beta → v0.1.929-beta (2026-12-04)"
   },
   {
    "slug": "unstructured",
    "name": "Unstructured",
    "kind": "release",
-   "detail": "0.27.37 → 0.27.38 (2026-11-24)"
+   "detail": "0.27.38 → 0.27.39 (2026-12-02)"
+  },
+  {
+   "slug": "wandb",
+   "name": "Weights & Biases",
+   "kind": "release",
+   "detail": "v0.31.2 → v0.31.3 (2026-12-04)"
   },
   {
    "slug": "weaviate",
    "name": "Weaviate",
    "kind": "release",
-   "detail": "v1.40.7 → v1.41.0 (2026-11-23)"
+   "detail": "v1.41.0 → v1.41.1 (2026-12-04)"
   },
   {
-   "slug": "whisper-cpp",
-   "name": "whisper.cpp",
-   "kind": "release",
-   "detail": "v1.9.5 → v1.9.6 (2026-11-23)"
+   "slug": "xai",
+   "name": "SpaceXSI (xAI)",
+   "kind": "redirect",
+   "detail": "https://x.ai now lands on https://spacexsi.com/"
   },
   {
-   "slug": "xmcp",
-   "name": "xmcp",
-   "kind": "release",
-   "detail": "@xmcp-dev/compiler@1.10.0 → @xmcp-dev/compiler@1.13.4 (2026-11-26)"
+   "slug": "xai",
+   "name": "SpaceXSI (xAI)",
+   "kind": "title",
+   "detail": "homepage title was «SpaceXSI», now «SpaceX Super Intelligence»"
   }
  ]
 }

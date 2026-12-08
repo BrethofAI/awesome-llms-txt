@@ -200,6 +200,8 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - **[Langflow](https://www.langflow.org)** — ✅ llms.txt 🚧 stub  
   Open-source (MIT) low-code visual builder for AI agents, RAG and MCP workflows — run locally, via Docker, or as Langflow Desktop.  
   <sub>★ 156.9k · v1.13.3 (2026-11-17)</sub>
+- **[IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent)** — ✅ llms.txt  
+  Prepaid Ed25519 Agent API, keyless Docs MCP (`https://imbawallet.com/mcp/docs`), and Spend MCP (`https://imbawallet.com/mcp/spend`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints. Live `https://imbawallet.com/llms.txt`, `https://imbawallet.com/llms-agent.txt`, and `https://imbawallet.com/openapi/agent.json`.
 
 ## Voice (STT / TTS)
 

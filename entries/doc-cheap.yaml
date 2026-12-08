@@ -1,0 +1,47 @@
+name: doc.cheap
+slug: doc-cheap
+url: https://doc.cheap
+repository: https://github.com/cheap-doc/ocr-mcp
+llms_txt: https://doc.cheap/llms.txt
+llms_full_txt: https://doc.cheap/llms-full.txt
+llms_txt_status: published
+
+category: ocr-doc-parsing
+subcategory: identity-documents
+
+tagline: Identity-document recognition API – passports, national ID cards and driver's licences from a photo or scan into structured JSON, MRZ included, over one synchronous HTTP call or an MCP server.
+
+description: |
+  doc.cheap reads identity documents. Send a photo or scan of a passport,
+  a national ID card or a driver's licence to one synchronous HTTP endpoint
+  and the printed fields come back as structured JSON, with the
+  machine-readable zone (MRZ) lines, fields and check digits.
+
+  The same API is available as an MCP server, hosted at
+  `https://mcp.doc.cheap/mcp` or run locally with `npx -y @doc-cheap/mcp`
+  (MIT source), so an agent can scan a document, check the credit balance
+  and search the API documentation. The docs publish `llms.txt` and
+  `llms-full.txt`.
+
+  The public sandbox key `sk_sandbox_public` runs real recognition with no
+  account, for synthetic test images. A registered account gets 100 free
+  recognitions every month on its own key.
+
+features:
+  - Passports, national ID cards and driver's licences read into JSON from one image
+  - MRZ lines, fields and check digits returned with the result
+  - One synchronous HTTP call; no queue or polling
+  - Hosted and local MCP server with the same tools
+  - Public sandbox key for trying it without an account
+
+use_cases:
+  - Hotel or rental check-in that reads a guest's passport from a photo
+  - Onboarding flows that need the name, dates and document number as data
+  - Agents that turn a scanned ID into structured fields for a form
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [ocr, passport, id-card, mrz, kyc, mcp, document-recognition]
+
+added: 2026-12-08

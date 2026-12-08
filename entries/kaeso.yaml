@@ -1,0 +1,31 @@
+name: Kaeso
+slug: kaeso
+url: https://kaeso.app
+repository: https://github.com/logicplanes/kaeso
+llms_txt: https://docs.kaeso.app/llms.txt
+llms_txt_status: published
+category: llm-gateways
+subcategory: multi-provider-llm-proxy
+tagline: Self-hosted AI gateway for routing model requests, limiting spend, and tracking usage.
+description: |
+  Kaeso is an MIT-licensed gateway written in Rust. It accepts OpenAI and
+  Anthropic request formats and routes requests to configured cloud providers
+  or self-hosted inference servers. Projects can expose an alias whose route
+  defines conditions, weighted splits and fallbacks.
+
+  Operators supply upstream credentials and issue separate keys for client
+  apps. The gateway applies project or key budgets, records request metadata
+  and costs, and can export traces to an OpenTelemetry collector.
+features:
+  - OpenAI- and Anthropic-compatible model endpoints
+  - Model aliases with conditional routing and fallbacks
+  - Project and key spend limits and request logs
+use_cases:
+  - Route multiple applications through project-scoped keys
+  - Apply budgets to coding agents using a custom model endpoint
+license: open-source
+deployment: self-hosted
+platforms: [linux]
+tags: [gateway, llm, openai-compatible, budgets]
+maintainer: Logicplanes
+added: 2026-12-08

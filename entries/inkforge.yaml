@@ -1,0 +1,43 @@
+name: Inkforge
+slug: inkforge
+url: https://www.inkforge.me
+llms_txt: https://www.inkforge.me/llms.txt
+llms_full_txt: https://www.inkforge.me/llms-full.txt
+llms_txt_status: published
+
+category: image-gen
+subcategory: thermal-stencil-and-illustration
+
+tagline: Web-based AI tattoo concept and 1:1 mirrored B&W thermal transfer PDF stencil studio.
+
+description: |
+  Inkforge is a web studio for generating orthographic tattoo concepts,
+  cover-up layout previews from existing photos, and print-ready 1:1
+  horizontally mirrored black-and-white thermal transfer PDF stencils
+  sized for Spirit transfer paper and Phomemo 203/300 DPI printers.
+
+  Unlike general image generators that output shaded raster mockups
+  unsuitable for thermal carbon paper, Inkforge extracts high-contrast
+  contour linework on a clean white background and pairs it with true-size
+  physical print specs. Free 768px previews run in the browser, with
+  one-time credit packs ($6.90, $14.90, and $34.90) and no forced monthly
+  subscription.
+
+features:
+  - Free 768px concept preview in the browser
+  - 1:1 Spirit and Phomemo horizontally mirrored B&W thermal transfer PDF stencils
+  - Photo-based cover-up concept planning workflow
+  - One-time credit packs with no recurring subscription lock-in
+  - Published llms.txt and llms-full.txt at the site root
+
+use_cases:
+  - Turning a tattoo concept into a clean, mirrored B&W linework stencil for thermal paper
+  - Exploring cover-up composition ideas before a licensed studio consultation
+  - Preparing sized reference and contour sheets without manual tracing from scratch
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [image-generation, stencil, line-art, thermal-printing, design]
+maintainer: Northbeam Labs
+added: 2026-12-10

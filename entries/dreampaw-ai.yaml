@@ -1,0 +1,34 @@
+name: DreamPaw AI
+slug: dreampaw-ai
+url: https://dreampaw.cognme.com
+llms_txt: https://dreampaw.cognme.com/llms.txt
+llms_full_txt: https://dreampaw.cognme.com/llms-full.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: pet-photo-to-video
+
+tagline: Consumer AI studio that turns everyday pet photos into playful short videos across 20 languages.
+
+description: |
+  DreamPaw AI by Cognme transforms everyday cat, dog, and companion animal photos into short animated story videos on iOS and Android across 20 languages.
+
+  It features transparent Pawprint credit pricing, C2PA synthetic media provenance metadata, automatic credit refunds on failed generations, and machine-readable OpenAPI 3.0.3 and RFC 9727 discovery endpoints.
+
+features:
+  - Curated pet photo-to-video creative templates tailored to companion animals
+  - C2PA provenance disclosure on AI-generated pet videos
+  - Automatic Pawprint credit refund guarantee when any generation fails
+  - Public OpenAPI 3.0.3 specification, RFC 9727 api-catalog, and JSON catalog endpoints
+
+use_cases:
+  - Turning single pet photos into shareable short animated story videos on iOS or Android
+  - Querying machine-readable consumer AI video product catalogs and C2PA provenance policies
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [pet-video, photo-to-video, consumer-ai, c2pa, openapi]
+
+maintainer: Cognme
+added: 2026-12-12

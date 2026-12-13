@@ -1,0 +1,38 @@
+name: CodeRed Engine AI-Readiness Audit
+slug: codered-engine-ai-readiness-audit
+url: https://hire.codered-engine.workers.dev/
+llms_txt: https://hire.codered-engine.workers.dev/llms.txt
+llms_full_txt: https://hire.codered-engine.workers.dev/llms-full.txt
+llms_txt_status: published
+
+category: evaluation
+subcategory: site-readiness-audit
+tagline: Audits one public URL for AI-agent readiness and returns the score, the evidence and a fix order in 24 hours.
+
+description: |
+  CodeRed Engine reads one public website the way an AI agent and a search
+  crawler read it. Eleven fixed checks cover robots.txt rules for AI
+  crawlers, llms.txt and llms-full.txt, MCP server discovery, Markdown
+  negotiation, sitemap freshness, JSON-LD structure, and related signals.
+  The report gives a score out of 100, the raw response behind each finding,
+  and the fixes in the order that earns points fastest. The report page stays
+  online. Delivery is 24 hours, in English or German, at a fixed price.
+
+features:
+  - Eleven checks with a published scoring model, 100 points total
+  - Raw evidence for each finding, not a summary
+  - Ordered fix list, so the reader knows what to change first
+  - Report page that stays online after delivery
+  - English and German versions
+
+use_cases:
+  - Find out why AI assistants do not mention or cite a site
+  - Check a site's AI crawler rules before an agent integration ships
+  - Get a second opinion on an llms.txt or structured data change
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [llms-txt, ai-readiness, audit, geo, ai-search]
+maintainer: CodeRed Engine
+added: 2026-12-13

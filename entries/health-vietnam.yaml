@@ -1,0 +1,47 @@
+name: Health Vietnam
+slug: health-vietnam
+url: https://healthvietnam.com/en
+repository: https://github.com/healthvietnam/healthvietnam.com
+llms_txt: https://healthvietnam.com/llms.txt
+llms_full_txt: https://healthvietnam.com/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: medical-knowledge-api
+
+tagline: Evidence-based 15-language health directory, 5 clinical/nutrition SKILL.md skills, 16 browser calculators, and zero-auth Remote MCP.
+
+description: |
+  Health Vietnam is an evidence-based multilingual medical, nutrition, medication,
+  and clinical reference library across 8 live web editions (vi, en, zh, th, id,
+  lo, km, my) plus 7 additional gateway locales in its CC BY 4.0 GitHub repository.
+  It publishes canonical llms.txt and llms-full.txt manifests alongside 16
+  browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE,
+  CKD-EPI 2021 eGFR, FIB-4, ADAG HbA1c, lipid ratios, HOMA-IR, and SI mmol/L
+  lab unit conversion).
+
+  For AI agents, it provides a hosted, zero-auth Streamable HTTP Remote MCP server
+  at https://healthvietnam.com/mcp (5 read-only clinical tools covering 8-language
+  medical search, a 2-level medical knowledge graph, and 13 calculators), a public
+  OpenAPI 3.1 REST API (/openapi.json, /api/search.json, /api/graph.json), and 5
+  installable SKILL.md skills plus a Claude Code plugin marketplace in the public
+  CC BY 4.0 GitHub repository. The backend server source is not public.
+
+features:
+  - Zero-auth Streamable HTTP Remote MCP server at https://healthvietnam.com/mcp with 5 read-only clinical tools
+  - 5 installable SKILL.md clinical & nutrition skills and Claude Code plugin marketplace (CC BY 4.0)
+  - 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, SI unit converter)
+  - Public OpenAPI 3.1 REST API, llms.txt, llms-full.txt, and 15-language health directory
+
+use_cases:
+  - An AI assistant interprets blood-test values (HbA1c, lipids, eGFR, FIB-4) with SI/mg-dL unit conversion and canonical clinical references
+  - An agent computes WHO Asia-Pacific BMI/TDEE or GLP-1 protein targets via the zero-auth MCP server
+  - A multilingual health workflow retrieves evidence-based guides in English, Vietnamese, Chinese, Thai, Indonesian, Lao, Khmer, or Burmese
+
+license: open-source
+deployment: saas
+platforms: [web]
+tags: [healthcare, medical, nutrition, clinical-calculators, mcp, agent-skills, multilingual, openapi]
+
+maintainer: Health Vietnam
+added: 2026-12-15

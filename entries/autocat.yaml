@@ -1,0 +1,45 @@
+name: AutoCat
+slug: autocat
+url: https://autocatsol.com
+repository: https://github.com/ij8055563-wq/Autocat-mec
+llms_txt: https://autocatsol.com/llms.txt
+llms_txt_status: published
+
+category: desktop-apps
+subcategory: solana-token-scanner
+
+tagline: Free Solana token scanner and MCP server that reads RugCheck score, authorities, LP lock and holders for AI agents.
+
+description: |
+  AutoCat is a free Solana token scanner for people and for AI agents. Ask it
+  about a ticker or mint and it reads the chain itself: price, market cap, FDV,
+  liquidity across pairs, 24h volume, holders, mint and freeze authority, LP
+  locked, top holder and the Token-2022 transfer fee, with the RugCheck score
+  and its open risk flags.
+
+  The same data reaches Claude, Cursor and Windsurf through a read-only stdio
+  MCP server (no dependencies, no wallet, no API key, no sign-up), which also
+  lists the 176 free browser tools on the site and decodes 50 common Solana
+  errors with the fix for each. Nothing requires an account to read, and the
+  server cannot sign, send or move anything.
+
+features:
+  - RugCheck score with its open risk flags, mint and freeze authority, LP locked and top holder
+  - Price, market cap, FDV, liquidity, 24h volume and holders for any Solana mint
+  - Read-only stdio MCP server for Claude, Cursor and Windsurf, no API key or wallet
+  - 176 free browser tools, listed by suite or query
+  - 50 decoded Solana errors with the meaning and the fix
+
+use_cases:
+  - Check a Solana token's contract safety before buying
+  - Let an agent answer "is this token safe?" with live on-chain numbers
+  - Look up what a failed Solana transaction's error code means
+
+license: open-source
+deployment: saas
+platforms: [linux, windows, macos, web]
+tags: [solana, crypto, token-security, rugcheck, mcp, read-only]
+
+maintainer: AutoCat
+added: '2026-12-16'
+verified: '2026-12-16'

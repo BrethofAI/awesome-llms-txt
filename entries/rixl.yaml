@@ -1,0 +1,48 @@
+name: Rixl
+slug: rixl
+url: https://rixl.com
+repository: https://github.com/rixlhq/rixl-js
+llms_txt: https://developers.rixl.com/llms.txt
+llms_full_txt: https://developers.rixl.com/llms-full.txt
+llms_txt_status: published
+
+category: deployment
+subcategory: media-cloud-infrastructure
+
+tagline: Unified media & cloud infrastructure for video, image, and feed APIs, with REST APIs, MCP, OpenAPI, and multi-language SDKs.
+
+description: |
+  Rixl is a unified media and cloud infrastructure platform for teams building
+  video, image, and feed experiences. Instead of stitching together separate
+  encoding, CDN, image optimization, feed, and analytics vendors, Rixl exposes
+  upload, transcoding, adaptive HLS/DASH streaming, automatic AVIF image
+  optimization, social feed APIs, and analytics through one REST API, an
+  OpenAPI 3.1 specification, a hosted MCP server (https://api.rixl.com/mcp),
+  and official SDKs across JavaScript/TypeScript, Python, Go, Rust, PHP, Ruby,
+  Java, C#, and Terraform.
+
+  Developer documentation is served with machine-readable Markdown endpoints,
+  llms.txt indexes (https://rixl.com/llms.txt, https://developers.rixl.com/llms.txt,
+  and https://ui.rixl.com/llms.txt), and full-text documentation bundles.
+  Logo: https://rixl.com/icon.png
+
+features:
+  - Adaptive HLS/DASH video transcoding, upload, and global CDN delivery
+  - Automatic AVIF image optimization, responsive sizing, and placeholders
+  - Social and content feed APIs with posts, likes, comments, and pagination
+  - Hosted MCP server (https://api.rixl.com/mcp) and OpenAPI 3.1 spec
+  - Official SDKs for JS/TS (@rixl/sdk, @rixl/media-react), Python, Go, Rust, PHP, Ruby, Java, C#, and Terraform
+  - Rixl UI (@rixl/ui) React design system and media player components
+
+use_cases:
+  - Building creator, UGC, or social feed applications with video and image uploads
+  - Replacing multi-vendor video encoding, image CDN, and analytics pipelines with one API
+  - Integrating media workflows into AI agents via MCP, OpenAPI, and llms.txt
+
+license: commercial
+deployment: saas
+platforms: [web, linux, macos, windows]
+tags: [media, video, image, cdn, api, mcp, openapi, sdk, react, feeds]
+maintainer: Rixl Inc.
+added: 2026-12-10
+verified: '2026-12-10'

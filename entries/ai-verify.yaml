@@ -21,9 +21,13 @@ description: |
 
   The site publishes an English llms.txt, a bilingual agent guide, input
   schemas and three synthetic examples. Browser WebMCP integration is
-  experimental and client compatibility is not established. Hosted MCP/REST
-  is a separate invitation-only beta; generic API keys and an SDK are not
-  available. Documentation and public feedback are at
+  experimental and client compatibility is not established. A separate public
+  MCP beta exposes two read-only tools at /api/mcp without an API key.
+  Remote tool inputs are processed on a server, unlike the browser demo.
+  Client setup guides and ZIPs are available at
+  https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads .
+  Target-client installation and public-directory approval remain unverified.
+  An SDK is not available. Documentation and public feedback are at
   https://github.com/norihisa5/ai-verify .
 features:
   - Literal quotation matching with NFC and whitespace normalization
@@ -41,3 +45,4 @@ platforms: [web]
 tags: [source-verification, quotations, numeric-fields, dates, browser-local, beta]
 maintainer: AI INFRA LAB
 added: '2026-12-17'
+

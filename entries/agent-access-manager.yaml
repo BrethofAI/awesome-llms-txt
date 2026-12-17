@@ -1,0 +1,12 @@
+name: Agent Access Manager
+slug: agent-access-manager
+url: https://www.agentaccessmanager.com
+llms_txt: https://www.agentaccessmanager.com/llms.txt
+llms_full_txt: https://www.agentaccessmanager.com/llms-full.txt
+llms_txt_status: published
+status: stub
+category: llm-gateways
+tagline: Self-hosted, OpenAI-compatible AI gateway with revocable per-app virtual keys, budgets, guardrails and an audit trail.
+license: commercial
+deployment: self-hosted
+added: 2026-12-17

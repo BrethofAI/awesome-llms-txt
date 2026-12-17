@@ -1,0 +1,44 @@
+name: Magic Hour
+slug: magic-hour
+url: https://magichour.ai/
+llms_txt: https://magichour.ai/llms.txt
+llms_full_txt: https://docs.magichour.ai/llms-full.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: ai-video-image-audio-studio
+
+tagline: Browser-based AI video, image, and audio creation platform with REST API, SDKs, and hosted MCP server.
+
+description: |
+  Magic Hour is a browser-based AI video, image, and audio creation and
+  editing platform for creators, marketing teams, and developers. Web tools
+  cover text-to-video, image-to-video, video-to-video, lip sync, face swap,
+  animation, AI image generation and editing, AI voice generation, and voice
+  cloning.
+
+  Developers can integrate the same generation workflows programmatically
+  through the REST API, official SDKs (Node, Python, Go, Rust), a CLI, and a
+  hosted Streamable HTTP MCP server. Public documentation and site-root
+  llms.txt endpoints are published for agent discovery; a free account
+  includes signup credits and limited daily credit claims alongside paid
+  plans.
+
+features:
+  - Text-to-video, image-to-video, video-to-video, lip sync, and face swap workflows
+  - AI image generation, image editing, voice generation, and voice cloning
+  - REST API with official Node, Python, Go, and Rust SDKs plus CLI
+  - Hosted Streamable HTTP MCP server at https://mcp.magichour.ai/
+  - Published llms.txt at https://magichour.ai/llms.txt and API docs at https://docs.magichour.ai/llms.txt
+
+use_cases:
+  - Generating and editing short-form marketing, product, or creator videos in the browser
+  - Automating video, image, and voice generation from an application backend via REST API or SDKs
+  - Calling video, image, and audio generation tools from MCP-compatible AI agents
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [ai-video, image-to-video, text-to-video, lip-sync, ai-image, ai-voice, rest-api, mcp, saas]
+maintainer: Magic Hour
+added: 2026-12-17

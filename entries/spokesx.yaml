@@ -1,0 +1,46 @@
+name: SpokesX
+slug: spokesx
+url: https://www.spokesx.com
+llms_txt: https://www.spokesx.com/llms.txt
+llms_full_txt: https://www.spokesx.com/llms-full.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: ai-spokesperson-and-marketing-video-workspace
+
+tagline: AI video creation and marketing workspace with reusable virtual actors, dual-mode video generation, and free pre-production planners.
+
+description: |
+  SpokesX is a web-based AI video creation and marketing workspace built for solo
+  founders, lean growth teams, and multi-brand agencies producing short-form
+  spokesperson and promotional videos. Each brand space isolates brand profiles,
+  reusable AIGC virtual actors, zero-credit uploaded product screenshots and footage,
+  and generated clips across two studio modes: script-driven Spokesperson Video
+  and prompt-based Video and Image Creation (Seedance, Veo, and Nano Banana 2).
+
+  Before running any generation task, the studio quotes the exact credit cost
+  upfront (automatically reconciling credits if an upstream task fails) and
+  enforces human review prior to standalone 9:16, 1:1, or 16:9 MP4 export with
+  no mandatory social-account linking. Paid studio plans start at $35/month
+  billed annually ($49/month month-to-month), while eight client-side
+  pre-production browser utilities at /tools are free with no login required.
+
+features:
+  - Isolated brand spaces with reusable AIGC spokesperson actors and zero-credit uploaded product media libraries
+  - Dual creation modes combining script-driven talking-head spokesperson clips with prompt-based B-roll and visual stills
+  - Upfront pre-generation credit quotes, automatic failed-task credit recovery, and human review before clean MP4 download
+  - Eight free no-login client-side pre-production calculators, script timers, 9:16 safe-zone checkers, and storyboard planners at /tools
+  - Structured /llms.txt and /llms-full.txt documentation covering dual-cadence pricing, credit benchmarks, and governance boundaries
+
+use_cases:
+  - Produce founder explainer and product walkthrough shorts using a consistent virtual spokesperson and real UI screenshots
+  - Plan and run short-form paid-social hook and CTA A/B video variations with predictable monthly credit budgets
+  - Manage multi-brand client video production and clean local MP4 handoffs without requiring client social OAuth credentials
+
+license: paid
+deployment: saas
+platforms: [web]
+tags: [video-generation, ai-spokesperson, ai-avatars, short-form-video, marketing, storyboard, llms-txt]
+
+maintainer: SpokesX
+added: '2026-12-17'

@@ -1,0 +1,48 @@
+name: AI VERIFY
+slug: ai-verify
+url: https://ai-verify-web-beta.pointypivot1024.chatgpt.site/
+llms_txt: https://ai-verify-web-beta.pointypivot1024.chatgpt.site/llms.txt
+llms_txt_status: published
+category: evaluation
+subcategory: source-text-verification
+tagline: Browser-local checks of quotations, numeric fields and dates against supplied source text.
+description: |
+  AI VERIFY is an actively developed beta for checking literal quotations,
+  complete numeric fields and calendar dates against source text supplied
+  by a person or agent. The public Web demo is free and requires no login.
+  Verification inputs are processed in the browser without an input-upload
+  or persistent-history operation in the application.
+
+  Results are PASS, FAIL or UNKNOWN, with per-check reasons and evidence.
+  PASS means literal or anchored-field agreement, not truth, semantic support
+  or source authenticity. Numeric and date checks require uniquely identifying
+  before/after anchors; numeric checks include currency and units. It does not
+  retrieve URLs/PDFs or perform arbitrary unit conversion.
+
+  The site publishes an English llms.txt, a bilingual agent guide, input
+  schemas and three synthetic examples. Browser WebMCP integration is
+  experimental and client compatibility is not established. A separate public
+  MCP beta exposes two read-only tools at /api/mcp without an API key.
+  Remote tool inputs are processed on a server, unlike the browser demo.
+  Client setup guides and ZIPs are available at
+  https://ai-verify-web-beta.pointypivot1024.chatgpt.site/connect.html#downloads .
+  Target-client installation and public-directory approval remain unverified.
+  An SDK is not available. Documentation and public feedback are at
+  https://github.com/norihisa5/ai-verify .
+features:
+  - Literal quotation matching with NFC and whitespace normalization
+  - Numeric fields including currency and units, and complete calendar dates
+  - PASS, FAIL and UNKNOWN with reasons, evidence and a normalized text hash
+  - Free browser-local demo using public or synthetic source material
+  - Agent-readable guide, JSON input schemas and synthetic request examples
+use_cases:
+  - Compare quotes, amounts and dates in an AI-generated report with a public source excerpt
+  - Route mismatches and uncheckable fields to manual review before sharing a report
+  - Evaluate input preparation and rechecking effort in a research-agent workflow
+license: commercial
+deployment: local
+platforms: [web]
+tags: [source-verification, quotations, numeric-fields, dates, browser-local, beta]
+maintainer: AI INFRA LAB
+added: '2026-12-17'
+

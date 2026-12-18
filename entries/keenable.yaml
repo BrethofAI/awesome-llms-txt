@@ -1,0 +1,42 @@
+name: Keenable
+slug: keenable
+url: https://keenable.ai
+repository: https://github.com/keenableai/keenable-mcp
+llms_txt: https://docs.keenable.ai/llms.txt
+llms_full_txt: https://docs.keenable.ai/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: web-search-api
+
+tagline: Web search and page fetch for AI agents, with official SDKs, a CLI and a hosted MCP server.
+
+description: |
+  Keenable is a search API built for AI agents. Search returns ranked results with
+  titles, URLs and snippets from Keenable's own web index, and fetch reads up to 20
+  URLs in one call and returns each page as clean markdown, optionally answering a
+  prompt about the page instead.
+
+  It ships official Python (`pip install keenable`), TypeScript (`npm install
+  keenable`), Go and Rust SDKs, a command-line tool (keenable-cli) and a hosted MCP
+  server at https://api.keenable.ai/mcp. Each organization gets 100K requests a month
+  free with an API key; a rate-limited keyless pool is also available.
+
+features:
+  - Web search with site, domain-exclusion and publish-date filters
+  - Page fetch that returns clean markdown, up to 20 URLs per call
+  - Official SDKs for Python, TypeScript, Go and Rust
+  - keenable-cli for search and fetch from the terminal
+  - Hosted MCP server (search_web_pages, fetch_page_content)
+
+use_cases:
+  - Giving a coding or research agent live web search through MCP
+  - Grounding RAG pipelines in fresh pages returned as markdown
+  - Searching and reading the web from shell scripts with the CLI
+
+license: freemium
+deployment: saas
+platforms: [web, linux, macos, windows]
+tags: [search-api, web-search, mcp, agents, markdown]
+maintainer: Keenable
+added: 2026-12-08

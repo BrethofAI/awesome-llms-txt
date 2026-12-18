@@ -1,0 +1,34 @@
+name: SoulBridge
+slug: soulbridge
+url: https://soulbridge.cognme.com
+llms_txt: https://soulbridge.cognme.com/llms.txt
+llms_full_txt: https://soulbridge.cognme.com/llms-full.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: browser-webgl-onnx-pet-memorial
+
+tagline: Privacy-first pet loss memorial app and free zero-upload 3D WebGL & HEIC browser studio.
+
+description: |
+  SoulBridge by Cognme is a multilingual pet loss memorial application on iOS and Android across 18 languages, paired with three 100% free, zero-upload browser remembrance tools.
+
+  Its web studio runs U2-Net ONNX background segmentation, 3D WebGL particle rendering, and WebAssembly HEIC-to-PNG decoding entirely inside the user's browser so pet photos never leave the device. It also exposes public read-only OpenAPI 3.0.3 and RFC 9727 API catalog endpoints.
+
+features:
+  - Client-side 3D WebGL and ONNX U2-Net Rainbow Bridge stardust video generator (/pet-stardust/)
+  - Zero-upload 1080px HTML5 Canvas pet memorial card maker with WebAssembly iPhone HEIC decoding (/pet-memorial-card/)
+  - 60+ categorized pet loss sympathy messages and 100 localized bereavement guides across 18 languages
+  - Public read-only OpenAPI 3.0.3 specification, RFC 9727 api-catalog, and structured JSON feeds
+
+use_cases:
+  - Creating a private printable pet memorial tribute card or 3D Rainbow Bridge video without uploading photos to a cloud server
+  - Retrieving structured pet bereavement etiquette, sympathy messages, and mobile memorial app comparisons
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [pet-memorial, webgl, onnx, heic, privacy-first, openapi]
+
+maintainer: Cognme
+added: 2026-12-12

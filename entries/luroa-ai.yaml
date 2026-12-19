@@ -1,0 +1,34 @@
+name: Luroa AI
+slug: luroa-ai
+url: https://luroa.ai
+repository: https://github.com/ck1387/luroa-audio-video-skill
+llms_txt: https://luroa.ai/llms.txt
+llms_full_txt: https://luroa.ai/llms-full.txt
+llms_txt_status: published
+
+category: image-generation
+subcategory: dual-engine-image-and-native-audio-video
+
+tagline: Unlimited AI image (GPT Image 2.6/2.5) and native-audio video (MiniMax H3) studio with one-click Animate with Sound.
+
+description: |
+  Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.
+
+  Luroa pairs two unlimited engines inside one browser studio: GPT Image 2.6 (1K/2K/4K) plus GPT Image 2.5 editing for stills, and MiniMax H3 (480p/768p, 4-15 seconds with synchronized voice, foley, and room acoustics across 8 aspect ratios) for video. Creators can move any still straight into native-sound video with one-click Animate with Sound, and AI agents can inspect live plans and public specs via /llms.txt, /llms-full.txt, /pricing.md, and /openapi.json.
+
+features:
+  - Unlimited GPT Image 2.6 (1K/2K/4K) stills and GPT Image 2.5 editing on paid plans
+  - Unlimited MiniMax H3 (480p/768p, 4-15s) video with native synchronized audio and dialogue
+  - One-click Animate with Sound still-to-video pipeline plus browser-local utility tools
+  - Public machine-readable discovery endpoints (/llms.txt, /llms-full.txt, /pricing.md, /openapi.json)
+
+use_cases:
+  - Generating 4K print-sharp visuals and immediately animating them into spoken clips with room sound
+  - Producing flat-rate social reels, product demos, and talking-photo clips without per-run credit tracking
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [image-generation, video-generation, native-audio, talking-photo, llms-txt, mcp]
+maintainer: Luroa Studio
+added: 2026-12-19

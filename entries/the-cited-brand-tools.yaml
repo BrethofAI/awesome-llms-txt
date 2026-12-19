@@ -1,0 +1,35 @@
+name: The Cited Brand Tools
+slug: the-cited-brand-tools
+url: https://tools.thecitedbrand.com/
+llms_txt: https://tools.thecitedbrand.com/llms.txt
+llms_txt_status: published
+category: desktop-apps
+subcategory: ai-search-visibility
+tagline: Free llms.txt, AI crawler and schema tools for AI search visibility - no signup, runs in your browser.
+description: |
+  The Cited Brand Tools is a free suite of AI search visibility (GEO/AEO)
+  utilities by The Cited Brand. It generates and validates llms.txt files,
+  checks whether AI crawlers can reach a site, and generates schema markup,
+  helping sites become discoverable and citable by AI search engines and
+  LLM-powered agents.
+
+  All tools are free with no signup and run entirely in the browser, so no
+  data leaves the user's machine. The site publishes its own llms.txt at
+  https://tools.thecitedbrand.com/llms.txt.
+features:
+  - llms.txt generator that builds a spec-compliant llms.txt from a site's pages
+  - llms.txt validator that checks structure and formatting against the spec
+  - AI crawler checker covering 23 named AI crawlers with a 0-100 access score
+  - Schema markup generator for 16 structured-data types
+  - robots.txt checker and generator tuned for AI crawler access
+  - AI crawler monitoring to spot when crawler access changes
+use_cases:
+  - Making a website discoverable and citable by AI search engines
+  - Checking whether AI crawlers are blocked by robots.txt or server rules
+  - Adding llms.txt and schema markup without writing them by hand
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [llms-txt, geo, aeo, ai-search, schema, ai-crawlers, robots-txt, seo]
+maintainer: The Cited Brand
+added: 2026-12-03

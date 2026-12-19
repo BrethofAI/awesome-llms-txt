@@ -1,0 +1,39 @@
+name: Chargezen One AEO
+slug: chargezen-one-aeo
+url: https://chargezen.com/one/aeo
+llms_txt: https://chargezen.com/llms.txt
+llms_full_txt: https://chargezen.com/llms-aeo.md
+llms_txt_status: published
+category: observability
+subcategory: ai-search-visibility
+tagline: Full-stack AEO visibility monitoring, edge AI crawler log analytics, MCP tools, and Citation Outreach Radar.
+description: |
+  Chargezen One AEO tracks brand mentions and citations across ChatGPT, Claude,
+  Perplexity, Gemini, Google AI Overviews, and AI Mode on every tier, with
+  zero-markup BYOK ($99/mo or $19 one-time 7-day audit teaser) or managed Finn
+  credits ($199/mo Managed Pro, $349/mo Agency Unlimited with unlimited
+  workspaces).
+
+  Beyond passive monitoring, it ingests server-side Cloudflare/Edge Worker AI
+  bot logs (GPTBot, OAI-SearchBot, Claude-SearchBot, PerplexityBot), fuses
+  Google Search Console and GA4 AI referral data, runs a live pre-send verified
+  Citation Outreach Radar, publishes static markdown-mirrored guides with
+  automatic Bing IndexNow, and exposes MCP and REST API tooling. It also offers
+  free zero-signup utilities including an llms.txt & AI crawler validator and a
+  Chrome AEO Inspector extension.
+features:
+  - Multi-engine AI visibility tracking across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews on all tiers
+  - Zero-markup BYOK mode (0 Finn credits per run) alongside managed Finn credits and Consumer-UI fidelity mode
+  - Server-side Cloudflare/Edge Worker AI bot log analytics separating training vs. search/user-fetch crawlers
+  - Citation Outreach Radar with live <= 15-minute pre-send page verification
+  - MCP server, REST API, and free zero-signup llms.txt & AI crawler validator
+use_cases:
+  - Audit and benchmark brand citations across major LLMs without enterprise sales gates or Claude add-on surcharges
+  - Verify whether GPTBot, OAI-SearchBot, Claude-SearchBot, and PerplexityBot are actually crawling and indexing key pages
+  - Run multi-client agency AEO programs with unlimited workspaces and white-label public scorecards
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [aeo, geo, ai-visibility, llms-txt, bot-analytics, mcp, citation-outreach]
+maintainer: Chargezen
+added: '2026-12-13'

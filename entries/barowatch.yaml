@@ -1,0 +1,43 @@
+name: BaroWatch
+slug: barowatch
+url: https://barowatch.com
+repository: https://github.com/StoicEnso/barowatch-mcp
+llms_txt: https://barowatch.com/llms.txt
+llms_full_txt: https://barowatch.com/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: weather-telemetry-api
+
+tagline: Free read-only barometric pressure velocity API, iCal feeds, and remote MCP server powered by Open-Meteo and MET Norway.
+
+description: |
+  BaroWatch provides read-only 96-hour barometric pressure-drop velocity
+  telemetry, ambient surface pressure vs. MSL comparisons, localized US AQI
+  and Canadian AQHI readings, pre-front fishing bite windows, and .ics
+  calendar alert feeds powered by Open-Meteo, MET Norway Locationforecast
+  2.0, EPA AirNow, and NOAA NWS.
+
+  For AI agents it publishes structured llms.txt and llms-full.txt files,
+  an OpenAPI 3.1.0 specification at /openapi.json, a public REST lookup at
+  /api/lookup, and a hosted Streamable HTTP remote MCP server at
+  https://barowatch.com/mcp with no authentication required.
+
+features:
+  - Hosted Streamable HTTP remote MCP server at /mcp (no auth required)
+  - 96-hour barometric pressure-drop velocity REST API and .ics calendar feeds
+  - Live OpenAPI 3.1.0 specification (/openapi.json), llms.txt, and llms-full.txt
+
+use_cases:
+  - Assistants checking upcoming 3h and 6h barometric pressure drops for weather-sensitive planning
+  - Anglers querying pre-front pressure windows for local lakes and towns
+  - Developers subscribing to city-level pressure forecast .ics feeds
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [weather, barometric-pressure, air-quality, fishing, mcp, api, open-data]
+
+maintainer: Luli Labs Limited
+added: 2026-12-19
+verified: '2026-12-19'

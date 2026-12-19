@@ -1,0 +1,40 @@
+name: Santa Home Cam
+slug: santa-home-cam
+url: https://santahomecam.com/
+llms_txt: https://santahomecam.com/llms.txt
+llms_full_txt: https://santahomecam.com/llms-full.txt
+llms_txt_status: published
+category: video-gen
+subcategory: security-camera-holiday-video
+tagline: Turn an empty living room or front porch photo into 8s night-vision Santa or Holiday Elf security camera videos.
+description: |
+  Santa Home Cam turns a single photo of an empty living room or front porch
+  into realistic 8-second monochrome infrared night-vision home security camera
+  footage of Santa Claus or a Dec 1-24 Holiday Elf. Parents can optionally
+  upload a photo of their real wrapped gift box and enter a custom TO: NAME
+  gift tag in any language, then inspect 2 free daily static previews before
+  rendering video to verify room layout and tag spelling.
+
+  Front Porch / Ring Doorbell mode includes an in-browser 155-degree optical
+  barrel fisheye transform so ordinary smartphone porch photos match Ring
+  doorbell geometry without needing doorbell hardware or a Ring Protect plan.
+  No children's faces are uploaded, room photos auto-delete after 24 hours and
+  are never used for AI training, and one-time credit packs start at $7.99 with
+  no subscriptions and automatic credit refunds on render failure.
+features:
+  - "Three modes: Living Room Santa, Front Porch / Ring Doorbell Santa, and Dec 1-24 Holiday Elf"
+  - "2 free daily static night-vision previews to verify room layout, real gift wrap, and multilingual TO: NAME gift tags before paying"
+  - In-browser Auto 155-degree Ring Doorbell Lens transform for flat smartphone porch photos
+  - Dual-keyframe perspective anchoring and child-safe fullscreen playback view without watermarks or AI labels
+  - Zero children's faces required, 24-hour automatic photo deletion, one-time credit packs from $7.99 (no subscription)
+use_cases:
+  - Create realistic Christmas Eve Santa caught on camera footage inside a family's actual living room
+  - "Generate a 2:10 AM Ring doorbell Santa clip from an ordinary smartphone front porch photo"
+  - Produce nightly Dec 1-24 Elf on the Shelf caught moving on security camera clips
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [video-generation, image-to-video, santa-cam, ring-doorbell, elf-on-the-shelf, holiday, night-vision]
+maintainer: Santa Home Cam
+added: '2026-12-03'
+verified: '2026-12-03'

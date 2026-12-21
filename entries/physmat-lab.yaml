@@ -1,0 +1,43 @@
+name: PhysMat Lab
+slug: physmat-lab
+url: https://physmatlab.com/wish.html
+repository: https://github.com/physmat-lab/wishengine-core
+llms_txt: https://physmatlab.com/llms.txt
+llms_full_txt: https://physmatlab.com/llms-full.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: verification-and-guardrails
+
+tagline: Zero-login Streamable HTTP MCP gateway, deterministic code-ratchet guardrails, and verifiable 8-domain pipelines.
+
+description: |
+  PhysMat Lab publishes WishEngine (`wishengine-core`) and a hosted
+  Streamable HTTP MCP server at `https://api.physmatlab.com/mcp` exposing 13
+  tools for AI coding agents and engineering workflows.
+
+  Capabilities include deterministic AST code-ratchet auditing
+  (`audit_code_ratchet`), traceback token compression
+  (`compress_traceback`), NVIDIA GPU roofline estimation
+  (`estimate_gpu_roofline`), SHA-256 deliverable guardrail verification
+  (`verify_deliverable_guardrail`), and an open `.wish` primitive contract
+  specification across 8 domains.
+
+features:
+  - Hosted Streamable HTTP (2025-03-26) remote MCP endpoint at https://api.physmatlab.com/mcp with 13 tools
+  - Zero-login single-call access and optional Ed25519 .aid cryptographic receipts
+  - Open-source MIT Python core CLI (`wishengine-core`) with 8-domain verification seeds
+  - Live `llms.txt` and `llms-full.txt` endpoints at https://physmatlab.com/
+
+use_cases:
+  - Auditing AI-generated code diffs for stubbing, fake tests, and ratchet regressions
+  - Compressing verbose stack traces and CI logs before sending them to an LLM
+  - Estimating GPU roofline bottlenecks and running verifiable physical or numerical pipelines
+
+license: freemium
+deployment: saas
+platforms: [web, linux, windows, macos]
+tags: [mcp, code-ratchet, verification, guardrails, gpu-roofline, physical-ai, llms-txt]
+
+maintainer: PhysMat Lab
+added: 2026-12-21

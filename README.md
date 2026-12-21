@@ -291,6 +291,7 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
   <sub>★ 70.1k · v2.2.1 (2026-09-25)</sub>
 - **[Brethof Brain](https://brethof.ai/brain/)** — ❌ llms.txt  
   Memory for AI agents that is already there when a session starts — curated records, rules and the full history of what was said; on your own machine or in our cloud, encrypted under a key only you hold. Disclosure: maintained by us.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Embeddings
 

@@ -1,0 +1,50 @@
+name: Physis
+slug: physis
+url: https://physis-ai1.github.io/physis/
+repository: https://github.com/physis-AI1/physis
+llms_txt: https://physis-ai1.github.io/physis/llms.txt
+llms_txt_status: published
+
+category: evaluation
+subcategory: scientific-claim-verification
+
+tagline: Conservation-checked formal language and zero-dependency TypeScript AST validator that gives AI physical claims a deterministic admissible / undetermined / inadmissible verdict.
+
+description: |
+  Physis (v1.4.7) is a compact, machine-checkable notation for observable
+  natural phenomena, created by Kaum Batty. It is built from 8 frozen
+  primitives and 4 typed connectors, defined by a closed EBNF grammar,
+  parsed into an abstract syntax tree, and checked against four
+  conservation and admissibility laws: control-volume balance closure
+  (C1), the Second Law of Thermodynamics (C2), symmetry-breaking
+  consistency for phase transitions (C3), and the Landauer erasure floor
+  (C4). Every expression receives a deterministic three-valued verdict:
+  admissible, undetermined (needs more information), or inadmissible.
+
+  The reference validator is strict, erasable TypeScript with zero
+  external dependencies and runs on Node.js 24 or newer. It is intended
+  as a fast sanity check and symbolic guardrail for scientific reasoning
+  agents: an agent writes its physical claim in Physis, and the validator
+  flags claims that break syntax, typing, or a conservation law before
+  they are passed on. The specification is archived on Zenodo
+  (DOI 10.5281/zenodo.25468744). The specification and documentation are
+  licensed CC BY 4.0; the validator code is MIT.
+
+features:
+  - Closed EBNF grammar with 8 frozen primitives and 4 typed connectors
+  - AST parser and deterministic three-valued (admissible / undetermined / inadmissible) verdicts
+  - Four conservation and admissibility checks (C1-C4), combined with Kleene three-valued logic
+  - Zero-dependency TypeScript validator with a 68-test suite
+  - Blind-test benchmark corpus for machine reading of the specification
+
+use_cases:
+  - Checking AI-generated physical claims for conservation-law violations before acting on them
+  - Symbolic guardrail for scientific reasoning agents
+  - Canonical, parseable annotation of papers, experiments, and hypotheses
+
+license: open-source
+deployment: cli
+platforms: [linux, windows, macos]
+tags: [evaluation, verification, physics, formal-language, conservation-laws, guardrails, scientific-ai, typescript]
+maintainer: Kaum Batty
+added: 2026-12-20

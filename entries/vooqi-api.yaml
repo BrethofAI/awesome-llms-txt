@@ -1,0 +1,35 @@
+name: Vooqi API (伍六七API)
+slug: vooqi-api
+url: https://vooqi.xyz/
+llms_txt: https://vooqi.xyz/llms.txt
+llms_txt_status: missing
+category: llm-gateways
+subcategory: hosted-api-relay
+tagline: Hosted multi-model API relay with public pricing and integration documentation.
+description: |
+  Vooqi API (伍六七API) is a commercial hosted API relay for developers.
+  Its public model catalog lists GPT, Claude, Gemini, Grok and DeepSeek
+  model families, with prices and access groups. Public documentation
+  describes API-key creation, base URLs, text requests and image generation.
+
+  API use requires an account, a site API key and an eligible access group.
+  Model availability and permissions depend on the selected key. The
+  public catalog and documentation can be read without signing in.
+
+  This is operator-submitted metadata for a recently launched service.
+  Model labels and capabilities reflect the published catalog and docs;
+  upstream authorization, model identity, quality and latency have not
+  been independently verified.
+features:
+  - Public model catalog with prices organized by access group
+  - API-key-based access to hosted text and image endpoints described in the docs
+  - Public integration guides for applications and developer clients
+use_cases:
+  - Compare the published model groups and prices before choosing an API relay
+  - Integrate an application using the site's documented API endpoints
+license: paid
+deployment: saas
+platforms: [web]
+tags: [api, relay, llm, multimodal]
+maintainer: 伍六七
+added: 2026-12-22

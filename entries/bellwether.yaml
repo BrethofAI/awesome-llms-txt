@@ -1,0 +1,44 @@
+name: Bellwether by Chargezen
+slug: bellwether
+url: https://chargezen.com/bellwether
+llms_txt: https://chargezen.com/llms.txt
+llms_full_txt: https://chargezen.com/llms-aeo.md
+llms_txt_status: published
+category: observability
+subcategory: ai-search-visibility
+tagline: Full-stack AEO & consensus intelligence across 8 AI engines, edge bot logs, MCP tools, and Citation Outreach Radar.
+description: |
+  Bellwether by Chargezen tracks brand mentions, citations, and sentiment across
+  8 AI answer engines — ChatGPT, Anthropic Claude (included on every tier),
+  Perplexity, Gemini, Google AI Mode, Google AI Overviews, Bing Copilot Search,
+  and Meta AI. Teams can start with a free zero-login AI Search Readiness Audit
+  at https://chargezen.com/bellwether/report, a $19 one-time 7-day teaser
+  (5,000 managed Finn credits included, read-only forever after 7 days), $99/mo
+  Own Keys / BYOK (0 Finn credits per run on ChatGPT, Claude, Perplexity, and
+  Gemini with own keys; 5 credits on the other 4 engines; unlimited tracked
+  prompts), $199/mo Managed Pro (75,000 Finn credits + MCP/API), or $349/mo
+  Agency Unlimited (unlimited client workspaces and 250 white-label scorecards).
+
+  Beyond passive monitoring, Bellwether ingests server-side Cloudflare/Edge
+  Worker AI bot logs (GPTBot, OAI-SearchBot, Claude-SearchBot, PerplexityBot),
+  fuses Google Search Console and GA4 AI referral data, pairs live social
+  listening with a <= 15-minute pre-send verified Citation Outreach Radar,
+  publishes static markdown-mirrored guides with automatic Bing IndexNow, and
+  exposes MCP and REST API tooling. Free zero-signup utilities include an
+  llms.txt & AI crawler validator and a Chrome AEO Inspector extension.
+features:
+  - 8-engine AI visibility tracking (ChatGPT, Claude on all tiers, Perplexity, Gemini, Google AI Mode, AI Overviews, Bing Copilot, Meta AI)
+  - Free instant AI Search Readiness Audit (/bellwether/report) plus $19 7-day teaser (5,000 managed Finn credits) and $99/mo Own Keys / BYOK
+  - Server-side Cloudflare/Edge Worker AI bot log analytics separating training vs. search/user-fetch crawlers
+  - Citation Outreach Radar with mandatory <= 15-minute live pre-send verification from customer-owned mailboxes
+  - MCP server, REST API, and free zero-signup llms.txt & AI crawler validator
+use_cases:
+  - Audit and benchmark brand citations across 8 major LLMs without enterprise sales gates or Claude add-on surcharges
+  - Verify whether GPTBot, OAI-SearchBot, Claude-SearchBot, and PerplexityBot are actually crawling and indexing key pages
+  - Run multi-client agency AEO programs with unlimited workspaces and white-label /bellwether-report/:token scorecards
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [aeo, geo, bellwether, ai-visibility, llms-txt, bot-analytics, mcp, citation-outreach]
+maintainer: Chargezen
+added: '2026-12-22'

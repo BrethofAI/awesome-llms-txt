@@ -1,0 +1,33 @@
+name: Cofria Extract
+slug: cofria-extract
+url: https://www.cofria.ai
+llms_txt: https://www.cofria.ai/llms.txt
+llms_full_txt: https://www.cofria.ai/llms-full.txt
+llms_txt_status: published
+
+category: ocr-doc-parsing
+
+tagline: Extracts fields from PDFs with page and verbatim quote as evidence for each value.
+
+description: |
+  Cofria Extract reads PDFs, including scanned and long ones, and returns the requested
+  fields as JSON and Markdown. Each field has a status (found, not_found, unreadable),
+  the page and the verbatim quote from the document. Data that is not in the document
+  comes back empty. It is built in Brazil for Brazilian documents.
+
+features:
+  - Field extraction from PDFs, including scanned and long documents
+  - Status, page number and verbatim quote for each field
+  - JSON and Markdown output through an HTTP API
+
+use_cases:
+  - Extracting data from contracts and other PDFs when each value must be checked against the source
+  - Turning a document into Markdown for an agent to read
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [document-extraction, pdf, ocr, brazil, api]
+
+maintainer: Cofria
+added: 2026-12-24

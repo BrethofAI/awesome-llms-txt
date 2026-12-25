@@ -1,0 +1,29 @@
+name: Routara
+slug: routara
+url: https://routara.ai
+llms_txt: https://routara.ai/llms.txt
+llms_full_txt: https://routara.ai/llms-full.txt
+llms_txt_status: published
+category: llm-gateways
+tagline: Hosted API for choosing and calling models from an OpenAI-compatible client.
+description: |
+  Routara exposes a model catalog and chat completions at https://api.routara.ai/v1.
+  A developer can specify a catalog ID for a repeatable model choice or use
+  routara/smart-route to select an eligible text model. Fallback models can be
+  supplied separately in the X-Fallback-Models header.
+  The companion MCP server runs locally over stdio and calls the hosted service
+  using a Routara key. API usage is metered.
+features:
+  - Lists the model IDs available to an API key.
+  - Accepts OpenAI SDK chat requests with explicit or routed model selection.
+  - Exposes chat, image and video operations to local MCP clients.
+use_cases:
+  - Compare model responses from one Python application using the same SDK.
+  - Configure fallback models separately from the primary model.
+  - Check a video job's status from an MCP client.
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [llm-gateway, openai-compatible, routing, mcp]
+maintainer: Routara
+added: 2026-12-25

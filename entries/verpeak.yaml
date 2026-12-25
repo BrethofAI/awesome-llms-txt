@@ -1,0 +1,49 @@
+name: Verpeak
+slug: verpeak
+url: https://verpeak.com
+llms_txt: https://verpeak.com/llms.txt
+llms_full_txt: https://verpeak.com/llms-full.txt
+llms_txt_status: published
+
+category: observability
+subcategory: ai-search-visibility
+
+tagline: AI search visibility, 42-crawler readiness, and a 6-tool read-only remote MCP server across 10 AI engines.
+
+description: |
+  Verpeak measures how brands, products, and domains appear inside answers from
+  10 AI engines: ChatGPT, Perplexity, Google Gemini, Google AI Overviews, Google
+  AI Mode, Microsoft Copilot, Meta AI, DeepSeek, Claude, and Grok. It also checks
+  whether 42 AI crawler user-agents can fetch robots.txt, llms.txt, pricing.md,
+  and homepage structured data, and exposes 6 read-only diagnostic tools over
+  Streamable HTTP MCP at https://verpeak.com/api/mcp with OpenAPI 3.1, RFC 9727
+  API Catalog, and MCP Server Card discovery files.
+
+  Verpeak publishes open CC BY 4.0 benchmark datasets covering 100 brands, 15
+  GEO vendors, and 25 Indian D2C brands and agencies, plus 9 free no-login browser
+  tools (including an AI bots checker, llms.txt generator, pricing.md validator,
+  and JSON-LD checker). The Free plan costs $0 with 1 seat and 10 audit prompts.
+  Paid plans start at $99/mo (Starter, 2 seats, 50 prompts), $249/mo (Growth, 5
+  seats, 150 prompts), and $549/mo (Agency, 10 seats, 350 prompts), with annual
+  discounts of about 17% and extra seats at $20/seat/mo.
+
+features:
+  - Tracks brand mentions, citations, and sentiment across 10 AI engines (8 daily-selectable plus weekly deep checks covering Claude and Grok)
+  - Checks 42 AI crawler user-agents, llms.txt, pricing.md, and JSON-LD product offers across 44 locales in 19 countries
+  - Exposes 6 read-only remote MCP tools at https://verpeak.com/api/mcp with bearer API key authentication
+  - Publishes OpenAPI 3.1, RFC 9727 api-catalog, MCP Server Card, OKF v0.1 bundle, RSS, and Content-Signal headers
+  - Includes 9 free no-login web tools and CC BY 4.0 downloadable CSV and JSON research benchmarks
+
+use_cases:
+  - Checking why ChatGPT, Perplexity, or Claude skips a domain or shopping product page
+  - Auditing client domains for AI crawler blocks, soft-404 llms.txt files, and missing pricing.md
+  - Querying brand visibility diagnostics directly from Claude, Cursor, or other MCP clients
+  - Tracking multi-market citation share across English and non-English locales
+
+license: freemium
+deployment: saas
+platforms: [web]
+tags: [geo, aeo, ai-search, seo, llms-txt, mcp, remote-mcp, crawlers, observability]
+maintainer: Verpeak
+added: '2026-12-25'
+verified: '2026-12-25'

@@ -501,6 +501,54 @@ automatically failing over from a cloud provider to a local one.
 
 ---
 
+## MartLLM
+
+**URL:** https://martllm.com
+**llms.txt:** https://martllm.com/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas  |  Platforms: web
+**Tags:** gateway, multi-provider, pricing, quote, media-generation, openai-compatible, mcp
+
+*One prepaid API key for text, image, video, music and speech models, where a request is priced before it runs.*
+
+MartLLM is one OpenAI- and Anthropic-compatible endpoint in front of several
+hundred third-party models: chat, image, video, music, speech and
+transcription. Model ids contain a slash and each one lists its live price,
+so a caller can see what a model costs before choosing it.
+
+The distinguishing part is `quote`. It takes the same body as a generation
+request and returns `cost_usd` and `max_cost_usd`, a ceiling for that one
+call, without generating anything and without charging. `validate: true` on a
+real generation request does the same thing and also reports what the API
+corrected and the request exactly as priced. Image, video, music and speech
+are each quoted the same way. That makes an agent able to check the price
+first and decide, rather than discovering the bill afterwards.
+
+A keyless public MCP endpoint exposes `list_models`, `get_model` and `quote`,
+so model discovery and pricing need no account at all. Generation needs
+prepaid balance. Accounts start at $0 with card top-ups from $5, and there is
+no free tier, which is worth stating plainly here.
+
+MartLLM does not run the models itself; each request goes to a third-party
+provider and is billed at the price shown, with no fee added on top. Failed
+requests are not billed, and a request that would fail is refused the same
+way at quote time.
+
+**Features:**
+- Quote before spending, per call, with a `max_cost_usd` ceiling
+- `validate: true` dry run that also returns the corrected request
+- OpenAI and Anthropic compatible endpoints
+- MCP server with 63 tools, and a keyless public endpoint for pricing
+- Model fallback chains, provider routing and request tags
+- Live per-model prices on the model list
+
+**Use cases:**
+- An agent that must price a media job before committing to it
+- One key and one integration for chat plus image, video, music and speech
+- Checking a long list of model offers by price without spending anything
+- Workflow steps where the cost ceiling matters more than the model identity
+
+---
+
 ## OpenRouter
 
 **URL:** https://openrouter.ai

@@ -2,7 +2,7 @@
 
 > A curated list of AI tools, platforms, and services that publish `llms.txt` — making them discoverable to AI agents doing research on behalf of human users.
 
-**134 entries** — 77 with full descriptions, 57 stubs. **106** currently publish a working `llms.txt`.
+**135 entries** — 78 with full descriptions, 57 stubs. **107** currently publish a working `llms.txt`.
 
 ## Why this list exists
 
@@ -29,7 +29,7 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 ## Contents
 
 - [Inference Runtimes](#inference-runtimes) (13)
-- [LLM Gateways](#llm-gateways) (3)
+- [LLM Gateways](#llm-gateways) (4)
 - [Agent Frameworks](#agent-frameworks) (12)
 - [Agent SDKs](#agent-sdks) (4)
 - [Coding Agents](#coding-agents) (14)
@@ -95,6 +95,8 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - **[LiteLLM](https://www.litellm.ai)** — ✅ llms.txt  
   Unified OpenAI-compatible proxy and SDK that routes calls across 100+ LLM providers with load balancing, fallbacks, and cost tracking.  
   <sub>★ 64.6k · v1.112.2 (2026-12-04)</sub>
+- **[MartLLM](https://martllm.com)** — ✅ llms.txt  
+  One prepaid API key for text, image, video, music and speech models, where a request is priced before it runs.
 - **[OpenRouter](https://openrouter.ai)** — ✅ llms.txt 🚧 stub  
   One API for hundreds of models from many providers, with routing and fallbacks and no subscription.
 

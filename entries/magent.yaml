@@ -1,0 +1,12 @@
+name: Magent
+slug: magent
+url: https://magentlab.com
+llms_txt: https://magentlab.com/llms.txt
+llms_txt_status: published
+category: web-search-for-agents
+subcategory: clinical-calculators-and-code-lookup
+tagline: 844 clinical tools for AI agents (842 cited calculators + ICD-10-CM, RxNorm, LOINC) via MCP and x402.
+description: |
+  Magent gives AI agents 844 tools: 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup.
+  Paid per call ($0.005 USDC on Base via x402) or via MCP (npx -y @magentlab/mcp / https://api.magentlab.com/mcp).
+  Not a medical device. Not a diagnosis or dosing recommendation.

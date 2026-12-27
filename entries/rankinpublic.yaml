@@ -1,0 +1,25 @@
+name: RankInPublic
+slug: rankinpublic
+url: https://rankinpublic.xyz
+repository: https://github.com/sonnet35/rankinpublic-agents
+llms_txt: https://rankinpublic.xyz/llms.txt
+llms_txt_status: published
+category: workflow-tools
+description: >-
+  Curated SaaS and web product directory (Ahrefs DR 55) with a public keyless
+  Agent Submission API (POST /api/agent/submit), OpenAPI 3.1 spec, and
+  machine-readable /llms.txt documentation for AI agents.
+features:
+  - Keyless public JSON submission API (no account, login, CAPTCHA, or API key)
+  - Machine-readable /llms.txt, /llms-full.txt, and /openapi.json endpoints
+  - Free instant nofollow listing and free permanent DR 55 dofollow via badge or social mention
+  - Installable Agent Skill (npx skills add sonnet35/rankinpublic-agents)
+use_cases:
+  - Programmatically submit a SaaS or web product from an AI coding or marketing agent
+  - Verify homepage badges or social mentions for permanent dofollow backlinks
+license: proprietary
+deployment: cloud
+tags: [directory, saas, launchpad, seo, agent-api, llms-txt]
+maintainer: sonnet35
+added: '2026-12-27'
+verified: '2026-12-27'

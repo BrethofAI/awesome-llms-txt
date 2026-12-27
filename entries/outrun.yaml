@@ -1,0 +1,31 @@
+name: Outrun AI
+slug: outrun
+url: https://outrun.to/
+llms_txt: https://outrun.to/llms.txt
+llms_txt_status: published
+
+category: llm-gateways
+subcategory: hosted-multi-model-api
+tagline: One prepaid API key for text, image, video and speech models from multiple providers.
+description: |
+  Outrun is a commercial hosted API for developers and creative teams. It exposes
+  text and media model families through a single prepaid USD balance and supports
+  OpenAI Chat Completions, OpenAI Responses, Anthropic Messages and Gemini native
+  API formats.
+
+  Public documentation includes model IDs, published usage-based prices, client
+  setup guides and model status. Eligible new accounts receive trial API credit;
+  continued usage is paid rather than requiring a subscription.
+features:
+  - One account balance and API key for multiple model families
+  - OpenAI-compatible and supported native API endpoints
+  - Published rates and live model status
+  - Text, image, video and speech model capabilities
+use_cases:
+  - Integrate AI models into an application with one prepaid API key
+  - Connect compatible coding clients or SDKs to a hosted multi-model endpoint
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [llm, api, gateway, multimodal, prepaid]
+added: 2026-12-27

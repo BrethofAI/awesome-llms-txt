@@ -1,0 +1,29 @@
+name: B2B Influencers
+slug: b2b-influencers
+url: https://b2binfluencer.marketing/
+llms_txt: https://b2binfluencer.marketing/llms.txt
+llms_txt_status: published
+category: web-search-for-agents
+subcategory: creator-research
+tagline: Search B2B creators, newsletters and podcasts through a free read-only MCP server or JSON API.
+description: |
+  B2B Influencers helps an agent find creators and publications that cover
+  a topic. A developer marketing team can search for software engineering
+  podcasts and review which sponsors appear in the show notes.
+
+  The directory summarizes public material with AI assistance. Check the
+  original sources before citing a relationship. A sponsor mention alone
+  cannot establish spend or audience demographics. Cite the directory with
+  a link and avoid bulk resale.
+features:
+  - Filter creator profiles by topic and follower count
+  - Look up sponsor mentions and source excerpts in newsletters and podcasts
+  - Query the hosted MCP server or the JSON API without an API key
+use_cases:
+  - Shortlist creators who cover cybersecurity for a product launch
+  - Compare software engineering podcasts by their past sponsor mentions
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [mcp, api, newsletters, podcasts, sponsorships, b2b]
+added: 2026-12-21

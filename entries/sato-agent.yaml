@@ -1,0 +1,29 @@
+name: Sato Agent
+slug: sato-agent
+url: https://satohub.ai/kit
+repository: https://github.com/satohubai/sato-agent
+llms_txt: https://satohub.ai/llms.txt
+llms_full_txt: https://satohub.ai/llms-full.txt
+llms_txt_status: published
+category: shell-tools
+tagline: Turn a CLI or MCP agent into an onchain agent for trading and payments within owner-set limits.
+description: |
+  Sato Agent gives an existing agent one interface for swaps, opt-in Hyperliquid perps,
+  gift cards, x402 payments, bridging and automation. The owner sets permissions and limits.
+  Live actions can incur fees and require separate setup.
+
+  To compare chain support without a wallet, run npx -y sato-agent@0.7.2 chains --json.
+  To connect an MCP client for lookups, use npx -y sato-agent@0.7.2 mcp --read-only.
+  The Sato Hub documentation index covers the wider project and links to the kit README.
+features:
+  - Structured CLI output and a local stdio MCP server
+  - Network-specific capabilities and spending limits
+  - Job lookup after an interrupted request
+use_cases:
+  - Compare swap and x402 support on Base and BNB Chain before choosing a network.
+  - Check the outcome of a payment by its job ID before retrying.
+license: open-source
+deployment: cli
+tags: [mcp, cli, x402, onchain, payments]
+maintainer: Sato Hub
+added: 2026-12-27

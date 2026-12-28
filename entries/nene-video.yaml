@@ -1,0 +1,9 @@
+name: NENE Video
+slug: nene-video
+url: https://nene.video
+llms_txt: https://nene.video/llms.txt
+llms_full_txt: https://nene.video/llms-full.txt
+llms_txt_status: published
+category: ai-media
+subcategory: video-generation
+description: Browser-based AI motion graphics and 60fps product launch video generator with a zero-auth remote MCP server.

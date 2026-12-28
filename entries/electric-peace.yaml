@@ -1,0 +1,27 @@
+name: Electric Peace
+slug: electric-peace
+url: https://electricpeace.xyz
+llms_txt: https://electricpeace.xyz/llms.txt
+llms_txt_status: published
+
+category: image-gen
+subcategory: agent-orderable-custom-art
+tagline: Custom art QR codes, GIFs, avatars and thumbnails that AI agents can order via MCP or REST.
+
+description: |
+  Electric Peace makes custom AI assisted art for businesses and creators, including art QR codes, animated GIFs, avatars and YouTube thumbnails. Its llms.txt lists the products, live prices and ordering steps. AI agents can list products and create orders through a remote MCP server at https://electricpeace.xyz/mcp (no API key) or through the REST API at POST https://electricpeace.xyz/api/v1/orders. Orders are paid on Stripe Checkout, nothing is generated before payment, and the digital files are emailed after payment.
+
+features:
+  - Remote MCP server (Streamable HTTP) with list_products, create_order and get_order_status, no API key
+  - REST ordering API with OpenAPI 3.1, a UCP manifest and an AI Catalog
+  - Stripe Checkout payment with automatic email delivery of digital files
+
+use_cases:
+  - A business asks its AI assistant to order an art QR code that opens its menu or website
+  - A creator orders YouTube thumbnails through an agent
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [mcp, agentic-commerce, qr-code, thumbnails, image-generation]
+added: 2026-12-28

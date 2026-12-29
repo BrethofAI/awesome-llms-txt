@@ -1,0 +1,32 @@
+name: Altworthy
+slug: altworthy
+url: https://altworthy.com
+llms_txt: https://altworthy.com/llms.txt
+llms_txt_status: published
+category: web-search-for-agents
+subcategory: software-directory
+tagline: Find alternatives to Big Tech apps and check who owns them through a hosted MCP server.
+description: |
+  Altworthy helps people switch away from Big Tech one app at a time. Ask for
+  alternatives to Gmail that offer a free plan, then check whether the options
+  have different owners. Each product page links to the sources for its facts
+  and records when they were checked.
+
+  The hosted MCP server at https://altworthy.com/mcp uses Streamable HTTP.
+  Ten lookup tools work without an account or API key. The daily limit is
+  1,000 products returned per person or address. Submitting a product, suggesting
+  a correction and checking its status require OAuth. Vendors can pay for
+  labeled placements.
+features:
+  - Filter alternatives by country, platform, open-source availability or self-hosting.
+  - Compare up to four products with dated sources for ownership, pricing and licensing.
+  - Look up the parent company behind a product and see which other products it makes.
+use_cases:
+  - Check who owns a messaging service before moving a group away from WhatsApp.
+  - Compare email providers before replacing Gmail.
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [mcp, software-alternatives, ownership, comparison]
+maintainer: Scheduled B.V.
+added: 2026-12-29

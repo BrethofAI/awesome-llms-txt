@@ -1,0 +1,34 @@
+name: FreshRemoteRoles
+slug: freshremoteroles
+url: https://freshremoteroles.com
+llms_txt: https://freshremoteroles.com/llms.txt
+llms_txt_status: published
+category: web-search-for-agents
+subcategory: job-search-api
+tagline: Jobs checked for fully remote work, directly from company career pages
+
+description: |
+  FreshRemoteRoles is a free job board for fully remote work.
+  Each listing is checked before it goes live.
+  New roles come directly from company career pages every day.
+  Job seekers apply on the employer's website.
+
+  An assistant can search openings and read the full details of a role.
+  The hosted MCP server is read-only and uses Streamable HTTP.
+  Connection guide: https://freshremoteroles.com/developers/mcp
+  OpenAPI: https://freshremoteroles.com/developers/api/openapi.json
+
+features:
+  - Search current openings with search_jobs
+  - Read a job description with get_job
+  - Look up the available search options with list_filters
+use_cases:
+  - Find recent fully remote roles in a job seeker's field
+  - Compare the requirements of two openings before applying
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [jobs, remote-work, mcp, job-search, api]
+maintainer: FreshRemoteRoles
+added: 2026-12-30

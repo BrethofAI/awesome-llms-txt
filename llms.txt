@@ -31,6 +31,8 @@
   - llms.txt: https://developers.cloudflare.com/ai-gateway/llms.txt
 - [LiteLLM](https://www.litellm.ai): Unified OpenAI-compatible proxy and SDK that routes calls across 100+ LLM providers with load balancing, fallbacks, and cost tracking. ✓
   - llms.txt: https://docs.litellm.ai/llms.txt
+- [MartLLM](https://martllm.com): One prepaid API key for text, image, video, music and speech models, where a request is priced before it runs. ✓
+  - llms.txt: https://martllm.com/llms.txt
 - [OpenRouter](https://openrouter.ai): One API for hundreds of models from many providers, with routing and fallbacks and no subscription. ✓
   - llms.txt: https://openrouter.ai/docs/llms.txt
 

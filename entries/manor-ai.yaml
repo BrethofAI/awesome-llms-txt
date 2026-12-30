@@ -1,0 +1,12 @@
+name: Manor AI
+slug: manor-ai
+url: https://manorai.xyz
+repository: https://github.com/manor-os/manor-ai
+llms_txt: https://manorai.xyz/llms.txt
+llms_txt_status: missing
+status: stub
+category: workflow-tools
+tagline: Builds AI workspaces for businesses where agents work on the team's own documents, tasks and tools.
+license: source-available
+deployment: self-hosted
+added: 2026-12-30

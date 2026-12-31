@@ -1,22 +1,24 @@
 # Contributing to awesome-llms-txt
 
-Thanks for wanting to help. This list exists to make AI tools discoverable
-to AI agents doing research on behalf of human users. Every well-described
-entry helps that mission.
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
 
-## How to add or improve an entry
+## Suggest a tool
 
-1. Fork this repo.
-2. Create or edit a YAML file in `entries/` — filename should be the tool's
-   `slug` (e.g. `entries/my-tool.yaml`).
-3. Follow the schema below.
-4. Open a pull request. The CI runs `scripts/build.py` and
-   `scripts/validate.py` and reports what it finds. Neither a stale generated
-   file nor a wrong `llms_txt_status` will block the merge — both are fixed
-   automatically on `main`.
+You use something great that is missing? Open a
+[suggestion](https://github.com/BrethofAI/awesome-llms-txt/issues/new?template=suggest-a-tool.yml)
+and tell us what makes it a must-see. Corrections to an existing entry, for
+example a new `llms.txt` address, are welcome as an issue or a pull request.
+You don't need to regenerate `README.md`, `llms.txt` or `llms-full.txt`; CI
+does that.
 
-You don't need to regenerate `README.md`, `llms.txt`, or `llms-full.txt`
-yourself — those are produced by the CI from your entry.
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## Full schema (showcase entries)
 
@@ -58,8 +60,7 @@ added: 2026-04-24                 # required, YYYY-MM-DD
 
 ## Minimal schema (stub entries)
 
-If you don't have time to write a full description, a stub is welcome —
-someone else (or you, later) can flesh it out via another PR.
+A short entry without a full description:
 
 ```yaml
 name: Tool Name
@@ -86,7 +87,7 @@ Use one of these exact strings for `category`:
 - `llm-gateways` — proxies and routers (LiteLLM, OpenRouter, …)
 - `agent-frameworks` — orchestration libs (LangChain, LangGraph, CrewAI, …)
 - `agent-sdks` — vendor SDKs for building agents
-- `coding-agents` — code-generation / in-IDE assistants (Claude Code, Aider, …)
+- `coding-agents` — code-generation / in-IDE assistants (Claude Code, OpenCode, …)
 - `workflow-tools` — visual / node-based builders (ComfyUI, n8n, …)
 - `voice` — speech-to-text and text-to-speech
 - `image-gen` — image generation / editing
@@ -106,16 +107,11 @@ Use one of these exact strings for `category`:
 
 Need a category that isn't listed? Open an issue — we'll add it.
 
-## What we accept
+## What we list
 
-- Tools in production or active development
-- Tools whose website / documentation / GitHub is publicly accessible
-- Both open-source and commercial tools
-- New or small projects — we don't turn a tool away for being young or
-  little-known; listings are labelled honestly, and our weekly check
-  removes anything that stops working
-- Tools without `llms.txt` yet (marked `status: missing`) — we hope listing
-  will encourage them to publish one
+- The best of its kind, in active development or clearly finished
+- Open-source and commercial tools alike
+- Leaders of their category that have no `llms.txt` yet (marked `missing`)
 
 ## What we don't accept
 
@@ -137,9 +133,7 @@ python3 scripts/validate.py  # reports status drift; changes nothing
 ## `llms_txt_status` is maintained automatically — don't sweat it
 
 `llms_txt_status` is a *derived fact* about a live URL, not an editorial
-decision, so a daily job keeps it honest. Put your best guess in your PR
-(`published` if you checked, `missing` if you didn't); if it's wrong, CI
-corrects it within a few days. **Hand-editing a status to override the checker
+decision, so a daily job keeps it honest. **Hand-editing a status to override the checker
 will simply be reverted** — fix the URL instead, or open an issue if you think
 the check is wrong.
 

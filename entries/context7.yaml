@@ -1,0 +1,13 @@
+name: Context7
+slug: context7
+url: https://context7.com
+repository: https://github.com/upstash/context7
+llms_txt: https://context7.com/llms.txt
+llms_txt_status: published
+status: stub
+category: web-search-for-agents
+tagline: Gives coding agents current, version-specific library documentation, over MCP or a CLI.
+license: open-source
+deployment: saas
+added: '2026-12-31'
+verified: '2026-12-31'

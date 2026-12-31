@@ -1,0 +1,14 @@
+name: Zed
+slug: zed
+url: https://zed.dev
+repository: https://github.com/zed-industries/zed
+llms_txt: https://zed.dev/docs/llms.txt
+llms_txt_status: published
+status: stub
+category: coding-agents
+tagline: Fast open-source code editor with its own agent; also runs Claude, Codex and other agents
+  inside the editor.
+license: open-source
+deployment: local
+added: '2026-12-31'
+verified: '2026-12-31'

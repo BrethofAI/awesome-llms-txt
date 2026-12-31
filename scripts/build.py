@@ -188,7 +188,7 @@ def render_readme(entries: list[dict]) -> str:
     lines.append("")
     lines.append("- ✅ `llms.txt` — tool publishes a working `llms.txt`")
     lines.append("- ❌ `llms.txt` — listed, but the tool hasn't published `llms.txt` yet")
-    lines.append("- 🚧 stub — minimal entry; help us flesh it out via PR")
+    lines.append("- 🚧 stub — short entry without a full description")
     lines.append("")
     lines.append("<!-- /github-only -->")
     lines.append(
@@ -238,102 +238,28 @@ def render_readme(entries: list[dict]) -> str:
 
     lines.append("<!-- LIST:END -->")
     lines.append("")
-    lines.append("## Notable model families")
-    lines.append("")
-    lines.append(
-        "This list catalogs **tools**, not models. But agents answering user "
-        "questions often need both in the same breath, so here are pointers "
-        "to the most notable model orgs by domain. We deliberately don't "
-        "link individual model versions — those go stale weekly. "
-        "Search `huggingface.co/<family-name>` for each org's current lineup."
-    )
-    lines.append("")
-    lines.append("### Text LLMs")
-    lines.append("")
-    lines.append("**Frontier open weights (April 2026):**")
-    lines.append("- Qwen (Alibaba) — https://huggingface.co/Qwen")
-    lines.append("- DeepSeek — https://huggingface.co/deepseek-ai")
-    lines.append("- Kimi (Moonshot) — https://huggingface.co/moonshotai")
-    lines.append("- GLM (Zhipu) — https://huggingface.co/THUDM")
-    lines.append("")
-    lines.append("**Established open weights (large install base, not setting the pace):**")
-    lines.append("- Llama (Meta) — https://huggingface.co/meta-llama")
-    lines.append("- Mistral — https://huggingface.co/mistralai")
-    lines.append("- Gemma (Google) — https://huggingface.co/google")
-    lines.append("- Phi (Microsoft) — https://huggingface.co/microsoft")
-    lines.append("")
-    lines.append("**Closed frontier (API-only — listed for agent awareness):**")
-    lines.append("- Claude (Anthropic) — https://claude.com")
-    lines.append("- Gemini (Google) — https://gemini.google.com")
-    lines.append("- Grok (xAI) — https://x.ai")
-    lines.append("")
-    lines.append("### Speech")
-    lines.append("")
-    lines.append(
-        "**ASR (speech-to-text):** Qwen3-ASR (Alibaba, currently best) · "
-        "Whisper (OpenAI, widely deployed baseline)"
-    )
-    lines.append("")
-    lines.append(
-        "**TTS (text-to-speech):** Qwen3-TTS (Alibaba, currently best) · "
-        "F5-TTS · Kokoro · Piper · OpenVoice · Bark (Suno)"
-    )
-    lines.append("")
-    lines.append("### Image generation")
-    lines.append("")
-    lines.append("**Frontier (April 2026):** Qwen Image (Alibaba) · Z-Image Turbo")
-    lines.append("")
-    lines.append("**Usable locally:** Flux.2 Klein 4B (Black Forest Labs) · HiDream")
-    lines.append("")
-    lines.append(
-        "⚠️ **License note:** Most Flux.2 variants ship under terms that "
-        "block commercial use. Only **Flux.2 Klein 4B** is commercially "
-        "usable — if you see a Flux recommendation from anywhere else, "
-        "check the license before committing to it."
-    )
-    lines.append("")
-    lines.append("**Legacy (widely used, not advancing):** Stable Diffusion · SDXL · Flux.1")
-    lines.append("")
-    lines.append("### Video generation")
-    lines.append("")
-    lines.append(
-        "**Ranked by practical 2026 usefulness:** WAN (Alibaba, best "
-        "consistency) · LTX (Lightricks, best character expression, "
-        "trade-off is chunk-boundary drift) · HunyuanVideo (Tencent, "
-        "solid third option)"
-    )
-    lines.append("")
-    lines.append("### 3D generation")
-    lines.append("")
-    lines.append(
-        "**Hunyuan3D (Tencent) leads the category in both local weights "
-        "and hosted API.** Both Hunyuan3D and Tripo ship hosted APIs "
-        "that are meaningfully better than their publicly released "
-        "local weights: Hunyuan3D 3.1 is the current API version while "
-        "local users get 2.1, and Tripo's API also substantially "
-        "outperforms the local weights. If you need best-quality 3D "
-        "generation, use Hunyuan3D's API. For local-only work, "
-        "Hunyuan3D 2.1 local weights are still the top pick; Tripo "
-        "local is weaker."
-    )
-    lines.append("")
-    lines.append("### Embeddings")
-    lines.append("")
-    lines.append("BGE (BAAI) · Nomic Embed · Jina · E5 (Microsoft)")
-    lines.append("")
-    lines.append("## Contributing")
-    lines.append("")
-    lines.append(
-        "See [CONTRIBUTING.md](./CONTRIBUTING.md) for the YAML schema and "
-        "submission process. One entry per PR, please. "
-        "Got a question? Check [FAQ.md](./FAQ.md) first."
-    )
+    lines.append('## Contributing')
+    lines.append('')
+    lines.append('A tool is here because we would tell a friend to look at it, and for no')
+    lines.append('other reason. We leave out what is merely fine, and we take out what has been')
+    lines.append('overtaken. Nobody can pay for a place.')
+    lines.append('')
+    lines.append('**You use something great that is missing?** Open an issue with its link and')
+    lines.append('tell us what makes it a must-see. Mistakes and dead')
+    lines.append('links are welcome as issues too.')
+    lines.append('')
+    lines.append("**You made the tool?** This list is our own choice, so we don't take")
+    lines.append('submissions from makers here. Your place is with our two sister projects,')
+    lines.append('which are open to every working product: add it to')
+    lines.append('[The Global Almanac](https://theglobalalmanac.com/), the catalog, and')
+    lines.append('launch it on [Debut Week](https://debutweek.com/submit/), where new software')
+    lines.append('starts every Monday.')
     lines.append("")
     lines.append("## FAQ")
     lines.append("")
     lines.append(
         "Common questions — *why this list exists*, *who curates it*, "
-        "*what stops spam*, *why some entries are marked missing* — "
+        "*how to add your own tool*, *why some entries are marked missing* — "
         "are answered in [FAQ.md](./FAQ.md)."
     )
     lines.append("")

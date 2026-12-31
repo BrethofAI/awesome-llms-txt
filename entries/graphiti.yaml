@@ -1,0 +1,13 @@
+name: Graphiti
+slug: graphiti
+url: https://help.getzep.com/graphiti
+repository: https://github.com/getzep/graphiti
+llms_txt: https://help.getzep.com/llms.txt
+llms_txt_status: published
+status: stub
+category: agent-memory
+tagline: Knowledge graphs for agents that keep track of how facts change over time.
+license: open-source
+deployment: library
+added: '2026-12-31'
+verified: '2026-12-31'

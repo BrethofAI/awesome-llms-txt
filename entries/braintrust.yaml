@@ -1,7 +1,7 @@
 name: Braintrust
 slug: braintrust
 url: https://www.braintrust.dev
-llms_txt: https://www.braintrust.dev/docs/llms.txt
+llms_txt: https://docs.braintrust.dev/llms.txt
 llms_txt_status: published
 status: stub
 

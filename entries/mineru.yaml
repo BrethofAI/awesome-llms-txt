@@ -1,0 +1,13 @@
+name: MinerU
+slug: mineru
+url: https://mineru.net
+repository: https://github.com/opendatalab/MinerU
+llms_txt: https://mineru.net/llms.txt
+llms_txt_status: published
+status: stub
+category: ocr-doc-parsing
+tagline: Turns PDFs, scans and Office files into Markdown or structured JSON.
+license: open-source
+deployment: local
+added: '2026-12-31'
+verified: '2026-12-31'

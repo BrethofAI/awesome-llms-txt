@@ -1,0 +1,14 @@
+name: OpenHands
+slug: openhands
+url: https://openhands.dev
+repository: https://github.com/OpenHands/OpenHands
+llms_txt: https://docs.openhands.dev/llms.txt
+llms_txt_status: published
+status: stub
+category: coding-agents
+tagline: Self-hosted control center that runs its own coding agent, Claude Code, Codex and others,
+  locally or on a server.
+license: open-source
+deployment: self-hosted
+added: '2026-12-31'
+verified: '2026-12-31'

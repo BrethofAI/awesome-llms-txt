@@ -5,4 +5,7 @@ contact_links:
     about: Category not in the current list? Start a Discussion.
   - name: Read CONTRIBUTING.md
     url: https://github.com/BrethofAI/awesome-llms-txt/blob/main/CONTRIBUTING.md
-    about: YAML schema and PR workflow for adding entries directly.
+    about: What we list, and how to correct an entry.
+  - name: Add your own product
+    url: https://theglobalalmanac.com/
+    about: Makers add their product to The Global Almanac and launch it on Debut Week (debutweek.com).

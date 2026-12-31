@@ -19,29 +19,19 @@ Alphabetical — it starts with "B". The list's author is Brethof AI; if authors
 
 More substantively: the list doesn't rank, it categorizes. Every entry is listed alphabetically within its category. Brethof Voice Pro appears under "Voice" alongside Whisper.cpp, F5-TTS, Piper, and others. It earns its ✅ badge because it publishes a working `llms.txt` on its docs — same bar every other showcase entry has to clear.
 
-If that still feels self-serving, submit a PR to change the featured example in the README. The list is MIT-licensed; forking and mirroring is welcome.
-
 ## Who curates this?
 
-Right now: me (the repo owner) and whoever submits PRs. The bar for a showcase entry is "tool is real, has a public website, people use it, description is accurate." The bar for a stub entry is lower — if you know the tool exists and have a URL, file it.
-
-If the list gets enough volume, a small group of maintainers becomes necessary. Not yet. 100 entries at launch is reviewable by one person.
+We do, at our own discretion. A tool is here because we would tell a friend to look at it. We leave out what is merely fine, and we take out what has been overtaken. Nobody can pay for a place.
 
 ## What stops spam submissions?
 
-Three things:
-
-1. **CI validates every entry's `llms_txt` URL on every PR.** If you claim `published` and the URL 404s, the PR fails.
-2. **Manual review.** I read every PR before merging.
-3. **Controlled vocabulary.** The category list is enumerated. Categories that aren't in the list are rejected; we open a Discussion to add new ones.
-
-Affiliate links, SEO-farm listings, referral codes in URLs — all get the PR closed with a pointer back to CONTRIBUTING.md.
+We don't take submissions from makers here, so there is little to stop. Suggestions from people who use a tool are read by us before anything changes, and a daily job checks every `llms.txt` address.
 
 ## Why list tools that don't publish `llms.txt` yet?
 
 Two reasons:
 
-1. **Completeness for agent queries.** An agent looking up "what RAG frameworks exist?" should find LlamaIndex and Haystack regardless of whether either publishes `llms.txt`. The list is useful the day it ships; `llms.txt` adoption will catch up.
+1. **Honest answers for agents.** An agent looking up "what RAG frameworks exist?" should find the leaders regardless of whether they publish `llms.txt`. Only leaders of their category are listed without one.
 2. **Public nudge to maintainers.** Seeing your tool listed with `❌ llms.txt` creates mild pressure. That's intentional. The spec is five paragraphs and the file is 30 minutes of work — there's no reason a funded company's docs site shouldn't have one.
 
 The goal is to make ✅ the default badge within a year.
@@ -58,17 +48,11 @@ Those directories exist, and they're mostly optimized for two things: Google SEO
 
 None of that helps an agent answer "what's the best tool for X." This list exists because there wasn't a better option for the narrow question of "tools that actually work with AI agents."
 
-## Can I list my paid / commercial tool?
+## How do I add my own tool?
 
-Yes. Commercial and freemium tools are welcome. The `license` and `deployment` fields let readers (and agents) filter by what they need. The bar is the same for everyone: real product, accurate description, public website.
+Not here: this list is our own choice. Our two sister projects are open to every working product, free or paid: add it to [The Global Almanac](https://theglobalalmanac.com/), the catalog, and launch it on [Debut Week](https://debutweek.com/submit/), where new software starts every Monday.
 
-What doesn't fly: wrappers with no substance ("AI-powered [existing tool] with a better UI" where the UI is a web form), referral-link listings where the primary URL redirects through an affiliate tracker, or listings that require signup to even see basic product info.
-
-## How do I add my tool?
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md). Short version: fork, add a YAML file under `entries/`, open a PR.
-
-If you want someone else to do it, file a [suggestion issue](https://github.com/BrethofAI/awesome-llms-txt/issues/new?template=suggest-a-tool.yml) and we'll open the PR for you.
+If you use a great tool that someone else made and it is missing, [suggest it](https://github.com/BrethofAI/awesome-llms-txt/issues/new?template=suggest-a-tool.yml).
 
 ## How often is the list rebuilt?
 
@@ -103,7 +87,7 @@ under this category — they're adjacent infrastructure, not OSes.
 
 Intentionally excluded:
 
-- **Models as first-class entries.** Llama 3.1, Qwen3, DeepSeek R1 are models, not tools. They live on HuggingFace Hub; no need to duplicate the model cards. We do maintain a compact "Notable model families" appendix at the bottom of the README as a reference pointer, but individual models aren't entries in `entries/`.
+- **Models as first-class entries.** Llama 3.1, Qwen3, DeepSeek R1 are models, not tools. They live on HuggingFace Hub; no need to duplicate the model cards.
 - **Hosted chatbots.** ChatGPT, Claude.ai, Perplexity are end-user products, not developer tools. (Their APIs and SDKs are in the list.)
 - **Datasets.** Out of scope.
 - **Academic papers.** Out of scope.

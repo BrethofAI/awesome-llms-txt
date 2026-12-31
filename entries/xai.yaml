@@ -1,8 +1,8 @@
 name: SpaceXSI (xAI)
 slug: xai
-url: https://x.ai
+url: https://spacexsi.com
 repository: null
-llms_txt: https://docs.x.ai/llms.txt
+llms_txt: https://docs.grok.com/llms.txt
 llms_txt_status: published
 
 category: deployment
@@ -13,7 +13,7 @@ tagline: SpaceXSI (formerly SpaceXAI and xAI) Grok API for reasoning, code, voic
 description: |
   SpaceXSI, the company formerly branded xAI and then SpaceXAI, builds the
   Grok family of models and sells access through a developer API at
-  api.x.ai, with docs at docs.x.ai. The x.ai site and the API documentation
+  api.x.ai, with docs at docs.grok.com. Its website and the API documentation
   now both carry the SpaceXSI name; the site footer still names SpaceXAI
   LLC. Its newest model is Grok 4.7.
 

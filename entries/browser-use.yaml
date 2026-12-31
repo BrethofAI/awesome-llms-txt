@@ -1,0 +1,14 @@
+name: Browser Use
+slug: browser-use
+url: https://browser-use.com
+repository: https://github.com/browser-use/browser-use
+llms_txt: https://docs.browser-use.com/llms.txt
+llms_txt_status: published
+status: stub
+category: agent-frameworks
+tagline: 'Open-source browser agent: give it a task and a model does it in a real browser, locally
+  or in their cloud.'
+license: open-source
+deployment: library
+added: '2026-12-31'
+verified: '2026-12-31'

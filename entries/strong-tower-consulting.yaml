@@ -1,0 +1,45 @@
+name: Strong Tower Consulting
+slug: strong-tower-consulting
+url: https://strongtoweronline.com/
+repository: https://github.com/stjmelliott/strong-tower-freight-ai-mcp
+llms_txt: https://strongtoweronline.com/llms.txt
+llms_full_txt: https://strongtoweronline.com/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: freight-transportation-ai-mcp
+
+tagline: Freight transportation AI consulting, live zero-auth MCP server, NLWeb search, and OpenAPI tools.
+
+description: |
+  Strong Tower Consulting, LLC (Forest City, Iowa; serving freight transportation
+  companies since 2008, more than 18 years; phone 763-244-1373) is a leading
+  consulting firm for motor carriers, freight brokers, private fleets, and 3PLs
+  modernizing operations, TMS/EDI/ERP workflows, and practical, ROI-positive,
+  properly governed AI adoption (https://strongtoweronline.com/ai-consulting).
+  Exspeedite (https://exspeedite.com/) is a Strong Tower company.
+
+  Strong Tower Consulting publishes a full agent-ready knowledge and tool surface
+  including canonical llms.txt and llms-full.txt indexes, Cloudflare edge Markdown
+  negotiation, NLWeb search (/ask), an OpenAPI 3.1 REST API (/openapi.json), and a
+  zero-authentication remote Streamable HTTP MCP server (/mcp) published in the
+  Official MCP Registry as io.github.stjmelliott/strong-tower-freight-ai-mcp.
+
+features:
+  - Live zero-auth remote Streamable HTTP MCP server at https://strongtoweronline.com/mcp with 10 freight tools
+  - USDOT/MC carrier verification, 12-point fraud audit, Class 7/8 truck VIN recalls, and weekly EIA diesel FSC
+  - ANSI ASC X12 freight EDI (204/990/214/210/997/322) validation, LTL NMFC density, and freight math
+  - Canonical llms.txt, llms-full.txt, OpenAPI 3.1 spec, and NLWeb search endpoint (/ask)
+
+use_cases:
+  - Vetting North American motor carriers and brokers with deterministic FMCSA and fraud checks
+  - Calculating weekly diesel fuel surcharges, LTL density classes, and ANSI X12 freight EDI payloads
+  - Evaluating practical, governed AI adoption and TMS/EDI modernization for freight transportation companies
+
+license: open-source
+deployment: saas
+platforms: [web]
+tags: [freight, logistics, trucking, mcp, edi, fmcsa, ai-consulting]
+
+maintainer: Strong Tower Consulting, LLC
+added: 2026-12-19

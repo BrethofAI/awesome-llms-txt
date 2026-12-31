@@ -1,0 +1,29 @@
+name: LiMiT Documentation Search
+slug: limit-documentation-search
+url: https://www.limit.ro/documentatie/mcp/
+llms_txt: https://www.limit.ro/llms.txt
+llms_txt_status: published
+category: web-search-for-agents
+subcategory: site-search
+tagline: Search LiMiT's multilingual documentation and retrieve Markdown pages through a read-only MCP server.
+description: |
+  LiMiT exposes a site-specific search interface at https://www.limit.ro/mcp.php
+  over Streamable HTTP. Agents can discover available languages, search for
+  pages and retrieve the source text in Markdown without an API key.
+
+  Search is limited to LiMiT's own catalogue and documentation. The integration
+  directory also reports available tools from connected services without
+  invoking those external tools.
+features:
+  - Discover languages with list_languages and locate pages with search_pages
+  - Retrieve a document by language and identifier with get_page
+  - Compare service descriptions and inspect integration metadata
+use_cases:
+  - Find the Romanian AI services page and cite the source text
+  - Identify a service across translated catalogues before requesting a page
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [mcp, markdown, multilingual, documentation]
+maintainer: LiMiT
+added: 2026-12-22

@@ -1,6 +1,6 @@
 # Contributing to awesome-llms-txt
 
-A tool is here because we would tell a friend to look at it, and for no
+A tool is here because it is the best of the best at its job, and for no
 other reason. We leave out what is merely fine, and we take out what has been
 overtaken. Nobody can pay for a place.
 
@@ -8,7 +8,7 @@ overtaken. Nobody can pay for a place.
 
 You use something great that is missing? Open a
 [suggestion](https://github.com/BrethofAI/awesome-llms-txt/issues/new?template=suggest-a-tool.yml)
-and tell us what makes it a must-see. Corrections to an existing entry, for
+and tell us what makes it better than the ones here. Corrections to an existing entry, for
 example a new `llms.txt` address, are welcome as an issue or a pull request.
 You don't need to regenerate `README.md`, `llms.txt` or `llms-full.txt`; CI
 does that.

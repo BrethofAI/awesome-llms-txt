@@ -1,12 +1,12 @@
 name: Suggest a tool
-description: A tool you use and would tell a friend about
+description: A tool you use that beats what is on the list
 title: "Suggest: <tool name>"
 labels: ["suggestion"]
 body:
   - type: markdown
     attributes:
       value: |
-        We list only must-sees, at our own discretion.
+        We list only the best of the best, at our own discretion.
 
         **Did you make it?** Then please add it to
         [The Global Almanac](https://theglobalalmanac.com/) and launch it on
@@ -83,7 +83,7 @@ body:
   - type: textarea
     id: why
     attributes:
-      label: What makes it a must-see?
+      label: What makes it better than the ones here?
       description: What does it do better than the tools already on the list?
     validations:
       required: true

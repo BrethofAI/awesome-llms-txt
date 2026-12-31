@@ -21,7 +21,7 @@ More substantively: the list doesn't rank, it categorizes. Every entry is listed
 
 ## Who curates this?
 
-We do, at our own discretion. A tool is here because we would tell a friend to look at it. We leave out what is merely fine, and we take out what has been overtaken. Nobody can pay for a place.
+We do, at our own discretion. A tool is here because it is the best of the best at its job. We leave out what is merely fine, and we take out what has been overtaken. Nobody can pay for a place.
 
 ## What stops spam submissions?
 

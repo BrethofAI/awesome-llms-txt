@@ -1,0 +1,40 @@
+name: Make Me Rap
+slug: makemerap
+url: https://makemerap.com
+llms_txt: https://makemerap.com/llms.txt
+llms_txt_status: published
+
+category: video-gen
+subcategory: ai-music-video
+
+tagline: Personalized 15-second AI rap music videos from photos, with free appearance previews and pay-per-video pricing.
+
+description: |
+  Make Me Rap is a browser-based AI rap music video generator for the United
+  States. Users pick one of five original rap song templates (Christmas duet,
+  fantasy football loser, pet rap, birthday anthem, or best friend duet), select
+  an outfit, scene, and pre-recorded voice take, and upload photos of consenting
+  adults or their own pet.
+
+  Users can view a free appearance preview before paying per video via PayPal
+  with no recurring subscription required. The site also publishes occasion
+  planning and photo lighting guides, and serves a structured llms.txt index at
+  the root domain.
+
+features:
+  - Five original 15-second rap video templates (Christmas duet, fantasy football loser, pet rap, birthday, and best friend duet)
+  - Selectable outfits, scenes, and pre-recorded vocal takes
+  - Free appearance preview before pay-per-video checkout with no subscription
+  - Published llms.txt directory at the site root
+
+use_cases:
+  - Creating a personalized birthday, holiday, or best-friend rap video gift from everyday photos
+  - Making a lighthearted fantasy football last-place punishment video for a consenting league member
+  - Turning a dog or cat photo into a short musical rap video clip
+
+license: paid
+deployment: saas
+platforms: [web]
+tags: [ai-video, music-video, rap, personalized-video, lip-sync, gift-video, pay-per-video]
+maintainer: Rocky Yang
+added: '2026-11-30'

@@ -1,0 +1,31 @@
+name: quantized.uk
+slug: quantized-uk
+url: https://quantized.uk
+repository: https://github.com/sheephess9527/quantized.uk
+llms_txt: https://quantized.uk/llms.txt
+llms_txt_status: published
+category: evaluation
+subcategory: local-llm-benchmarks
+tagline: Free, no-login local LLM VRAM calculator, deployment fit advisor, and benchmark reference.
+description: |
+  quantized.uk is a hand-maintained reference for running quantized open-weight
+  LLMs on local hardware (GPUs, Apple Silicon, and CPU/RAM rigs). It tracks 202
+  models and 127 hardware configurations with explicit measured vs. estimated
+  labels, A–D evidence grades, full VRAM sizing (weights, KV cache, activation
+  buffer, and OS desktop reserve), and copy-paste launch commands for llama.cpp,
+  Ollama, vLLM, and MLX.
+features:
+  - Exact VRAM sizing across context lengths (4K–128K) and batch concurrency
+  - Strict measured vs. estimated data provenance with A–D evidence grades
+  - Copy-paste launch commands for llama.cpp, Ollama, vLLM, and MLX
+  - English and Chinese (/llms.txt and /zh/llms.txt) machine-readable summaries
+use_cases:
+  - Check which quantized LLMs fit a specific GPU or Apple Silicon Mac before downloading
+  - Compare GGUF, AWQ, and EXL2 VRAM and published perplexity trade-offs
+  - Generate verified launch commands for local inference runtimes
+license: open-source
+deployment: web
+tags: [local-llm, vram, gguf, quantization, llama-cpp, ollama, benchmarks]
+maintainer: sheephess9527
+added: '2026-12-27'
+verified: '2026-12-27'

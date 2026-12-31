@@ -1,0 +1,41 @@
+name: Open Shop
+slug: open-shop
+url: https://buyopenshop.com
+llms_txt: https://buyopenshop.com/llms.txt
+llms_full_txt: https://buyopenshop.com/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: replacement-parts-store
+
+tagline: Online store for exact-fit replacement parts, with an MCP server and llms.txt for AI shopping assistants.
+
+description: |
+  Open Shop (https://buyopenshop.com) is an online store for replacement parts
+  and gear matched to exactly what a customer has: garage door remotes, car key
+  fobs, filters, batteries, bulbs, chargers, and appliance, HVAC, RV and vehicle
+  parts. It publishes an llms.txt and llms-full.txt describing its catalog,
+  product lookup endpoints, and shipping and returns terms.
+
+  It also runs a remote MCP server at https://buyopenshop.com/mcp that lets an
+  AI assistant search products, check whether a part fits a given car, opener or
+  device, quote an order, create a checkout link and check order status.
+
+features:
+  - Product lookup by part number, model, UPC or FCC ID
+  - Fit checks against a specific car, garage door opener or device
+  - Remote MCP server for AI assistants at https://buyopenshop.com/mcp
+  - Published llms.txt and llms-full.txt, plus JSON product data and shopping feeds
+
+use_cases:
+  - Finding the replacement remote, filter or battery that fits a specific device
+  - Letting an AI assistant confirm part fit before a customer orders
+  - Checking order status after purchase
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [ecommerce, replacement-parts, mcp, shopping, llms-txt]
+
+maintainer: Open Shop
+added: 2026-12-19

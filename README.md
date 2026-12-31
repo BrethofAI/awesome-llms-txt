@@ -2,7 +2,7 @@
 
 > A curated list of AI tools, platforms, and services that publish `llms.txt` — making them discoverable to AI agents doing research on behalf of human users.
 
-**105 entries** — 60 with full descriptions, 45 stubs. **96** currently publish a working `llms.txt`.
+**104 entries** — 59 with full descriptions, 45 stubs. **96** currently publish a working `llms.txt`.
 
 ## Why this list exists
 
@@ -38,7 +38,7 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - [Image Generation](#image-generation) (2)
 - [Vector Databases](#vector-databases) (8)
 - [RAG Frameworks](#rag-frameworks) (4)
-- [Agent Memory](#agent-memory) (3)
+- [Agent Memory](#agent-memory) (2)
 - [Embeddings](#embeddings) (2)
 - [Observability](#observability) (5)
 - [Evaluation](#evaluation) (4)
@@ -177,8 +177,8 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 ## Voice (STT / TTS)
 
-- **[Brethof Voice Pro](https://brethof.ai/voice/)** — ✅ llms.txt  
-  Offline voice-to-text, translation and subtitles for Linux and Windows: 30 transcription languages, 38 for translation, LoRA voice training.
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — ✅ llms.txt  
+  Live captions and live translation of your own voice in any app, plus transcription and subtitles, on your own Linux or Windows computer.
 - **[Deepgram](https://deepgram.com)** — ✅ llms.txt  
   Speech-to-text (Nova-3, Flux), text-to-speech (Aura) and voice-agent APIs, with SDKs, a CLI, an MCP server and a self-hosted option.
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — ❌ llms.txt  
@@ -239,8 +239,6 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - **[Mem0](https://mem0.ai)** — ✅ llms.txt  
   Persistent memory layer for AI agents — remembers user facts, preferences, and context across sessions.  
   <sub>★ 71k · v2.2.1 (2026-09-25)</sub>
-- **[Brethof Brain](https://brethof.ai/brain/)** — ❌ llms.txt  
-  Memory for AI agents that is already there when a session starts — curated records, rules and the full history of what was said; on your own machine or in our cloud, encrypted under a key only you hold. Disclosure: maintained by us.
 - **[Graphiti](https://help.getzep.com/graphiti)** — ✅ llms.txt 🚧 stub  
   Knowledge graphs for agents that keep track of how facts change over time.
 

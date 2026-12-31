@@ -104,8 +104,8 @@
 
 ## Voice (STT / TTS)
 
-- [Brethof Voice Pro](https://brethof.ai/voice/): Offline voice-to-text, translation and subtitles for Linux and Windows: 30 transcription languages, 38 for translation, LoRA voice training. ✓
-  - llms.txt: https://brethof.ai/voice/llms.txt
+- [Brethof Voice Pro](https://brethof.com/voice/): Live captions and live translation of your own voice in any app, plus transcription and subtitles, on your own Linux or Windows computer. ✓
+  - llms.txt: https://brethof.com/voice/llms.txt
 - [Deepgram](https://deepgram.com): Speech-to-text (Nova-3, Flux), text-to-speech (Aura) and voice-agent APIs, with SDKs, a CLI, an MCP server and a self-hosted option. ✓
   - llms.txt: https://developers.deepgram.com/llms.txt
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp): C++ port of OpenAI Whisper for local speech-to-text — no Python, runs on CPU and many GPU backends. ✗
@@ -151,7 +151,6 @@
 
 - [Mem0](https://mem0.ai): Persistent memory layer for AI agents — remembers user facts, preferences, and context across sessions. ✓
   - llms.txt: https://docs.mem0.ai/llms.txt
-- [Brethof Brain](https://brethof.ai/brain/): Memory for AI agents that is already there when a session starts — curated records, rules and the full history of what was said; on your own machine or in our cloud, encrypted under a key only you hold. Disclosure: maintained by us. ✗
 - [Graphiti](https://help.getzep.com/graphiti): Knowledge graphs for agents that keep track of how facts change over time. ✓
   - llms.txt: https://help.getzep.com/llms.txt
 

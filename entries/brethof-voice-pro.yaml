@@ -1,47 +1,40 @@
 name: Brethof Voice Pro
 slug: brethof-voice-pro
-url: https://brethof.ai/voice/
+url: https://brethof.com/voice/
 repository: null
-llms_txt: https://brethof.ai/voice/llms.txt
-llms_full_txt: https://brethof.ai/voice/llms-full.txt
+llms_txt: https://brethof.com/voice/llms.txt
+llms_full_txt: null
 llms_txt_status: published
 category: voice
-subcategory: speech-to-text
-tagline: 'Offline voice-to-text, translation and subtitles for Linux and Windows: 30 transcription languages,
-  38 for translation, LoRA voice training.'
-description: 'Brethof Voice Pro is a commercial desktop app for Linux and Windows that transcribes, translates
-
-  and subtitles speech entirely on the user''s own machine. Transcription runs on the open-source
-
-  Qwen3-ASR engine (0.6B or 1.7B) in 30 languages, and recognises 22 Chinese regional dialects on its
-  own;
-
-  translation across 38 languages runs locally on Tencent''s Hunyuan MT2. It runs on the CPU or any
-
-  Vulkan 1.2+ GPU (NVIDIA, AMD, Intel) — no CUDA required.
+subcategory: dictation-transcription
+tagline: Live captions and live translation of your own voice in any app, plus transcription and
+  subtitles, on your own Linux or Windows computer.
+description: 'Brethof Voice Pro is a commercial desktop app for Linux and Windows. Hold a key and
+  speak, and it types what you say, or its translation, wherever the cursor is. It also transcribes,
+  translates and subtitles audio and video files and whatever the computer is playing.
 
 
-  It types wherever the cursor is (the transcript or its translation), records the microphone, a file
-  or
+  Everything runs on the user''s own machine, on any Vulkan 1.2+ graphics card or the CPU: transcription
+  in 30 languages plus 22 Chinese dialects with Qwen3-ASR (0.6B or 1.7B), and translation into 102
+  languages with Tencent''s Hy-MT3. Subtitles (SRT, VTT) keep their timings when translated and can
+  be bilingual.
 
-  system audio, and exports text, SRT and VTT subtitles whose timings survive translation. Voice training
 
-  learns from the corrections the user already makes, and an MCP server lets AI agents transcribe and
-
-  translate locally (both on paid licences). The network is touched only by a licence check, an update
-
-  check and the model downloads the user starts. Perpetual licence; 14-day free trial.
+  On a paid licence it trains a personal voice model from the user''s corrections. Voice Pro also
+  has an MCP server, so an AI agent can transcribe, translate and subtitle locally. Audio and text
+  never leave the computer; the network carries only sign-in, a licence check, an update check and
+  the downloads the user starts. Perpetual licence, 14-day trial. There is no macOS or mobile version.
 
   '
 features:
-- Transcription in 30 languages plus 22 Chinese dialects (Qwen3-ASR 0.6B / 1.7B)
-- Offline translation across 38 languages (Tencent Hunyuan MT2), multi-target and bilingual output
-- Text, SRT and VTT subtitles; translating a subtitle file keeps every timing
-- 'Voice keyboard: types the transcript or its translation into any app'
-- Microphone, audio/video file, or system-audio input
-- LoRA voice training from the user's own corrections; hotwords steer ASR and translation
-- MCP server for AI agents (paid licence)
-- Vulkan GPU inference (NVIDIA / AMD / Intel) or CPU-only; optional noise reduction
+- Types speech, or its translation, into any app
+- Transcription in 30 languages plus 22 Chinese dialects
+- Offline translation into 102 languages, several at once
+- SRT and VTT subtitles; translated and bilingual subtitles keep their timings
+- Microphone, audio and video files, system audio
+- Personal voice training from your own corrections (paid licence)
+- MCP server for AI agents (Voice Pro licence)
+- Any Vulkan 1.2+ graphics card (NVIDIA, AMD, Intel) or CPU only
 use_cases:
 - Private dictation into any app
 - Meeting and interview transcripts where cloud upload is unacceptable
@@ -58,12 +51,13 @@ tags:
 - translation
 - subtitles
 - qwen3
-- hunyuan-mt
+- hy-mt
 - lora
 - offline
 - vulkan
 - mcp
-- speech-to-text
+- dictation
+- live-captions
 maintainer: Brethof AI
 added: 2026-04-24
-verified: '2026-10-13'
+verified: '2026-12-31'

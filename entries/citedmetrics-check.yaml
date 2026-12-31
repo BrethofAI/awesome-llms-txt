@@ -1,0 +1,43 @@
+name: CitedMetrics AI Citation Readiness Checker
+slug: citedmetrics-check
+url: https://citedmetrics.com/check/
+repository: https://github.com/kingymon1/citedmetrics-check
+llms_txt: https://citedmetrics.com/llms.txt
+llms_full_txt: https://citedmetrics.com/llms-full.txt
+llms_txt_status: published
+
+category: shell-tools
+subcategory: ai-search-readiness
+
+tagline: Zero-dependency MIT Node.js CLI and GitHub Action auditing 16 AI crawlers, SSR HTML, and commercial JSON-LD.
+
+description: |
+  CitedMetrics AI Citation Readiness Checker (citedmetrics-check) is a zero-dependency
+  MIT-licensed Node.js CLI, GitHub Action, and free no-login web checker that audits
+  whether a public website is technically readable and entity-structured for AI answer
+  engines such as ChatGPT, Perplexity, Claude, and Google AI Overviews.
+
+  It evaluates robots.txt under RFC-9309 longest-match precedence across 16 documented
+  AI crawlers, separating live retrieval bots (OAI-SearchBot, PerplexityBot,
+  Claude-SearchBot) from model-training bots (GPTBot). It also checks JavaScript-off
+  SSR HTML content parity, commercial Schema.org JSON-LD markup beyond generic WebSite
+  nodes, and /llms.txt conformance with redirect-hop DNS SSRF protection.
+
+features:
+  - RFC-9309 robots.txt evaluator covering 16 AI crawlers (retrieval vs training split)
+  - Zero-dependency Node.js CLI (npx github:kingymon1/citedmetrics-check) and GitHub Action
+  - JavaScript-off SSR HTML parity check and commercial JSON-LD entity schema audit
+  - Redirect-hop DNS SSRF defense with bounded 2 MB stream reads
+  - Official llms.txt and llms-full.txt published at the root domain
+
+use_cases:
+  - Auditing whether a production site accidentally blocks OAI-SearchBot or PerplexityBot
+  - Running automated AI search readiness checks in GitHub Actions CI before deploy
+  - Verifying server-rendered HTML visibility and commercial JSON-LD markup without a login
+
+license: open-source
+deployment: cli
+platforms: [linux, macos, windows, web]
+tags: [geo, ai-search, robots-txt, llms-txt, json-ld, cli, github-action, nodejs, open-source]
+maintainer: CitedMetrics (David King)
+added: 2026-12-25

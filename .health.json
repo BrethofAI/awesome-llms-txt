@@ -2,45 +2,13 @@
  "schema": 1,
  "_comment": "Machine state for scripts/validate.py. Consecutive-outcome streaks per entry, capped at their thresholds and carrying no timestamps, so this file only changes when a URL's real state changes. Do not hand-edit.",
  "entries": {
-  "agent-qa": {
-   "ok_streak": 2,
+  "agentgateway": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
    }
-  },
-  "agno": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "aider": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "anthropic-sdk": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "anything-llm": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "arize-phoenix": {
    "fail_streak": 0,
@@ -50,13 +18,13 @@
    },
    "ok_streak": 2
   },
-  "axolotl": {
-   "fail_streak": 3,
+  "assemblyai": {
+   "ok_streak": 1,
+   "fail_streak": 0,
    "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
+    "state": "ok",
+    "code": 200
+   }
   },
   "baseten": {
    "fail_streak": 0,
@@ -66,13 +34,13 @@
    },
    "ok_streak": 2
   },
-  "bge": {
-   "fail_streak": 3,
+  "bifrost": {
+   "ok_streak": 1,
+   "fail_streak": 0,
    "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
+    "state": "ok",
+    "code": 200
+   }
   },
   "braintrust": {
    "fail_streak": 0,
@@ -82,22 +50,6 @@
    },
    "ok_streak": 2
   },
-  "brave-search": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "brethof-brain": {
-   "fail_streak": 3,
-   "last": {
-    "state": "not_a_file",
-    "code": 200
-   },
-   "ok_streak": 0
-  },
   "brethof-voice-pro": {
    "fail_streak": 0,
    "last": {
@@ -105,14 +57,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "carejobs-now": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
   },
   "cerebras-inference": {
    "fail_streak": 0,
@@ -122,15 +66,15 @@
    },
    "ok_streak": 2
   },
-  "chroma": {
+  "chatgpt-desktop": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   },
-   "ok_streak": 2
+   }
   },
-  "claude-agent-sdk": {
+  "chroma": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -146,14 +90,6 @@
    },
    "ok_streak": 2
   },
-  "claude-code-memory": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "claude-desktop": {
    "fail_streak": 0,
    "last": {
@@ -162,47 +98,7 @@
    },
    "ok_streak": 2
   },
-  "cline": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "cloudflare-ai-gateway": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "cloudgpu": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
   "comfyui": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "coqui-tts": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "crewai": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -219,22 +115,6 @@
    "ok_streak": 2
   },
   "deepeval": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "deepgram": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "devin-desktop": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -290,30 +170,6 @@
    },
    "ok_streak": 2
   },
-  "exllamav3": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "f5-tts": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "fastembed": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "firecrawl": {
    "fail_streak": 0,
    "last": {
@@ -330,13 +186,13 @@
    },
    "ok_streak": 2
   },
-  "gemini-cli": {
+  "gemini-embedding": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   },
-   "ok_streak": 2
+   }
   },
   "github-copilot": {
    "fail_streak": 0,
@@ -354,31 +210,15 @@
    },
    "ok_streak": 2
   },
-  "groq": {
+  "graphiti": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   },
-   "ok_streak": 2
+   }
   },
   "haystack": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "helicone": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "huggingface-transformers": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -402,63 +242,7 @@
    },
    "ok_streak": 2
   },
-  "jan": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "kilo-code": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "kiro": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "koboldcpp": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "krita-ai-diffusion": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "lancedb": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "langchain": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "langflow": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -490,22 +274,6 @@
    },
    "ok_streak": 2
   },
-  "litellm": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "llama-cpp": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "llama-factory": {
    "fail_streak": 3,
    "last": {
@@ -529,22 +297,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "localai": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "magentic": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "marker": {
    "fail_streak": 0,
@@ -570,14 +322,6 @@
    },
    "ok_streak": 2
   },
-  "microsoft-agent-framework": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "milvus": {
    "fail_streak": 0,
    "last": {
@@ -586,21 +330,13 @@
    },
    "ok_streak": 2
   },
-  "mistral-ai": {
+  "mineru": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   },
-   "ok_streak": 2
-  },
-  "mlc-llm": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
+   }
   },
   "modal": {
    "fail_streak": 0,
@@ -610,14 +346,6 @@
    },
    "ok_streak": 2
   },
-  "ms-swift": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "n8n": {
    "fail_streak": 0,
    "last": {
@@ -625,38 +353,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "noveum": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "ollama": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "ollama-cloud": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "open-interpreter": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "openai-agents-sdk": {
    "fail_streak": 0,
@@ -667,14 +363,6 @@
    "ok_streak": 2
   },
   "openai-codex": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "openclaw": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -698,14 +386,6 @@
    },
    "ok_streak": 2
   },
-  "openwebui": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "opik": {
    "fail_streak": 0,
    "last": {
@@ -714,31 +394,7 @@
    },
    "ok_streak": 2
   },
-  "orkas": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "ostris-ai-toolkit": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "parallel": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "perplexity-api": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -755,22 +411,6 @@
    "ok_streak": 0
   },
   "pinecone": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "piper": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "privategpt": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -802,71 +442,7 @@
    },
    "ok_streak": 2
   },
-  "qwen-code": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "raycast-ai": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "reducto": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "replicate": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "retrace": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "runpod": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "sd-next": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "sentence-transformers": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "serpapi": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -881,70 +457,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "shellgpt": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "smolagents": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "smry": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "social-expert": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "sourcegraph-cody": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "surrealdb": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "tavily": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "textgen": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "tinker": {
    "fail_streak": 0,
@@ -994,19 +506,11 @@
    },
    "ok_streak": 2
   },
-  "verbaia": {
-   "ok_streak": 2,
+  "vercel-ai-sdk": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   }
-  },
-  "vercel-ai-sdk": {
-   "fail_streak": 0,
-   "last": {
-    "state": "transient",
-    "code": -1
    },
    "ok_streak": 2
   },
@@ -1017,14 +521,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "voxcpm": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "voyage-ai": {
    "fail_streak": 0,
@@ -1050,24 +546,8 @@
    },
    "ok_streak": 2
   },
-  "whisper-cpp": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "xai": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "xmcp": {
-   "ok_streak": 2,
+  "zed": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",

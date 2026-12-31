@@ -4,11 +4,10 @@ url: https://dspy.ai
 llms_txt: https://dspy.ai/current/llms.txt
 llms_txt_status: published
 status: stub
-
 category: agent-frameworks
 tagline: Framework for programming rather than prompting LLMs — composable modules with optimizers.
-
 license: open-source
 deployment: library
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 7

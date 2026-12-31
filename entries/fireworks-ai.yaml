@@ -4,47 +4,63 @@ url: https://fireworks.ai
 repository: null
 llms_txt: https://docs.fireworks.ai/llms.txt
 llms_txt_status: published
-
 category: deployment
 subcategory: production-inference
-
 tagline: Training and inference platform for open models — serverless and dedicated GPU deployments, fine-tuning, and Fireworks Nexus model routers for coding agents.
+description: 'Fireworks AI is a production inference platform specializing in
 
-description: |
-  Fireworks AI is a production inference platform specializing in
   serving open-source LLMs at low latency and high throughput. Its
+
   inference stack (in-house optimized, built on FireAttention) regularly
+
   benchmarks as the fastest provider for DeepSeek-R1 / V3, Llama 3/4,
+
   Qwen 3, and other large open-weight models.
 
+
   Beyond serverless inference, Fireworks offers dedicated deployments
+
   (guaranteed capacity, custom models, SLA), fine-tuning as a managed
+
   service, and agent-oriented features like structured outputs, function
+
   calling, and JSON mode across every hosted model.
 
-  It's a common pick for AI products that need open-weight models in
+
+  It''s a common pick for AI products that need open-weight models in
+
   production with strict latency requirements — voice agents, real-time
+
   coding assistants, high-QPS chat applications.
 
+  '
 features:
-  - Serverless inference with Standard, Priority and Fast modes; reserved throughput with SLA; US-only option
-  - On-demand deployments on dedicated GPUs with autoscaling; custom model upload
-  - Training and fine-tuning with managed serving of the results
-  - Fireworks Nexus — FireConnect for coding harnesses, FireRouter model routers, per-user spend caps
-  - OpenAI-compatible API with streaming, tools, JSON mode, prompt caching
-  - Text, vision and embedding models
-
+- Serverless inference with Standard, Priority and Fast modes; reserved throughput with SLA; US-only option
+- On-demand deployments on dedicated GPUs with autoscaling; custom model upload
+- Training and fine-tuning with managed serving of the results
+- Fireworks Nexus — FireConnect for coding harnesses, FireRouter model routers, per-user spend caps
+- OpenAI-compatible API with streaming, tools, JSON mode, prompt caching
+- Text, vision and embedding models
 use_cases:
-  - Production applications with strict latency requirements
-  - Real-time AI products (voice agents, live coding, streaming chat)
-  - Serving fine-tuned DeepSeek or Llama variants at scale
-  - Migrating off OpenAI / Anthropic for cost reasons
-  - Multi-model inference behind a single bill and dashboard
-
+- Production applications with strict latency requirements
+- Real-time AI products (voice agents, live coding, streaming chat)
+- Serving fine-tuned DeepSeek or Llama variants at scale
+- Migrating off OpenAI / Anthropic for cost reasons
+- Multi-model inference behind a single bill and dashboard
 license: commercial
 deployment: saas
-platforms: [linux, macos, windows]
-tags: [inference, fireworks, serverless, fast, openai-compatible, fine-tuning]
+platforms:
+- linux
+- macos
+- windows
+tags:
+- inference
+- fireworks
+- serverless
+- fast
+- openai-compatible
+- fine-tuning
 maintainer: Fireworks AI
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 3

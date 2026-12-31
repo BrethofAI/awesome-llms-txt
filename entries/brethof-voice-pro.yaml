@@ -7,23 +7,14 @@ llms_full_txt: null
 llms_txt_status: published
 category: voice
 subcategory: dictation-transcription
-tagline: Live captions and live translation of your own voice in any app, plus transcription and
-  subtitles, on your own Linux or Windows computer.
-description: 'Brethof Voice Pro is a commercial desktop app for Linux and Windows. Hold a key and
-  speak, and it types what you say, or its translation, wherever the cursor is. It also transcribes,
-  translates and subtitles audio and video files and whatever the computer is playing.
+tagline: Live captions and live translation of your own voice in any app, plus transcription and subtitles, on your own Linux or Windows computer.
+description: 'Brethof Voice Pro is a commercial desktop app for Linux and Windows. Hold a key and speak, and it types what you say, or its translation, wherever the cursor is. It also transcribes, translates and subtitles audio and video files and whatever the computer is playing.
 
 
-  Everything runs on the user''s own machine, on any Vulkan 1.2+ graphics card or the CPU: transcription
-  in 30 languages plus 22 Chinese dialects with Qwen3-ASR (0.6B or 1.7B), and translation into 102
-  languages with Tencent''s Hy-MT3. Subtitles (SRT, VTT) keep their timings when translated and can
-  be bilingual.
+  Everything runs on the user''s own machine, on any Vulkan 1.2+ graphics card or the CPU: transcription in 30 languages plus 22 Chinese dialects with Qwen3-ASR (0.6B or 1.7B), and translation into 102 languages with Tencent''s Hy-MT3. Subtitles (SRT, VTT) keep their timings when translated and can be bilingual.
 
 
-  On a paid licence it trains a personal voice model from the user''s corrections. Voice Pro also
-  has an MCP server, so an AI agent can transcribe, translate and subtitle locally. Audio and text
-  never leave the computer; the network carries only sign-in, a licence check, an update check and
-  the downloads the user starts. Perpetual licence, 14-day trial. There is no macOS or mobile version.
+  On a paid licence it trains a personal voice model from the user''s corrections. Voice Pro also has an MCP server, so an AI agent can transcribe, translate and subtitle locally. Audio and text never leave the computer; the network carries only sign-in, a licence check, an update check and the downloads the user starts. Perpetual licence, 14-day trial. There is no macOS or mobile version.
 
   '
 features:
@@ -61,3 +52,4 @@ tags:
 maintainer: Brethof AI
 added: 2026-04-24
 verified: '2026-12-31'
+rank: 3

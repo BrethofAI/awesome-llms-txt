@@ -4,188 +4,6 @@
 
 # Inference Runtimes
 
-## HuggingFace Transformers
-
-**URL:** https://huggingface.co/docs/transformers
-**Repository:** https://github.com/huggingface/transformers
-**llms.txt:** https://huggingface.co/docs/transformers/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** transformers, pytorch, huggingface, inference, training, library
-
-*Hugging Face's model-definition framework for text, vision, audio, video and multimodal models — PyTorch-based inference and training for 1M+ Hub checkpoints.*
-
-Transformers is HuggingFace's foundational Python library for working
-with transformer-based models. It provides unified `from_pretrained()`
-APIs for loading thousands of models from the HuggingFace Hub — LLMs,
-vision models, audio models, multimodal models — and running them for
-inference, fine-tuning, and research.
-
-While Transformers isn't an inference server in the vLLM / Ollama sense
-(it's a library, not a server), it's the entry point most researchers
-and engineers use when working with a new model before it has dedicated
-runtime support elsewhere. It's the canonical reference implementation
-that every inference server (vLLM, llama.cpp, MLC, TGI) compares
-against for correctness.
-
-The library is deeply integrated with the rest of the HuggingFace stack:
-Datasets, Accelerate, PEFT, TRL, and the Hub itself — together forming
-the dominant open-source ML ecosystem.
-
-**Features:**
-- Unified API for 1M+ model checkpoints on the Hugging Face Hub
-- PyTorch-based (v5 dropped TensorFlow and JAX); Python 3.11+, PyTorch 2.6+
-- Pipeline API, generate API and Trainer
-- Tokenizers, processors and feature extractors included
-- Model definitions reused by vLLM, SGLang, llama.cpp, MLX, Axolotl, Unsloth and others
-- Quantization via bitsandbytes, GPTQ, AWQ and more
-- Frequent releases with day-zero support for new architectures
-
-**Use cases:**
-- Research and experimentation with new model architectures
-- Fine-tuning LLMs and vision models on custom data
-- Building inference pipelines before moving to a dedicated runtime
-- Teaching / learning transformer internals
-- Any ML workflow that starts with "download this model from the Hub"
-
----
-
-## LM Studio
-
-**URL:** https://lmstudio.ai
-**llms.txt:** https://lmstudio.ai/llms.txt (published)
-**License:** freemium  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** inference, llm, local, desktop, gui, llama-cpp, mlx
-
-*Desktop app for running local LLMs (llama.cpp and MLX) with an OpenAI-compatible server — now with Bionic, an agent for work and code, and optional US-hosted open-model inference.*
-
-LM Studio is a desktop application for running open-weight LLMs on your
-own machine. It handles model discovery and download from Hugging Face,
-per-model GPU and context configuration, and chat. Its OpenAI-compatible
-local server and `lms` CLI let coding agents and other apps use whatever
-model is loaded. The runtime uses llama.cpp, plus Apple's MLX on Apple
-Silicon.
-
-In 2026 the app became LM Studio Bionic, built around Bionic, "LM
-Studio's agent for open models". Bionic creates and edits documents,
-helps with code, runs automations and can control the computer, and it
-includes local real-time voice transcription. Local use stays free.
-Paid plans (Bionic+ at $20/month and Pro at $100/month) add
-US-hosted, zero-data-retention inference for large open models such as
-Kimi K3, GLM 5.3 and DeepSeek V4, plus web search. LM Link connects
-multiple devices.
-
-**Features:**
-- Desktop GUI for Hugging Face model browsing, download and configuration
-- Bionic agent for documents, coding, automations and computer control
-- OpenAI-compatible local server and `lms` CLI; lmstudio-js and lmstudio-python SDKs
-- llama.cpp and MLX backends
-- Local real-time voice transcription
-- Optional US-hosted, zero-data-retention cloud inference for large open models (paid plans)
-- LM Link to share models across devices
-
-**Use cases:**
-- Non-CLI users who want to run local LLMs with a GUI
-- Evaluating models side-by-side before committing to one
-- Private chat assistants for knowledge work
-- Local backend for coding assistants (Continue, Cursor via OpenAI proxy)
-- Teams piloting local LLMs before deploying server-side
-
----
-
-## Ollama
-
-**URL:** https://ollama.com
-**Repository:** https://github.com/ollama/ollama
-**llms.txt:** https://ollama.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** inference, llm, local, quantization, ollama, cuda, rocm, metal
-
-*Run open models locally via a single-binary server with a built-in model library — with optional Ollama Cloud for models too big for your hardware.*
-
-Ollama is the most widely adopted tool for running open-weight LLMs on
-personal hardware. It bundles model download, quantization, a server
-exposing an OpenAI-compatible API, and a CLI into a single binary with
-zero-config defaults. The built-in model library covers Llama, Qwen,
-Gemma, Mistral, DeepSeek, and dozens of others with preconfigured
-quantizations.
-
-Its appeal is friction: `ollama run gemma4` downloads the model and
-drops you into a chat in one command. The OpenAI-compatible API makes
-Ollama a drop-in backend for thousands of tools originally built against
-OpenAI — switching from cloud to local becomes a URL change.
-
-Ollama runs on CPU, NVIDIA CUDA, AMD ROCm, and Apple Silicon, and serves
-as the default "local inference" option for open-source agent frameworks,
-chat UIs, and coding assistants.
-
-The same app, CLI and API can also run models on Ollama's hosted cloud
-(see the Ollama Cloud entry). Cloud features can be disabled for
-local-only use.
-
-**Features:**
-- Single-binary install with built-in model library
-- OpenAI-compatible HTTP API (/v1/chat/completions)
-- Automatic GPU detection and offload (CUDA, ROCm, Metal)
-- Quantization support (Q4, Q5, Q8, FP16)
-- Modelfile system for customizing prompts and parameters
-- Multimodal support for vision models
-- macOS, Linux, Windows native builds
-- OpenAI- and Anthropic-compatible APIs
-- ollama launch for Claude Code, Codex and OpenCode
-
-**Use cases:**
-- Local development against open-weight LLMs without cloud costs
-- Air-gapped or privacy-constrained deployments
-- Dev teams that need shared internal inference with consistent config
-- Backend for local coding assistants and agent frameworks
-- Experimenting with new open-weight models as they release
-
----
-
-## Open WebUI
-
-**URL:** https://openwebui.com
-**Repository:** https://github.com/open-webui/open-webui
-**llms.txt:** https://docs.openwebui.com/llms.txt (published)
-**License:** source-available  |  **Deployment:** self-hosted  |  Platforms: linux
-**Tags:** chat-ui, self-hosted, open-webui, ollama, multi-user, privacy
-
-*Self-hosted, feature-rich chat interface for local and cloud LLMs — the "ChatGPT clone" of the open-source world.*
-
-Open WebUI is a self-hosted web interface for chatting with LLMs,
-supporting Ollama, any OpenAI-compatible endpoint, and cloud providers.
-It's visually and functionally comparable to ChatGPT's UI: conversation
-history, folder organization, model picker, custom system prompts,
-multimodal input (images, documents, audio), code interpreter, web
-search, and a plugin/tool system.
-
-It's deployed as a single Docker container and commonly paired with
-Ollama to give non-technical users a friendly front-end to local LLMs.
-Multi-user support with role-based access makes it suitable for teams or
-family setups on a shared home server.
-
-The project has strong momentum among self-hosters and privacy-conscious
-users who want the ChatGPT experience without sending data to OpenAI.
-
-**Features:**
-- ChatGPT-like web UI with conversation history
-- Multi-user with role-based access control (admin, user, pending)
-- Works with Ollama, any OpenAI-compatible API, or cloud providers
-- {'Multimodal input': 'images, documents, audio'}
-- RAG with local document uploads and web search
-- Custom models (system prompts) via the UI
-- Plugin/tool system (Functions, Pipelines)
-- Docker Compose deployment
-
-**Use cases:**
-- Self-hosted ChatGPT replacement for home or team use
-- Privacy-conscious individuals running local LLMs daily
-- Non-technical users accessing local inference via a web UI
-- Multi-user deployments where each person gets isolated history
-- Research environments comparing many models with the same UI
-
----
-
 ## vLLM
 
 **URL:** https://docs.vllm.ai
@@ -231,55 +49,6 @@ per dollar of GPU.
 
 ---
 
-## llama.cpp
-
-**URL:** https://llama.app
-**Repository:** https://github.com/ggml-org/llama.cpp
-**llms.txt:** https://github.com/ggml-org/llama.cpp/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** inference, gguf, cpp, quantization, llama, vulkan, cuda, rocm, metal
-
-*Reference C++ implementation for running LLaMA-family and other transformer models with GGUF quantization.*
-
-llama.cpp is the foundational open-source C++ inference engine that made
-local LLM execution practical on consumer hardware. It defined the GGUF
-model format now used across the ecosystem, pioneered aggressive
-quantization techniques (Q4_K_M, Q5_K_S, Q8_0, and dozens of variants),
-and supports more hardware backends than any other runtime: CPU (AVX,
-AVX2, AVX-512, NEON), Metal, CUDA, HIP/ROCm, MUSA, Vulkan, SYCL, CANN,
-OpenCL, WebGPU and Snapdragon Hexagon.
-
-It ships as a library, a CLI (`llama-cli`), a server (`llama-server`)
-with an OpenAI-compatible API, and bindings for nearly every programming
-language. Projects like Ollama, LM Studio, KoboldCpp,
-text-generation-webui, Jan, and LocalAI are all built on or around
-llama.cpp. The official Llama app at llama.app, from the llama.cpp team
-and Hugging Face, wraps it as a one-click Mac/Windows menu-bar app with
-a local OpenAI-compatible API, and also installs the command-line
-version on Linux.
-
-For developers who want the lowest-level local inference or need to target
-unusual hardware (embedded, edge, non-CUDA GPUs), llama.cpp is the direct
-answer.
-
-**Features:**
-- GGUF format (the de facto standard for quantized open-weight models)
-- 20+ quantization variants for quality/size tradeoffs
-- Backends for CPU, Metal, CUDA, HIP/ROCm, MUSA, Vulkan, SYCL, CANN, OpenCL, WebGPU, Hexagon
-- Built-in OpenAI-compatible HTTP server
-- Speculative decoding, prompt caching, continuous batching
-- Grammar-constrained generation (JSON Schema, custom grammars)
-- Language bindings for Python, Node.js, Go, Rust, Java, C#, and more
-
-**Use cases:**
-- Embedding local LLM inference in applications (the library path)
-- Running LLMs on hardware without CUDA (Vulkan, ROCm, Metal)
-- Resource-constrained deployments (edge, embedded, low-VRAM)
-- Building higher-level tools on top of a battle-tested inference core
-- Quantizing new models and publishing them in GGUF format
-
----
-
 ## SGLang
 
 **URL:** https://docs.sglang.io
@@ -292,82 +61,25 @@ answer.
 
 # LLM Gateways
 
-## Cloudflare AI Gateway
+## Bifrost
 
-**URL:** https://developers.cloudflare.com/ai-gateway/
-**llms.txt:** https://developers.cloudflare.com/ai-gateway/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas  |  Platforms: web
-**Tags:** gateway, proxy, caching, rate-limiting, observability, cloudflare
+**URL:** https://www.getbifrost.ai
+**Repository:** https://github.com/maximhq/bifrost
+**llms.txt:** https://docs.getbifrost.ai/llms.txt (published)
+**License:** open-source  |  **Deployment:** self-hosted
 
-*Managed gateway in front of OpenAI, Anthropic, Bedrock and dozens of providers — analytics, caching, rate limiting and model fallback via one OpenAI-compatible endpoint.*
-
-Cloudflare AI Gateway is a managed proxy that sits between an application and its
-AI providers. Requests go through a Cloudflare endpoint, either a unified
-OpenAI-compatible API or each provider's native API, and the gateway adds logging,
-analytics, response caching, rate limiting, retries and model fallback, without
-running any infrastructure.
-
-It supports a wide catalogue of providers (OpenAI, Anthropic, Azure OpenAI, Amazon
-Bedrock, Google, Groq, Cerebras, Baseten, Cartesia and more) and Cloudflare's own
-Workers AI. Because it runs on Cloudflare's edge network, it is a low-effort way to
-get centralized observability and cost control for LLM traffic. The trade-off is that
-it is a hosted service, not something you self-host.
-
-**Features:**
-- Unified OpenAI-compatible endpoint plus provider-native and WebSocket endpoints
-- Request logging and analytics (tokens, cost, latency, errors)
-- Response caching and rate limiting
-- Retries and model fallback across providers
-- Supports many providers and Cloudflare Workers AI
-
-**Use cases:**
-- Adding observability and cost control to existing OpenAI/Anthropic calls
-- Failing over between providers without code changes
-- Caching repeated prompts to cut spend and latency
+*The best gateway to run yourself: 970 requests a second where LiteLLM managed 55 in the same independent test, and closed to strangers by default. Apache-2.0.*
 
 ---
 
-## LiteLLM
+## agentgateway
 
-**URL:** https://www.litellm.ai
-**Repository:** https://github.com/BerriAI/litellm
-**llms.txt:** https://docs.litellm.ai/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** proxy, gateway, llm, openai-compatible, load-balancing, multi-provider
+**URL:** https://agentgateway.dev
+**Repository:** https://github.com/agentgateway/agentgateway
+**llms.txt:** https://agentgateway.dev/llms.txt (published)
+**License:** open-source  |  **Deployment:** self-hosted
 
-*Unified OpenAI-compatible proxy and SDK that routes calls across 100+ LLM providers with load balancing, fallbacks, and cost tracking.*
-
-LiteLLM solves the "every LLM provider has a slightly different API"
-problem by exposing a single OpenAI-compatible interface that internally
-translates to 100+ providers: OpenAI, Anthropic, Google, Azure, AWS
-Bedrock, Cohere, Mistral, OpenRouter, Together, Fireworks, Groq, xAI,
-Ollama, vLLM, and many more.
-
-It ships in two forms: a Python SDK for embedding in applications, and a
-standalone proxy server (LiteLLM Proxy) that accepts OpenAI-format requests
-and routes them across providers with load balancing, automatic retries,
-fallback chains, cost tracking, rate limiting, and virtual API key
-management for multi-team / multi-user deployments.
-
-LiteLLM is often the backbone piece in organizations that want provider
-flexibility — swapping models without touching application code, or
-automatically failing over from a cloud provider to a local one.
-
-**Features:**
-- Unified OpenAI-compatible API across 100+ providers
-- Proxy server with load balancing and automatic fallbacks
-- Cost tracking per user / team / virtual API key
-- Rate limiting and budget enforcement
-- Caching (Redis, in-memory) for identical requests
-- Embedding, chat completion, and image generation support
-- Integration with LangFuse, LangSmith, Helicone for tracing
-
-**Use cases:**
-- Multi-provider LLM applications with automatic fallback
-- Centralized LLM gateway for organizations with multiple dev teams
-- Cost attribution and budget control across many consumers
-- Migrating between LLM providers without code changes
-- Hybrid deployments routing between cloud and local inference
+*The best gateway for agents and MCP traffic, and the lightest: 8 MB of memory at rest, 3,336 requests a second in the same test. Linux Foundation, Apache-2.0.*
 
 ---
 
@@ -382,137 +94,6 @@ automatically failing over from a cloud provider to a local one.
 ---
 
 # Agent Frameworks
-
-## Agent Development Kit (ADK)
-
-**URL:** https://adk.dev
-**Repository:** https://github.com/google/adk-python
-**llms.txt:** https://adk.dev/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** agent-framework, google, gemini, multi-agent, python, typescript, go, java
-
-*Google's open-source, code-first toolkit for building, evaluating and deploying multi-agent systems in Python, TypeScript, Go, Java and Kotlin.*
-
-Agent Development Kit (ADK) is Google's open-source (Apache-2.0)
-framework for building, evaluating and deploying AI agents. Agents can
-be LLM-driven (`LlmAgent`) or deterministic workflow agents
-(`SequentialAgent`, `ParallelAgent`, `LoopAgent`), and they compose
-hierarchically into multi-agent systems that delegate through
-LLM-driven transfer or by calling other agents as tools.
-
-ADK covers tools (function tools, agents as tools, built-in code
-execution and search), callbacks, sessions and state, long-term
-memory, artifacts, planning, bidirectional streaming for live and
-voice agents, built-in multi-turn evaluation, a CLI and a developer
-UI. It is optimised for Gemini but model-agnostic through its
-`BaseLlm` interface. It deploys anywhere, with paths to Google Cloud.
-
-**Features:**
-- LLM agents plus Sequential, Parallel and Loop workflow agents
-- Hierarchical multi-agent systems with delegation and AgentTool
-- Tools, callbacks, sessions/state, memory and artifacts
-- Live and voice agents with bidirectional streaming
-- Built-in agent evaluation, CLI and developer UI
-- SDKs for Python, TypeScript, Go, Java and Kotlin
-- Gemini-optimised, other models via BaseLlm
-
-**Use cases:**
-- Multi-agent applications with a mix of deterministic and LLM-driven steps
-- Voice and real-time agents on Gemini Live
-- Teams deploying agents to Google Cloud
-
----
-
-## CrewAI
-
-**URL:** https://www.crewai.com
-**Repository:** https://github.com/crewAIInc/crewAI
-**llms.txt:** https://docs.crewai.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** multi-agent, crewai, python, role-based, orchestration
-
-*Python framework for orchestrating role-based multi-agent systems with sequential and hierarchical workflows.*
-
-CrewAI is an agent framework centered on the metaphor of a "crew" —
-multiple specialized agents (roles) collaborating on a task (a crew).
-Developers define agents with a role, goal, and backstory, then compose
-them into tasks with explicit dependencies. CrewAI handles the delegation,
-inter-agent messaging, and result aggregation.
-
-Compared to LangGraph's explicit-graph approach, CrewAI is higher-level
-and more opinionated: it targets developers who want a ready-made pattern
-for "researcher + writer + reviewer" style workflows without hand-rolling
-state machines. Its Flows feature adds event-driven workflows and
-deterministic control flow for production deployments.
-
-The framework has significant adoption for content-generation pipelines,
-research assistants, and business-process automation where the task
-naturally decomposes into specialized agent roles.
-
-**Features:**
-- Role-based agents with goals, backstories, and tools
-- Sequential and hierarchical process modes
-- Flows API for event-driven and conditional workflows
-- Tool integration (web search, code execution, custom tools)
-- {'Memory': 'short-term, long-term, entity-level'}
-- Provider-agnostic — native provider integrations, LiteLLM optional
-- CrewAI AMP platform for building, deploying and tracing crews and flows
-
-**Use cases:**
-- Multi-step content generation (research → outline → draft → edit)
-- Business workflow automation with role separation
-- Research assistants that decompose questions across specialists
-- Customer-facing agents with internal supervisor oversight
-- Rapid prototyping of multi-agent patterns
-
----
-
-## LangChain
-
-**URL:** https://www.langchain.com
-**Repository:** https://github.com/langchain-ai/langchain
-**llms.txt:** https://docs.langchain.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** framework, rag, agents, langchain, python, typescript, llm
-
-*Open-source Python/TypeScript framework for building LLM agents — create_agent harness with middleware, built on LangGraph, with hundreds of integrations.*
-
-LangChain is an open-source framework for building agents and LLM
-applications in Python and TypeScript. In the 1.x line its centre is
-`create_agent`, a minimal, configurable agent harness composed from a
-model, tools, a system prompt and middleware. Middleware covers things
-like guardrails, retries, routing and tool policies. The framework
-keeps hundreds of integrations with model providers, vector stores and
-tools.
-
-LangChain agents are built on top of LangGraph, the lower-level
-orchestration runtime, so they inherit durable execution, persistence
-and human-in-the-loop support. Deep Agents, built on LangChain agents,
-is the batteries-included option with context compression, a virtual
-filesystem and subagents. LangSmith is the company's commercial
-platform for tracing, evaluation and deployment.
-
-All LangChain, LangGraph and LangSmith docs live at docs.langchain.com,
-which publishes both llms.txt and a single llms-full.txt.
-
-**Features:**
-- create_agent harness with composable middleware
-- Hundreds of integrations (OpenAI, Anthropic, Google, local models, vector DBs, tools)
-- Built on LangGraph (durable execution, persistence, human-in-the-loop)
-- Deep Agents for batteries-included long-running agents
-- RAG and structured-output primitives
-- LangSmith tracing and evaluation hooks
-- Python and TypeScript implementations
-
-**Use cases:**
-- RAG applications over internal document collections
-- Chatbots with multi-turn memory and tool use
-- Structured data extraction from unstructured text
-- Orchestrating multiple LLM calls with parsing and validation between
-- Rapid prototyping of LLM-powered features
-- Teaching / learning LLM application patterns
-
----
 
 ## LangGraph
 
@@ -555,80 +136,74 @@ long-running production services with built-in checkpointing.
 
 ---
 
-## Microsoft Agent Framework
+## OpenAI Agents SDK
 
-**URL:** https://learn.microsoft.com/en-us/agent-framework/overview/
-**Repository:** https://github.com/microsoft/agent-framework
-**llms.txt:** https://learn.microsoft.com/en-us/agent-framework/llms.txt (missing)
+**URL:** https://openai.github.io/openai-agents-python/
+**Repository:** https://github.com/openai/openai-agents-python
+**llms.txt:** https://openai.github.io/openai-agents-python/llms.txt (published)
+**License:** open-source  |  **Deployment:** library
+
+*OpenAI's provider-agnostic multi-agent SDK with handoffs, guardrails, sessions, tracing and voice agents. It replaces Swarm.*
+
+---
+
+## Pydantic AI
+
+**URL:** https://pydantic.dev/docs/ai/overview/
+**llms.txt:** https://pydantic.dev/docs/ai/llms.txt (published)
+**License:** open-source  |  **Deployment:** library
+
+*Agent framework built on Pydantic with type-safe tool use and structured responses.*
+
+---
+
+## Agent Development Kit (ADK)
+
+**URL:** https://adk.dev
+**Repository:** https://github.com/google/adk-python
+**llms.txt:** https://adk.dev/llms.txt (published)
 **License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** multi-agent, microsoft, autogen-successor, workflows, python, dotnet, opentelemetry
+**Tags:** agent-framework, google, gemini, multi-agent, python, typescript, go, java
 
-*Microsoft's open-source framework for production AI agents and multi-agent workflows in Python, .NET and Go, and the successor to AutoGen.*
+*Google's open-source, code-first toolkit for building, evaluating and deploying multi-agent systems in Python, TypeScript, Go, Java and Kotlin.*
 
-Microsoft Agent Framework (MAF) is Microsoft's open-source, MIT-licensed
-framework for building, orchestrating and running AI agents and
-multi-agent workflows. It replaces AutoGen. The AutoGen repository is
-now in maintenance mode and names MAF as its enterprise-ready successor.
+Agent Development Kit (ADK) is Google's open-source (Apache-2.0)
+framework for building, evaluating and deploying AI agents. Agents can
+be LLM-driven (`LlmAgent`) or deterministic workflow agents
+(`SequentialAgent`, `ParallelAgent`, `LoopAgent`), and they compose
+hierarchically into multi-agent systems that delegate through
+LLM-driven transfer or by calling other agents as tools.
 
-MAF has consistent APIs in Python and C#/.NET, plus a Go SDK in a
-separate repository. Workflows are graphs and support sequential,
-concurrent, handoff and group-collaboration patterns, with
-checkpointing, streaming and human-in-the-loop control. Agents can be
-defined declaratively in YAML, extended with middleware, and given
-skills built from files, inline code or class libraries.
-
-Tracing, monitoring and debugging go through OpenTelemetry. DevUI is an
-interactive UI for developing and testing agents. Agents can be
-deployed to Foundry-hosted infrastructure, and the framework supports
-multiple LLM providers.
+ADK covers tools (function tools, agents as tools, built-in code
+execution and search), callbacks, sessions and state, long-term
+memory, artifacts, planning, bidirectional streaming for live and
+voice agents, built-in multi-turn evaluation, a CLI and a developer
+UI. It is optimised for Gemini but model-agnostic through its
+`BaseLlm` interface. It deploys anywhere, with paths to Google Cloud.
 
 **Features:**
-- Python and C#/.NET implementations with consistent APIs; Go SDK available
-- Graph-based workflows with sequential, concurrent, handoff and group patterns
-- Checkpointing, streaming and human-in-the-loop control
-- Declarative agents defined in YAML
-- Middleware pipeline for requests, responses and exceptions
-- Built-in OpenTelemetry tracing and monitoring
-- DevUI for interactive agent development and debugging
-- Multiple LLM provider support
+- LLM agents plus Sequential, Parallel and Loop workflow agents
+- Hierarchical multi-agent systems with delegation and AgentTool
+- Tools, callbacks, sessions/state, memory and artifacts
+- Live and voice agents with bidirectional streaming
+- Built-in agent evaluation, CLI and developer UI
+- SDKs for Python, TypeScript, Go, Java and Kotlin
+- Gemini-optimised, other models via BaseLlm
 
 **Use cases:**
-- Moving an AutoGen project onto its maintained successor
-- Production multi-agent systems that need durability and restartability
-- .NET shops that want first-class agent tooling
-- Teams that need governance and observability around agent workflows
+- Multi-agent applications with a mix of deterministic and LLM-driven steps
+- Voice and real-time agents on Gemini Live
+- Teams deploying agents to Google Cloud
 
 ---
 
-## Agno
+## Vercel AI SDK
 
-**URL:** https://docs.agno.com
-**Repository:** https://github.com/agno-agi/agno
-**llms.txt:** https://docs.agno.com/llms.txt (published)
+**URL:** https://ai-sdk.dev
+**llms.txt:** https://ai-sdk.dev/llms.txt (published)
 **License:** open-source  |  **Deployment:** library
 
-*Open-source framework and runtime for agent platforms — build with the Agno SDK, run on the AgentOS runtime, manage from the AgentOS control plane.*
-
----
-
-## Browser Use
-
-**URL:** https://browser-use.com
-**Repository:** https://github.com/browser-use/browser-use
-**llms.txt:** https://docs.browser-use.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*Open-source browser agent: give it a task and a model does it in a real browser, locally or in their cloud.*
-
----
-
-## DSPy
-
-**URL:** https://dspy.ai
-**llms.txt:** https://dspy.ai/current/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*Framework for programming rather than prompting LLMs — composable modules with optimizers.*
+*TypeScript toolkit for building AI apps with unified APIs across providers and framework helpers.*
 
 ---
 
@@ -643,142 +218,28 @@ multiple LLM providers.
 
 ---
 
-## Pydantic AI
+## DSPy
 
-**URL:** https://pydantic.dev/docs/ai/overview/
-**llms.txt:** https://pydantic.dev/docs/ai/llms.txt (published)
+**URL:** https://dspy.ai
+**llms.txt:** https://dspy.ai/current/llms.txt (published)
 **License:** open-source  |  **Deployment:** library
 
-*Agent framework built on Pydantic with type-safe tool use and structured responses.*
-
----
-
-## smolagents
-
-**URL:** https://huggingface.co/docs/smolagents
-**llms.txt:** https://huggingface.co/docs/smolagents/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*Minimal agent library from HuggingFace centered on code-writing agents.*
-
----
-
-## Vercel AI SDK
-
-**URL:** https://ai-sdk.dev
-**llms.txt:** https://ai-sdk.dev/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*TypeScript toolkit for building AI apps with unified APIs across providers and framework helpers.*
-
----
-
-# Agent SDKs
-
-## Anthropic SDK
-
-**URL:** https://platform.claude.com/docs/en/api/overview
-**Repository:** https://github.com/anthropics/anthropic-sdk-python
-**llms.txt:** https://platform.claude.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** api, anthropic, claude, sdk, python, typescript, llm
-
-*Official Anthropic client SDKs for the Claude API in Python, TypeScript, C#, Go, Java, PHP and Ruby, plus the ant CLI.*
-
-The Anthropic SDK is the lower-level, direct interface to the Claude API.
-Where the Claude Agent SDK provides a full agent loop with tool dispatch
-and subagents, the Anthropic SDK gives developers raw access to the
-messages API — single turns, streaming, tool calling, prompt caching,
-vision, and the full range of Claude models.
-
-It's the right choice for applications that want Claude's raw capabilities
-without the agent-loop abstraction: chatbots, content generation, one-shot
-classification, structured extraction, and any integration where the
-developer wants to own the control flow.
-
-**Features:**
-- Messages API with streaming, tool use and vision support
-- Prompt caching (cache reads at a fraction of the base input price)
-- Extended thinking for reasoning models
-- Batch API for high-volume asynchronous workloads (50% off)
-- Claude Mythos, Fable, Opus, Sonnet and Haiku model families
-- SDKs for Python, TypeScript, C#, Go, Java, PHP and Ruby; `ant` CLI for shell use
-- Built-in error handling and retries
-
-**Use cases:**
-- Production chatbots and conversational interfaces
-- Structured data extraction and classification at scale
-- Content generation pipelines (summarization, translation, copy)
-- Document and image analysis via the vision API
-- Tool-calling integrations where the developer owns the orchestration
-- High-throughput batch processing via the Batch API
-
----
-
-## Claude Agent SDK
-
-**URL:** https://code.claude.com/docs/en/agent-sdk/overview
-**Repository:** https://github.com/anthropics/claude-agent-sdk-python
-**llms.txt:** https://code.claude.com/docs/llms.txt (published)
-**License:** commercial  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** agent-sdk, anthropic, claude, python, typescript, mcp, tool-use
-
-*Anthropic's official SDK for building custom agents on top of Claude with tool use, subagents, and hooks.*
-
-The Claude Agent SDK is Anthropic's library for building AI agents powered
-by Claude. It exposes the same primitives Claude Code is built on — tool
-use, subagents, hooks, background tasks, session persistence, MCP servers —
-as a Python/TypeScript library developers can embed in their own products.
-
-The SDK handles the agent loop, tool dispatch, error recovery, and context
-management. Developers define tools (functions the agent can call), subagent
-types (specialized agents for parallel subtasks), and hooks (policies that
-shape agent behavior) and the SDK orchestrates the rest.
-
-It's the right choice when a project needs agent capabilities embedded in
-its own UI or CLI rather than running Claude Code in a terminal.
-
-**Features:**
-- Tool-use loop with automatic retries and error recovery
-- Subagent system for parallel specialized workers
-- Hook system for pre/post-tool-call behavior shaping
-- MCP (Model Context Protocol) server integration
-- Background task support with async completion notifications
-- Session persistence and context window management
-- Python and TypeScript implementations
-
-**Use cases:**
-- Embedding an AI assistant in an existing product's CLI or web UI
-- Building specialized agents for narrow domains (legal, medical, code review)
-- Orchestrating multi-agent workflows within a single application
-- Adding Claude-powered automation to internal developer tools
-- Replacing ad-hoc Claude API loops with a structured agent framework
-
----
-
-## FastMCP
-
-**URL:** https://gofastmcp.com
-**Repository:** https://github.com/PrefectHQ/fastmcp
-**llms.txt:** https://gofastmcp.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*The leading Python framework for building MCP servers and clients.*
-
----
-
-## OpenAI Agents SDK
-
-**URL:** https://openai.github.io/openai-agents-python/
-**Repository:** https://github.com/openai/openai-agents-python
-**llms.txt:** https://openai.github.io/openai-agents-python/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*OpenAI's provider-agnostic multi-agent SDK with handoffs, guardrails, sessions, tracing and voice agents. It replaces Swarm.*
+*Framework for programming rather than prompting LLMs — composable modules with optimizers.*
 
 ---
 
 # Coding Agents
+
+## OpenAI Codex
+
+**URL:** https://learn.chatgpt.com/docs/codex/cli
+**Repository:** https://github.com/openai/codex
+**llms.txt:** https://learn.chatgpt.com/docs/llms.txt (published)
+**License:** open-source  |  **Deployment:** cli
+
+*OpenAI's coding agent, available as an open-source terminal CLI, an IDE extension and cloud automation.*
+
+---
 
 ## Claude Code
 
@@ -822,91 +283,25 @@ references available to other AI assistants.
 
 ---
 
-## Devin Desktop
+## OpenCode
 
-**URL:** https://devin.ai/desktop
-**llms.txt:** https://docs.devin.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** coding-agent, devin, windsurf, cognition, ide, agent-mode, commercial
+**URL:** https://opencode.ai
+**Repository:** https://github.com/anomalyco/opencode
+**llms.txt:** https://opencode.ai/v2/llms.txt (published)
+**License:** open-source  |  **Deployment:** local
 
-*Cognition's AI IDE (formerly Windsurf) that runs local and cloud coding agents from one Agent Command Center.*
-
-Devin Desktop is the new name for Windsurf, the AI-native IDE that
-started life at Codeium and is now built by Cognition, the company
-behind the Devin coding agent. Windsurf became Devin Desktop on
-June 2, 2026, as an over-the-air update. It is the same editor with the
-same features. The windsurf.com and codeium.com domains now redirect to
-devin.ai/desktop.
-
-The main change is the Agent Command Center, a Kanban-style view for
-running and reviewing many agents at once, both local agents on your
-machine and Devin Cloud agents. The classic IDE experience stays
-available: editor, Open VSX extensions, keybindings, workflows and LSPs.
-Cascade, the agentic assistant Windsurf was known for, is still there.
-So are Tab completions and inline Command edits.
-
-The primary local agent is now Devin Local, the same agent harness that
-powers Devin CLI, with subagents, sandboxing, plan mode, worktrees and
-permissions. You can use Devin Desktop with local-only agents; a Devin
-Cloud subscription is not required.
-
-**Features:**
-- Agent Command Center to manage local and cloud agents in one view
-- Devin Local agent (shared with Devin CLI) with subagents, plan mode and worktrees
-- Cascade agentic assistant with memories, rules, skills, workflows and hooks
-- Tab completions and inline Command edits
-- MCP server support and AGENTS.md directory instructions
-- Adaptive model router that picks a model per task
-- SSH, Dev Containers and WSL support
-- Installers for macOS, Windows and Linux (apt and yum repositories)
-
-**Use cases:**
-- Developers who want an AI IDE that can also dispatch and review cloud agents
-- Running several agent tasks in parallel in isolated git worktrees
-- Existing Windsurf users, whose plans and work carry over unchanged
-- Teams standardizing on one vendor for IDE, CLI and cloud coding agents
+*Open-source terminal coding agent (OpenCode 2), with a desktop app, web UI and ACP for editors; models from the models.dev catalog or local Ollama, LM Studio and vLLM.*
 
 ---
 
-## GitHub Copilot
+## Zed
 
-**URL:** https://github.com/features/copilot
-**llms.txt:** https://docs.github.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** coding-agent, github, copilot, ide, enterprise, commercial
+**URL:** https://zed.dev
+**Repository:** https://github.com/zed-industries/zed
+**llms.txt:** https://zed.dev/docs/llms.txt (published)
+**License:** open-source  |  **Deployment:** local
 
-*GitHub's AI coding agent — completions, chat and agent mode in major IDEs, Copilot CLI, a desktop app, and a cloud agent that works from issue to pull request.*
-
-GitHub Copilot is the original and most widely deployed AI coding
-assistant, integrated natively into VS Code, Visual Studio, JetBrains
-IDEs, Neovim, Xcode, and GitHub itself. It offers inline code completion,
-chat, a multi-file agent mode, pull-request summaries, and command-line
-assistance via `gh copilot`.
-
-Under the hood Copilot routes to multiple LLMs — GPT, Claude Sonnet,
-Gemini — with model choice exposed to users on the paid tiers. Its
-reach within the GitHub platform (issues, PRs, code review, Actions)
-makes it a practical default for teams already on GitHub.
-
-For enterprise deployments, Copilot offers SOC 2 compliance, data
-residency, code reference filtering, and the ability to restrict
-external traffic — the most mature enterprise posture in the category.
-
-**Features:**
-- VS Code, Visual Studio, JetBrains, Neovim, Xcode integrations
-- Inline autocomplete, chat and agent mode in the IDE
-- Copilot CLI for agentic work in the terminal
-- GitHub Copilot desktop app for managing agent-driven work
-- Cloud agent that plans, codes on a branch and opens pull requests; third-party agents (Claude, Codex) assignable
-- Pull-request code review and MCP server support (including the GitHub MCP Server)
-- Free plan for everyone; Student plan for verified students; usage-based AI Credits on paid plans
-
-**Use cases:**
-- Professional development at organizations already on GitHub
-- Teams needing enterprise compliance posture out of the box
-- Delegating issues to a cloud agent and reviewing the resulting PRs
-- Cross-IDE consistency (one subscription, many editors)
-- Students and individual developers on the Free or Student plan
+*Fast open-source code editor with its own agent; also runs Claude, Codex and other agents inside the editor.*
 
 ---
 
@@ -957,221 +352,92 @@ only; Tab completion stays on the built-in models.
 
 ---
 
-## Kilo Code
+## GitHub Copilot
 
-**URL:** https://kilo.ai
-**Repository:** https://github.com/Kilo-Org/kilocode
-**llms.txt:** https://kilo.ai/docs/llms.txt (published)
-**License:** open-source  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** coding-agent, vscode, jetbrains, cli, kilo, open-source, byok, local-llm
+**URL:** https://github.com/features/copilot
+**llms.txt:** https://docs.github.com/llms.txt (published)
+**License:** commercial  |  **Deployment:** local  |  Platforms: linux, macos, windows
+**Tags:** coding-agent, github, copilot, ide, enterprise, commercial
 
-*MIT-licensed coding agent for VS Code, JetBrains, the CLI and the cloud — 500+ models at provider cost, bring-your-own-keys and local models.*
+*GitHub's AI coding agent — completions, chat and agent mode in major IDEs, Copilot CLI, a desktop app, and a cloud agent that works from issue to pull request.*
 
-Kilo Code is an open-source (MIT) AI coding agent that works in
-VS Code, JetBrains, the terminal and the cloud. You pick from 500+
-models, can switch mid-task, and pay the model provider's rate with
-no markup. Bring-your-own-key and local models are supported, and no
-API key is needed to start.
+GitHub Copilot is the original and most widely deployed AI coding
+assistant, integrated natively into VS Code, Visual Studio, JetBrains
+IDEs, Neovim, Xcode, and GitHub itself. It offers inline code completion,
+chat, a multi-file agent mode, pull-request summaries, and command-line
+assistance via `gh copilot`.
 
-An agent command center manages local and cloud agents across IDE and
-CLI sessions, with parallel isolated worktrees. Kilo has been acquired
-by Anaconda, according to the banner on kilo.ai.
+Under the hood Copilot routes to multiple LLMs — GPT, Claude Sonnet,
+Gemini — with model choice exposed to users on the paid tiers. Its
+reach within the GitHub platform (issues, PRs, code review, Actions)
+makes it a practical default for teams already on GitHub.
 
-**Features:**
-- VS Code and JetBrains extensions, CLI and cloud agents
-- 500+ models with zero inference markup; mid-task model switching
-- Bring your own keys; local models supported
-- Agent command center for local and cloud agents; parallel isolated worktrees
-- MIT-licensed source you can audit and fork
-
-**Use cases:**
-- One open-source agent across VS Code, JetBrains and the terminal
-- Teams that want BYOK and model choice without vendor markup
-- Local-model coding workflows
-
----
-
-## Kiro
-
-**URL:** https://kiro.dev
-**Repository:** https://github.com/kirodotdev/Kiro
-**llms.txt:** https://kiro.dev/llms.txt (published)
-**License:** commercial  |  **Deployment:** local  |  Platforms: linux, macos, windows, web
-**Tags:** coding-agent, kiro, aws, amazon-q, spec-driven, mcp, commercial
-
-*AWS's spec-driven AI coding agent (IDE, CLI, web, mobile) — the successor to Amazon Q Developer, whose IDE plugins reach end of support on 2027-04-30.*
-
-Kiro is AWS's AI coding agent, built around one agent harness shared
-by the Kiro IDE, Kiro CLI, web app, iOS app, Kiro Crew (for
-orchestrating teams of agents) and any ACP-compatible editor. Its
-defining idea is spec-driven development: Kiro turns a prompt into
-requirements, an architectural design and sequenced tasks, then
-implements them with parallel agents. It checks requirements for
-contradictions and uses property-based tests to catch edge cases that
-unit tests miss.
-
-Steering files, event-driven hooks, custom agents and subagents,
-skills, "powers" and MCP shape the agent's behaviour. AWS directs
-Amazon Q Developer users to Kiro. The Q Developer user guide says the
-IDE plugins lose support on April 30, 2027, and Kiro publishes a
-migration guide. Kiro CLI is the successor to the Q Developer CLI.
-
-Plans: Free (50 credits; open-weight models and Claude Sonnet 4.5),
-Pro ($20), Pro+ ($40), Pro Max ($100), Power ($200) and Enterprise.
-Paid plans include premium models such as Claude Sonnet 5 and
-Claude Opus 5.
+For enterprise deployments, Copilot offers SOC 2 compliance, data
+residency, code reference filtering, and the ability to restrict
+external traffic — the most mature enterprise posture in the category.
 
 **Features:**
-- Spec-driven development (requirements → design → tasks) with parallel agents
-- Requirement checking and property-based tests
-- Steering files, event-driven hooks, custom agents, subagents, skills and powers
-- MCP support
-- Kiro IDE, Kiro CLI (successor to Q Developer CLI), web, iOS, Kiro Crew; ACP for other editors
-- Free, Pro, Pro+, Pro Max, Power and Enterprise plans
+- VS Code, Visual Studio, JetBrains, Neovim, Xcode integrations
+- Inline autocomplete, chat and agent mode in the IDE
+- Copilot CLI for agentic work in the terminal
+- GitHub Copilot desktop app for managing agent-driven work
+- Cloud agent that plans, codes on a branch and opens pull requests; third-party agents (Claude, Codex) assignable
+- Pull-request code review and MCP server support (including the GitHub MCP Server)
+- Free plan for everyone; Student plan for verified students; usage-based AI Credits on paid plans
 
 **Use cases:**
-- Amazon Q Developer users migrating before the 2027-04-30 end of support
-- Teams that want a written spec before the agent touches code
-- AWS-centric organisations standardising on an AWS-supported agent
-
----
-
-## Qwen Code
-
-**URL:** https://qwenlm.github.io/qwen-code-docs/
-**Repository:** https://github.com/QwenLM/qwen-code
-**llms.txt:** https://qwenlm.github.io/qwen-code-docs/llms.txt (published)
-**License:** open-source  |  **Deployment:** cli  |  Platforms: linux, macos, windows
-**Tags:** coding-agent, cli, qwen, alibaba, open-source, mcp, local-llm
-
-*Alibaba Qwen team's Apache-2.0 coding agent for terminal, editor, desktop, browser and chat — OpenAI, Anthropic, Gemini and Qwen APIs or local models.*
-
-Qwen Code is "the open-source AI coding agent for your terminal,
-editor, desktop, browser, and chat", from Alibaba's Qwen team. It is
-multi-protocol: it supports the OpenAI, Anthropic, Gemini and Qwen
-APIs, as well as any third-party provider or local model through
-Ollama or vLLM, and you can switch at runtime.
-
-It ships auto-memory, auto-skills, subagents, agent teams and MCP.
-Beyond the terminal there are IDE plugins (VS Code, JetBrains, Zed), a
-desktop app, a web UI, SDKs, GitHub Actions, and chat integrations
-for Telegram, DingTalk, WeChat and Feishu.
-
-**Features:**
-- Terminal agent, Apache-2.0
-- OpenAI, Anthropic, Gemini and Qwen API protocols; local models via Ollama / vLLM
-- Auto-memory, skills, subagents and agent teams
-- MCP support and sandboxed execution
-- VS Code, JetBrains and Zed integrations; desktop app, web UI, SDKs, GitHub Actions
-
-**Use cases:**
-- Qwen-model users who want a first-party agent
-- An open-source agent with local-model support
-- Teams mixing Chinese and Western model providers
-
----
-
-## goose
-
-**URL:** https://goose-docs.ai/
-**Repository:** https://github.com/aaif-goose/goose
-**llms.txt:** https://goose-docs.ai/llms.txt (published)
-**License:** open-source  |  **Deployment:** local
-
-*Open-source agent with a desktop app and CLI, for any model; part of the Agentic AI Foundation at the Linux Foundation.*
-
----
-
-## OpenAI Codex
-
-**URL:** https://learn.chatgpt.com/docs/codex/cli
-**Repository:** https://github.com/openai/codex
-**llms.txt:** https://learn.chatgpt.com/docs/llms.txt (published)
-**License:** open-source  |  **Deployment:** cli
-
-*OpenAI's coding agent, available as an open-source terminal CLI, an IDE extension and cloud automation.*
-
----
-
-## OpenCode
-
-**URL:** https://opencode.ai
-**Repository:** https://github.com/anomalyco/opencode
-**llms.txt:** https://opencode.ai/v2/llms.txt (published)
-**License:** open-source  |  **Deployment:** local
-
-*Open-source terminal coding agent (OpenCode 2), with a desktop app, web UI and ACP for editors; models from the models.dev catalog or local Ollama, LM Studio and vLLM.*
-
----
-
-## OpenHands
-
-**URL:** https://openhands.dev
-**Repository:** https://github.com/OpenHands/OpenHands
-**llms.txt:** https://docs.openhands.dev/llms.txt (published)
-**License:** open-source  |  **Deployment:** self-hosted
-
-*Self-hosted control center that runs its own coding agent, Claude Code, Codex and others, locally or on a server.*
-
----
-
-## Zed
-
-**URL:** https://zed.dev
-**Repository:** https://github.com/zed-industries/zed
-**llms.txt:** https://zed.dev/docs/llms.txt (published)
-**License:** open-source  |  **Deployment:** local
-
-*Fast open-source code editor with its own agent; also runs Claude, Codex and other agents inside the editor.*
+- Professional development at organizations already on GitHub
+- Teams needing enterprise compliance posture out of the box
+- Delegating issues to a cloud agent and reviewing the resulting PRs
+- Cross-IDE consistency (one subscription, many editors)
+- Students and individual developers on the Free or Student plan
 
 ---
 
 # Workflow Tools
 
-## ComfyUI
+## n8n
 
-**URL:** https://www.comfy.org
-**Repository:** https://github.com/Comfy-Org/ComfyUI
-**llms.txt:** https://docs.comfy.org/llms.txt (published)
-**License:** open-source  |  **Deployment:** local  |  Platforms: linux, macos, windows
-**Tags:** diffusion, stable-diffusion, flux, video-gen, image-gen, workflow, node-graph
+**URL:** https://n8n.io
+**Repository:** https://github.com/n8n-io/n8n
+**llms.txt:** https://docs.n8n.io/llms.txt (published)
+**License:** source-available  |  **Deployment:** self-hosted  |  Platforms: linux
+**Tags:** workflow, automation, n8n, langchain, self-hosted, low-code
 
-*Node-based interface for building image, video, and audio generation workflows with any diffusion or multimodal model.*
+*Fair-code workflow automation with native AI nodes, 500+ integrations, and first-class self-hosting.*
 
-ComfyUI is the dominant open-source workflow tool for running diffusion
-models (Stable Diffusion, Flux, SDXL), video models (WAN, LTX, Hunyuan,
-Mochi, Kling), and audio/TTS models (Qwen3-TTS, F5-TTS, and others) via
-a visual node graph. Users connect nodes representing loaders, samplers,
-VAEs, text encoders, post-processors, and custom operations into directed
-acyclic graphs that execute end-to-end.
+n8n is a workflow automation platform — think Zapier or Make, but
+self-hostable, source-available, and extended with first-class AI
+nodes. Users build workflows visually by connecting nodes representing
+triggers (webhooks, schedules, email, Slack), integrations (500+ across
+databases, APIs, SaaS), and AI operations (LangChain-powered agents,
+LLM calls, vector store queries, retrievers).
 
-Unlike all-in-one UIs, ComfyUI is explicit about every step of the
-generation pipeline, which makes it preferred by power users who need
-to mix and match models, implement novel techniques (chunked S2V, looped
-img2vid, LoRA stacking, controlnet chains), and share reproducible
-workflows as JSON files.
+The AI toolkit makes n8n one of the most pragmatic options for non-
+engineers building agent-style workflows: a "retrieve from Slack →
+summarize with Claude → post to Notion" flow is a 5-minute drag-and-drop
+job. For engineers, n8n's custom-code nodes let you drop into Python or
+JavaScript when the visual builder isn't enough.
 
-A large ecosystem of custom nodes (ComfyUI-Manager, ComfyUI-Impact-Pack,
-KJNodes, easy-use, etc.) extends the base install with thousands of
-additional operations.
+Fair-code license means free for individual and internal business use,
+with commercial restrictions on building competing products. n8n Cloud
+provides managed hosting for teams that don't want to run Docker.
 
 **Features:**
-- Visual node graph with typed inputs/outputs
-- Saves and loads complete workflows as JSON
-- Subgraph support for encapsulating reusable sub-pipelines
-- For-loop and conditional nodes for programmatic workflows
-- Thousands of community-contributed custom nodes
-- Runs on NVIDIA CUDA, AMD ROCm, Apple MPS, Intel XPU
-- API and queue-based server mode for headless execution
-- Manager UI for discovering and installing custom nodes
+- Visual workflow builder with 500+ integration nodes
+- {'Native AI nodes': 'LangChain agents, LLM calls, embeddings, vector stores'}
+- Webhook, schedule, and event triggers
+- Custom Python / JavaScript nodes for bespoke logic
+- Self-host via Docker or use n8n Cloud
+- Fair-code license (free for personal and internal commercial use)
+- Active community-contributed node catalog
 
 **Use cases:**
-- Image generation with fine-grained control (SDXL, Flux, controlnet)
-- Video generation workflows (text-to-video, image-to-video, audio-driven)
-- AI character animation pipelines (image + audio → talking head video)
-- Model research and technique prototyping
-- Batch content generation for marketing, game assets, stock imagery
-- Building custom pipelines that chain multiple model types
+- Agent workflows for non-engineers (Slack + Claude + Notion)
+- Internal business automation with AI steps woven in
+- ETL pipelines with LLM-powered data transformation
+- RAG applications without writing Python
+- Replacing Zapier with a self-hosted, AI-aware equivalent
 
 ---
 
@@ -1222,63 +488,27 @@ removing Dify branding without a commercial license.
 
 ---
 
-## n8n
-
-**URL:** https://n8n.io
-**Repository:** https://github.com/n8n-io/n8n
-**llms.txt:** https://docs.n8n.io/llms.txt (published)
-**License:** source-available  |  **Deployment:** self-hosted  |  Platforms: linux
-**Tags:** workflow, automation, n8n, langchain, self-hosted, low-code
-
-*Fair-code workflow automation with native AI nodes, 500+ integrations, and first-class self-hosting.*
-
-n8n is a workflow automation platform — think Zapier or Make, but
-self-hostable, source-available, and extended with first-class AI
-nodes. Users build workflows visually by connecting nodes representing
-triggers (webhooks, schedules, email, Slack), integrations (500+ across
-databases, APIs, SaaS), and AI operations (LangChain-powered agents,
-LLM calls, vector store queries, retrievers).
-
-The AI toolkit makes n8n one of the most pragmatic options for non-
-engineers building agent-style workflows: a "retrieve from Slack →
-summarize with Claude → post to Notion" flow is a 5-minute drag-and-drop
-job. For engineers, n8n's custom-code nodes let you drop into Python or
-JavaScript when the visual builder isn't enough.
-
-Fair-code license means free for individual and internal business use,
-with commercial restrictions on building competing products. n8n Cloud
-provides managed hosting for teams that don't want to run Docker.
-
-**Features:**
-- Visual workflow builder with 500+ integration nodes
-- {'Native AI nodes': 'LangChain agents, LLM calls, embeddings, vector stores'}
-- Webhook, schedule, and event triggers
-- Custom Python / JavaScript nodes for bespoke logic
-- Self-host via Docker or use n8n Cloud
-- Fair-code license (free for personal and internal commercial use)
-- Active community-contributed node catalog
-
-**Use cases:**
-- Agent workflows for non-engineers (Slack + Claude + Notion)
-- Internal business automation with AI steps woven in
-- ETL pipelines with LLM-powered data transformation
-- RAG applications without writing Python
-- Replacing Zapier with a self-hosted, AI-aware equivalent
-
----
-
-## Langflow
-
-**URL:** https://www.langflow.org
-**Repository:** https://github.com/langflow-ai/langflow
-**llms.txt:** https://docs.langflow.org/llms.txt (published)
-**License:** open-source  |  **Deployment:** self-hosted
-
-*Open-source (MIT) low-code visual builder for AI agents, RAG and MCP workflows — run locally, via Docker, or as Langflow Desktop.*
-
----
-
 # Voice (STT / TTS)
+
+## ElevenLabs
+
+**URL:** https://elevenlabs.io
+**llms.txt:** https://elevenlabs.io/docs/llms.txt (published)
+**License:** freemium  |  **Deployment:** saas
+
+*APIs and SDKs for text-to-speech, voice cloning, speech-to-text and conversational voice agents.*
+
+---
+
+## AssemblyAI
+
+**URL:** https://www.assemblyai.com
+**llms.txt:** https://www.assemblyai.com/docs/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas
+
+*The best speech-to-text for live voice agents: second of 36 on accuracy in independent daily tests, with a first word in under half a second.*
+
+---
 
 ## Brethof Voice Pro
 
@@ -1314,94 +544,54 @@ On a paid licence it trains a personal voice model from the user's corrections. 
 
 ---
 
-## Deepgram
-
-**URL:** https://deepgram.com
-**llms.txt:** https://developers.deepgram.com/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas  |  Platforms: web
-**Tags:** asr, tts, speech-to-text, voice-agents, mcp
-
-*Speech-to-text (Nova-3, Flux), text-to-speech (Aura) and voice-agent APIs, with SDKs, a CLI, an MCP server and a self-hosted option.*
-
-Deepgram provides APIs for speech-to-text, text-to-speech, audio intelligence and
-end-to-end voice agents. Its STT models cover streaming and pre-recorded audio (Nova-3)
-and conversational, turn-aware streaming for voice agents (Flux). Aura models handle
-TTS. A Voice Agent API chains STT, an LLM and TTS in one connection.
-
-Developers integrate through SDKs (Python, JavaScript, Go, .NET, Java), a `dg` CLI
-that also runs as an MCP server, and agent skills. Enterprises can self-host.
-
-**Features:**
-- Streaming and batch speech-to-text (Nova-3) and conversational STT (Flux)
-- Text-to-speech (Aura) with single-request and streaming modes
-- End-to-end Voice Agent API
-- Audio and text intelligence (sentiment, topics, summaries, intents)
-- SDKs for Python, JavaScript, Go, .NET and Java; CLI and MCP server
-- Self-hosted deployment option
-
-**Use cases:**
-- Real-time transcription for calls, meetings and voice agents
-- Building low-latency voice agents
-- Giving a coding agent speech tools via MCP
-
----
-
-## whisper.cpp
-
-**URL:** https://github.com/ggml-org/whisper.cpp
-**Repository:** https://github.com/ggml-org/whisper.cpp
-**llms.txt:** https://github.com/ggml-org/whisper.cpp/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows, ios, android
-**Tags:** asr, whisper, cpp, transcription, ggml, offline
-
-*C++ port of OpenAI Whisper for local speech-to-text — no Python, runs on CPU and many GPU backends.*
-
-whisper.cpp is a pure-C/C++ implementation of OpenAI's Whisper speech
-recognition model. It has zero runtime dependencies (no Python, no
-CUDA-specific tooling), ships as a library and CLI, and runs on every
-hardware backend the ggml-org ecosystem supports: CPU (with AVX / NEON
-SIMD), CUDA, Metal (Apple Silicon), Vulkan, OpenCL, SYCL, CoreML.
-
-It uses GGML quantized models — the same format ecosystem as
-llama.cpp — enabling 4-bit, 5-bit, and 8-bit quantizations of the
-Whisper checkpoints that run on modest hardware with minimal quality
-loss. Real-time transcription is possible on consumer laptops, and
-batch transcription scales to longer audio with speaker diarization
-and word-level timestamps.
-
-Widely used as a library inside desktop applications, mobile apps, and
-server-side transcription pipelines that don't want Python
-dependencies. Jan, KoboldCpp, and many other tools embed whisper.cpp.
-
-**Features:**
-- Pure C/C++ with no runtime dependencies
-- GGML quantization (4-bit, 5-bit, 8-bit Whisper variants)
-- {'Multiple backends': 'CPU, CUDA, Metal, Vulkan, OpenCL, SYCL, CoreML'}
-- Word-level timestamps and speaker diarization
-- Real-time transcription on consumer hardware
-- CLI, library, and language bindings (Python, Rust, Go, Node.js, …)
-- Supports Whisper tiny, base, small, medium, large, turbo
-
-**Use cases:**
-- Embedding local transcription in desktop / mobile apps
-- Offline transcription pipelines without Python
-- Real-time transcription on resource-constrained hardware
-- Edge deployments (Raspberry Pi, mobile, embedded)
-- Server-side transcription with predictable resource usage
-
----
-
-## ElevenLabs
-
-**URL:** https://elevenlabs.io
-**llms.txt:** https://elevenlabs.io/docs/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas
-
-*APIs and SDKs for text-to-speech, voice cloning, speech-to-text and conversational voice agents.*
-
----
-
 # Image Generation
+
+## ComfyUI
+
+**URL:** https://www.comfy.org
+**Repository:** https://github.com/Comfy-Org/ComfyUI
+**llms.txt:** https://docs.comfy.org/llms.txt (published)
+**License:** open-source  |  **Deployment:** local  |  Platforms: linux, macos, windows
+**Tags:** diffusion, stable-diffusion, flux, video-gen, image-gen, workflow, node-graph
+
+*Node-based interface for building image, video, and audio generation workflows with any diffusion or multimodal model.*
+
+ComfyUI is the dominant open-source workflow tool for running diffusion
+models (Stable Diffusion, Flux, SDXL), video models (WAN, LTX, Hunyuan,
+Mochi, Kling), and audio/TTS models (Qwen3-TTS, F5-TTS, and others) via
+a visual node graph. Users connect nodes representing loaders, samplers,
+VAEs, text encoders, post-processors, and custom operations into directed
+acyclic graphs that execute end-to-end.
+
+Unlike all-in-one UIs, ComfyUI is explicit about every step of the
+generation pipeline, which makes it preferred by power users who need
+to mix and match models, implement novel techniques (chunked S2V, looped
+img2vid, LoRA stacking, controlnet chains), and share reproducible
+workflows as JSON files.
+
+A large ecosystem of custom nodes (ComfyUI-Manager, ComfyUI-Impact-Pack,
+KJNodes, easy-use, etc.) extends the base install with thousands of
+additional operations.
+
+**Features:**
+- Visual node graph with typed inputs/outputs
+- Saves and loads complete workflows as JSON
+- Subgraph support for encapsulating reusable sub-pipelines
+- For-loop and conditional nodes for programmatic workflows
+- Thousands of community-contributed custom nodes
+- Runs on NVIDIA CUDA, AMD ROCm, Apple MPS, Intel XPU
+- API and queue-based server mode for headless execution
+- Manager UI for discovering and installing custom nodes
+
+**Use cases:**
+- Image generation with fine-grained control (SDXL, Flux, controlnet)
+- Video generation workflows (text-to-video, image-to-video, audio-driven)
+- AI character animation pipelines (image + audio → talking head video)
+- Model research and technique prototyping
+- Batch content generation for marketing, game assets, stock imagery
+- Building custom pipelines that chain multiple model types
+
+---
 
 ## Diffusers
 
@@ -1863,27 +1053,6 @@ parsing, extraction and classification platform.
 
 ---
 
-## PrivateGPT
-
-**URL:** https://docs.privategpt.dev
-**Repository:** https://github.com/zylon-ai/private-gpt
-**llms.txt:** https://docs.privategpt.dev/llms.txt (published)
-**License:** open-source  |  **Deployment:** self-hosted
-
-*Open-source (Apache-2.0) Claude-API-style layer for private AI apps on any local OpenAI-compatible model server — agentic RAG with citations, tools, MCP and data access.*
-
----
-
-## AnythingLLM
-
-**URL:** https://anythingllm.com
-**llms.txt:** https://anythingllm.com/llms.txt (missing)
-**License:** open-source  |  **Deployment:** self-hosted
-
-*All-in-one desktop and Docker RAG app — document ingestion, agents, multi-user.*
-
----
-
 # Agent Memory
 
 ## Mem0
@@ -1979,13 +1148,13 @@ with any vector database.
 
 ---
 
-## Sentence Transformers
+## Gemini Embedding
 
-**URL:** https://sbert.net
-**llms.txt:** https://sbert.net/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library
+**URL:** https://ai.google.dev/gemini-api/docs/embeddings
+**llms.txt:** https://ai.google.dev/gemini-api/docs/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas
 
-*Python framework for state-of-the-art sentence, text, and image embeddings.*
+*One embedding API for text, pictures, sound and video, and the strongest hosted one on the broad multilingual benchmark.*
 
 ---
 
@@ -2178,6 +1347,17 @@ VS Code extension help monitor and debug runs.
 
 ---
 
+## Promptfoo
+
+**URL:** https://www.promptfoo.dev
+**Repository:** https://github.com/promptfoo/promptfoo
+**llms.txt:** https://www.promptfoo.dev/llms.txt (published)
+**License:** open-source  |  **Deployment:** cli
+
+*Open-source (MIT) CLI for evaluating, red-teaming and security-testing LLM apps and agents from config files — now part of OpenAI.*
+
+---
+
 ## Braintrust
 
 **URL:** https://www.braintrust.dev
@@ -2195,17 +1375,6 @@ VS Code extension help monitor and debug runs.
 **License:** open-source  |  **Deployment:** library
 
 *Open-source, pytest-style LLM evaluation framework with 50+ metrics for agents, RAG and chatbots, plus CI/CD integration.*
-
----
-
-## Promptfoo
-
-**URL:** https://www.promptfoo.dev
-**Repository:** https://github.com/promptfoo/promptfoo
-**llms.txt:** https://www.promptfoo.dev/llms.txt (published)
-**License:** open-source  |  **Deployment:** cli
-
-*Open-source (MIT) CLI for evaluating, red-teaming and security-testing LLM apps and agents from config files — now part of OpenAI.*
 
 ---
 
@@ -2345,38 +1514,6 @@ guide for comparing search quality inside an agent.
 
 ---
 
-## Brave Search API
-
-**URL:** https://brave.com/search/api/
-**llms.txt:** https://api-dashboard.search.brave.com/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas
-
-*Independent web search API with no tracking — alternative to Google / Bing for agent use.*
-
----
-
-## Context7
-
-**URL:** https://context7.com
-**Repository:** https://github.com/upstash/context7
-**llms.txt:** https://context7.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** saas
-
-*Gives coding agents current, version-specific library documentation, over MCP or a CLI.*
-
----
-
-## Crawl4AI
-
-**URL:** https://docs.crawl4ai.com
-**Repository:** https://github.com/unclecode/crawl4ai
-**llms.txt:** https://docs.crawl4ai.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*Open-source crawler that turns web pages into clean Markdown for models; a hosted version exists.*
-
----
-
 ## Exa
 
 **URL:** https://exa.ai
@@ -2395,36 +1532,6 @@ guide for comparing search quality inside an agent.
 **License:** open-source  |  **Deployment:** saas
 
 *Web data API that searches, scrapes and interacts with the web and returns clean Markdown or structured data for agents.*
-
----
-
-## Perplexity API
-
-**URL:** https://docs.perplexity.ai
-**llms.txt:** https://docs.perplexity.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas
-
-*Perplexity API Platform — Agent API for web-grounded answers with citations, plus Search, Router and Embeddings APIs, a CLI and an MCP server.*
-
----
-
-## SerpAPI
-
-**URL:** https://serpapi.com
-**llms.txt:** https://serpapi.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas
-
-*Scraping API for Google, Bing, DuckDuckGo and 15+ search engines — structured JSON results.*
-
----
-
-## Tavily
-
-**URL:** https://tavily.com
-**llms.txt:** https://docs.tavily.com/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas
-
-*Web access layer for AI agents (by Nebius) — real-time search, extraction, crawl, map and cited research via API, CLI and MCP.*
 
 ---
 
@@ -2510,162 +1617,6 @@ server let coding agents call the platform directly.
 
 # Deployment & Hosting
 
-## Baseten
-
-**URL:** https://www.baseten.co
-**llms.txt:** https://docs.baseten.co/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** inference, deployment, gpu, training, openai-compatible, anthropic-compatible, saas
-
-*Inference and training platform — hosted Model APIs (OpenAI- and Anthropic-compatible), dedicated deployments of your own models, and fine-tuning on production GPUs.*
-
-Baseten runs hosted models, deploys custom models and trains models
-on production GPU infrastructure. Model APIs expose high-performance
-LLMs through OpenAI- and Anthropic-compatible endpoints, with
-reasoning control, vision, server-side web search and coding-agent
-setups (Claude Code, Codex CLI, OpenCode).
-
-For your own models, Baseten manages containers, GPU capacity across
-clouds and regions, autoscaling and observability, and its inference
-engines optimise supported architectures. It also covers audio
-(transcription, speech generation, diarization), async inference,
-structured outputs and function calling. Training uses Loops or your
-own training jobs, and the resulting checkpoints can be served on the
-same platform.
-
-**Features:**
-- Model APIs with OpenAI- and Anthropic-compatible endpoints
-- Dedicated deployments of open-source, fine-tuned or custom models
-- Autoscaling across clouds and regions; SSH into deployments
-- Training via Loops and Training Jobs, then serve the checkpoints
-- Speech and audio inference; async inference; structured outputs and tool calling
-- Coding-agent integrations; docs MCP server and agent skill
-
-**Use cases:**
-- Serving custom or fine-tuned models in production without running GPU infrastructure
-- Pointing coding agents at hosted open models
-- Low-latency voice and transcription pipelines
-
----
-
-## Cerebras Inference
-
-**URL:** https://www.cerebras.ai/inference
-**llms.txt:** https://inference-docs.cerebras.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** inference, cerebras, wafer-scale, low-latency, openai-compatible, saas
-
-*Wafer-scale inference cloud with an OpenAI-compatible API — thousands of tokens per second on open models, plus dedicated endpoints for custom weights.*
-
-Cerebras Inference serves models on Cerebras' wafer-scale systems.
-Cerebras says this is up to 30x faster than GPU systems. The shared
-API's model catalog lists gpt-oss-120b at about 3,000 tokens/s and
-Qwen 3.8 27B at about 1,850 tokens/s.
-
-The API is OpenAI-compatible and supports streaming, reasoning
-controls, structured outputs, tool calling, prompt caching, image
-inputs, batch jobs and service tiers. Dedicated Inference reserves
-capacity for an organisation, accepts custom model weights through a
-management API, and adds predicted outputs and Prometheus-compatible
-metrics. New accounts get $5 of free trial credits; there is also
-pay-as-you-go and enterprise pricing. It is also available through
-AWS Marketplace, Hugging Face and Vercel.
-
-**Features:**
-- OpenAI-compatible API on wafer-scale hardware
-- About 3,000 tok/s on gpt-oss-120b, about 1,850 tok/s on Qwen 3.8 27B (shared tier)
-- Reasoning, structured outputs, tool calling, prompt caching, image inputs
-- Batch API and service tiers
-- Dedicated Inference with custom weights, predicted outputs and metrics
-- Free trial credits, pay-as-you-go and enterprise plans
-
-**Use cases:**
-- Agentic coding and agent loops where latency compounds
-- Real-time voice and interactive apps
-- Serving custom open-weight models on reserved capacity
-
----
-
-## Fireworks AI
-
-**URL:** https://fireworks.ai
-**llms.txt:** https://docs.fireworks.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** inference, fireworks, serverless, fast, openai-compatible, fine-tuning
-
-*Training and inference platform for open models — serverless and dedicated GPU deployments, fine-tuning, and Fireworks Nexus model routers for coding agents.*
-
-Fireworks AI is a production inference platform specializing in
-serving open-source LLMs at low latency and high throughput. Its
-inference stack (in-house optimized, built on FireAttention) regularly
-benchmarks as the fastest provider for DeepSeek-R1 / V3, Llama 3/4,
-Qwen 3, and other large open-weight models.
-
-Beyond serverless inference, Fireworks offers dedicated deployments
-(guaranteed capacity, custom models, SLA), fine-tuning as a managed
-service, and agent-oriented features like structured outputs, function
-calling, and JSON mode across every hosted model.
-
-It's a common pick for AI products that need open-weight models in
-production with strict latency requirements — voice agents, real-time
-coding assistants, high-QPS chat applications.
-
-**Features:**
-- Serverless inference with Standard, Priority and Fast modes; reserved throughput with SLA; US-only option
-- On-demand deployments on dedicated GPUs with autoscaling; custom model upload
-- Training and fine-tuning with managed serving of the results
-- Fireworks Nexus — FireConnect for coding harnesses, FireRouter model routers, per-user spend caps
-- OpenAI-compatible API with streaming, tools, JSON mode, prompt caching
-- Text, vision and embedding models
-
-**Use cases:**
-- Production applications with strict latency requirements
-- Real-time AI products (voice agents, live coding, streaming chat)
-- Serving fine-tuned DeepSeek or Llama variants at scale
-- Migrating off OpenAI / Anthropic for cost reasons
-- Multi-model inference behind a single bill and dashboard
-
----
-
-## Groq
-
-**URL:** https://groq.com
-**llms.txt:** https://console.groq.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** inference, lpu, groq, saas, low-latency, openai-compatible
-
-*Fast-inference "neocloud" — GroqCloud's OpenAI-compatible API on Groq LPUs alongside NVIDIA accelerated computing.*
-
-Groq runs GroqCloud, an inference cloud with an OpenAI-compatible API.
-Groq pioneered its own Language Processing Unit (LPU) silicon. It now
-runs LPUs alongside NVIDIA accelerated computing as an NVIDIA Cloud
-Partner, across 13 data centers in North America, Europe, the Middle
-East and Asia Pacific. It raised a $350M Series A in August 2026.
-
-The API is OpenAI-compatible, so OpenAI-client code can switch with a
-base-URL change. Latency remains the main selling point, with hundreds
-to about a thousand tokens per second on hosted models. GroqCloud is
-common for voice agents, streaming chat and agent loops with many
-sequential calls.
-
-**Features:**
-- OpenAI-compatible API with streaming, tool use and structured outputs
-- Roughly 280–1,000 tokens/sec on production models
-- Production models include gpt-oss 120B/20B, Llama 3.x and Whisper large-v3 / turbo
-- Preview models such as Qwen 3.8 27B, MiniMax M2.7 and Orpheus TTS
-- Speech-to-text, text-to-speech and vision
-- Batch API for async high-volume jobs
-- Free tier for prototyping
-
-**Use cases:**
-- Real-time voice agents and conversational AI
-- Streaming chat UIs where time-to-first-token matters
-- Agent loops with many sequential LLM calls (speed compounds)
-- Live coding assistants (inline autocomplete, fast chat)
-- High-throughput inference pipelines with latency SLOs
-
----
-
 ## Modal
 
 **URL:** https://modal.com
@@ -2712,143 +1663,82 @@ reserving hardware.
 
 ---
 
-## Replicate
+## Baseten
 
-**URL:** https://replicate.com
-**llms.txt:** https://replicate.com/docs/llms.txt (published)
+**URL:** https://www.baseten.co
+**llms.txt:** https://docs.baseten.co/llms.txt (published)
 **License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** inference, replicate, api, open-source-models, saas, cog
+**Tags:** inference, deployment, gpu, training, openai-compatible, anthropic-compatible, saas
 
-*Run thousands of open-source ML models via simple API calls — image, video, audio, text — with per-second billing.*
+*Inference and training platform — hosted Model APIs (OpenAI- and Anthropic-compatible), dedicated deployments of your own models, and fine-tuning on production GPUs.*
 
-Replicate is a cloud platform that hosts open-source ML models behind
-a unified REST API. Thousands of public models — Stable Diffusion,
-Flux, SDXL, LLaMA, Whisper, MusicGen, video generation, speech
-synthesis, CLIP embeddings, vision models, voice cloning — are
-immediately runnable without provisioning GPUs.
+Baseten runs hosted models, deploys custom models and trains models
+on production GPU infrastructure. Model APIs expose high-performance
+LLMs through OpenAI- and Anthropic-compatible endpoints, with
+reasoning control, vision, server-side web search and coding-agent
+setups (Claude Code, Codex CLI, OpenCode).
 
-Its differentiator is breadth over depth: where Groq and Fireworks
-optimize for a curated set of LLMs, Replicate covers the whole
-open-source ML landscape, including image / video / audio models that
-inference-only LLM platforms don't touch. Pricing is per-second of GPU
-time.
-
-Replicate also hosts custom model deploys (package your code + weights
-into a Cog container, push, get an endpoint) — useful for teams that
-want Replicate's serving infrastructure for their own fine-tuned or
-private models.
-
-Replicate is part of Cloudflare (announced November 2025). The API and
-existing models continue unchanged, with integration into Cloudflare's
-Developer Platform planned.
+For your own models, Baseten manages containers, GPU capacity across
+clouds and regions, autoscaling and observability, and its inference
+engines optimise supported architectures. It also covers audio
+(transcription, speech generation, diarization), async inference,
+structured outputs and function calling. Training uses Loops or your
+own training jobs, and the resulting checkpoints can be served on the
+same platform.
 
 **Features:**
-- Unified REST API across thousands of open-source models
-- {'Coverage': 'image, video, audio, text, vision, embeddings'}
-- {'Cog': 'containerize your own model and deploy to Replicate'}
-- Per-second GPU billing, scale-to-zero
-- Webhooks for long-running inference
-- Python, JavaScript, Go, Elixir, Swift clients
-- Integrations with LangChain, LlamaIndex, Vercel AI SDK
+- Model APIs with OpenAI- and Anthropic-compatible endpoints
+- Dedicated deployments of open-source, fine-tuned or custom models
+- Autoscaling across clouds and regions; SSH into deployments
+- Training via Loops and Training Jobs, then serve the checkpoints
+- Speech and audio inference; async inference; structured outputs and tool calling
+- Coding-agent integrations; docs MCP server and agent skill
 
 **Use cases:**
-- Building apps that need multiple model types (text + image + audio)
-- Creative tools — image generation, voice synthesis, video
-- Hosting custom fine-tuned models without infrastructure
-- Prototyping with many different models before committing to one
-- Applications that can tolerate cold-start latencies (~10-30 seconds)
+- Serving custom or fine-tuned models in production without running GPU infrastructure
+- Pointing coding agents at hosted open models
+- Low-latency voice and transcription pipelines
 
 ---
 
-## Runpod
+## Fireworks AI
 
-**URL:** https://runpod.io
-**llms.txt:** https://docs.runpod.io/llms.txt (published)
+**URL:** https://fireworks.ai
+**llms.txt:** https://docs.fireworks.ai/llms.txt (published)
 **License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** gpu-cloud, runpod, serverless, inference, training, deployment
+**Tags:** inference, fireworks, serverless, fast, openai-compatible, fine-tuning
 
-*GPU cloud platform with on-demand instances, serverless endpoints, and a community GPU marketplace — priced for AI workloads.*
+*Training and inference platform for open models — serverless and dedicated GPU deployments, fine-tuning, and Fireworks Nexus model routers for coding agents.*
 
-Runpod is a GPU cloud provider focused on AI workloads. It offers three
-deployment modes: Pods (long-running GPU instances, similar to
-bare-metal rentals), Serverless (auto-scaling API endpoints that bill
-per-second of inference), and Secure Cloud vs Community Cloud (the
-latter being excess capacity from third-party hosts at lower prices,
-with the tradeoff of less guaranteed availability).
+Fireworks AI is a production inference platform specializing in
+serving open-source LLMs at low latency and high throughput. Its
+inference stack (in-house optimized, built on FireAttention) regularly
+benchmarks as the fastest provider for DeepSeek-R1 / V3, Llama 3/4,
+Qwen 3, and other large open-weight models.
 
-Its pricing is consistently among the lowest for consumer and
-enterprise GPUs (RTX 4090, A100, H100, H200, L4, L40S), and the
-Serverless tier makes it practical to host inference APIs without
-paying for idle GPU time. Pre-built templates cover common AI stacks
-(ComfyUI, Automatic1111, vLLM, SGLang, Ollama), so new instances can
-launch with a running application in one click.
+Beyond serverless inference, Fireworks offers dedicated deployments
+(guaranteed capacity, custom models, SLA), fine-tuning as a managed
+service, and agent-oriented features like structured outputs, function
+calling, and JSON mode across every hosted model.
 
-Runpod is a common pick for indie AI builders, researchers, and teams
-running bursty inference where Modal / Replicate's managed layer isn't
-needed.
+It's a common pick for AI products that need open-weight models in
+production with strict latency requirements — voice agents, real-time
+coding assistants, high-QPS chat applications.
 
 **Features:**
-- Pods (long-running GPU instances) and Serverless endpoints
-- Community Cloud for lowest-cost GPU rentals
-- {'Pre-built templates': 'ComfyUI, vLLM, Ollama, SGLang, Stable Diffusion'}
-- Consumer (RTX 3090/4090/5090) and enterprise (A100/H100/H200) GPUs
-- Per-second billing on Serverless
-- Network volume storage persistent across pods
-- API and CLI for programmatic pod / endpoint management
-- Global datacenters for latency-sensitive workloads
+- Serverless inference with Standard, Priority and Fast modes; reserved throughput with SLA; US-only option
+- On-demand deployments on dedicated GPUs with autoscaling; custom model upload
+- Training and fine-tuning with managed serving of the results
+- Fireworks Nexus — FireConnect for coding harnesses, FireRouter model routers, per-user spend caps
+- OpenAI-compatible API with streaming, tools, JSON mode, prompt caching
+- Text, vision and embedding models
 
 **Use cases:**
-- GPU workloads priced lower than AWS / GCP / Azure
-- Serverless hosting for custom fine-tuned models
-- Running ComfyUI or Stable Diffusion at scale without local GPU
-- Research and experimentation on latest consumer/enterprise GPUs
-- Burst capacity for training or batch inference jobs
-- Deploying vLLM / SGLang behind a stable endpoint
-
----
-
-## SpaceXSI (xAI)
-
-**URL:** https://spacexsi.com
-**llms.txt:** https://docs.grok.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** llm-provider, xai, spacexai, spacexsi, grok, api, openai-compatible, voice, reasoning
-
-*SpaceXSI (formerly SpaceXAI and xAI) Grok API for reasoning, code, voice, image and video models, usable with the OpenAI SDK.*
-
-SpaceXSI, the company formerly branded xAI and then SpaceXAI, builds the
-Grok family of models and sells access through a developer API at
-api.x.ai, with docs at docs.grok.com. Its website and the API documentation
-now both carry the SpaceXSI name; the site footer still names SpaceXAI
-LLC. Its newest model is Grok 4.7.
-
-The API covers text generation with streaming, reasoning and structured
-outputs, and image understanding. Tools include function calling, code
-execution and collections search for RAG. The Imagine endpoints handle
-image generation and editing plus video generation, editing and
-extension. The Voice endpoints cover speech-to-speech (including SIP
-phone calls), text-to-speech, speech-to-text and custom voices.
-
-Existing OpenAI-SDK code works too: the quickstart shows the official
-OpenAI Python and JavaScript SDKs next to xAI's own SDK. For
-high-volume jobs there are a Batch API and deferred completions. Every
-documentation page is also available as Markdown by appending `.md`.
-
-**Features:**
-- Grok model family, newest model Grok 4.7
-- Works with the OpenAI SDKs as well as the native xAI SDK
-- Streaming, reasoning and structured outputs
-- Tools including function calling, code execution and collections search (RAG)
-- Image and video generation and editing (Imagine)
-- Voice APIs covering speech-to-speech, text-to-speech, speech-to-text and custom voices
-- Batch API and deferred completions for asynchronous workloads
-- Markdown versions of every docs page for agent ingestion
-
-**Use cases:**
-- Agent and coding workloads that want a Grok model as a primary or fallback provider
-- Real-time voice agents, including phone calls over SIP
-- Multimodal apps that need text, image and video generation from one provider
-- Multi-provider stacks that already use the OpenAI SDK
+- Production applications with strict latency requirements
+- Real-time AI products (voice agents, live coding, streaming chat)
+- Serving fine-tuned DeepSeek or Llama variants at scale
+- Migrating off OpenAI / Anthropic for cost reasons
+- Multi-model inference behind a single bill and dashboard
 
 ---
 
@@ -2896,17 +1786,55 @@ OpenAI trivial.
 
 ---
 
-## Mistral AI
+## Cerebras Inference
 
-**URL:** https://mistral.ai
-**llms.txt:** https://docs.mistral.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas
+**URL:** https://www.cerebras.ai/inference
+**llms.txt:** https://inference-docs.cerebras.ai/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
+**Tags:** inference, cerebras, wafer-scale, low-latency, openai-compatible, saas
 
-*Mistral's API platform and Studio for building, fine-tuning and deploying agents and apps on its models, including open-weight ones.*
+*Wafer-scale inference cloud with an OpenAI-compatible API — thousands of tokens per second on open models, plus dedicated endpoints for custom weights.*
+
+Cerebras Inference serves models on Cerebras' wafer-scale systems.
+Cerebras says this is up to 30x faster than GPU systems. The shared
+API's model catalog lists gpt-oss-120b at about 3,000 tokens/s and
+Qwen 3.8 27B at about 1,850 tokens/s.
+
+The API is OpenAI-compatible and supports streaming, reasoning
+controls, structured outputs, tool calling, prompt caching, image
+inputs, batch jobs and service tiers. Dedicated Inference reserves
+capacity for an organisation, accepts custom model weights through a
+management API, and adds predicted outputs and Prometheus-compatible
+metrics. New accounts get $5 of free trial credits; there is also
+pay-as-you-go and enterprise pricing. It is also available through
+AWS Marketplace, Hugging Face and Vercel.
+
+**Features:**
+- OpenAI-compatible API on wafer-scale hardware
+- About 3,000 tok/s on gpt-oss-120b, about 1,850 tok/s on Qwen 3.8 27B (shared tier)
+- Reasoning, structured outputs, tool calling, prompt caching, image inputs
+- Batch API and service tiers
+- Dedicated Inference with custom weights, predicted outputs and metrics
+- Free trial credits, pay-as-you-go and enterprise plans
+
+**Use cases:**
+- Agentic coding and agent loops where latency compounds
+- Real-time voice and interactive apps
+- Serving custom open-weight models on reserved capacity
 
 ---
 
 # Desktop Applications
+
+## ChatGPT desktop app
+
+**URL:** https://chatgpt.com/download/
+**llms.txt:** https://learn.chatgpt.com/docs/llms.txt (published)
+**License:** commercial  |  **Deployment:** local
+
+*The best desktop app for running many coding tasks at once: Codex inside, each task in its own git worktree, with review built in.*
+
+---
 
 ## Claude Desktop
 
@@ -2951,61 +1879,46 @@ support.claude.com/llms.txt.
 
 ---
 
-## OpenClaw
+## LM Studio
 
-**URL:** https://openclaw.ai
-**Repository:** https://github.com/openclaw/openclaw
-**llms.txt:** https://docs.openclaw.ai/llms.txt (published)
-**License:** open-source  |  **Deployment:** local  |  Platforms: linux, macos, windows, ios, android
-**Tags:** personal-assistant, agent, self-hosted, gateway, chat, whatsapp, telegram, mcp, skills
+**URL:** https://lmstudio.ai
+**llms.txt:** https://lmstudio.ai/llms.txt (published)
+**License:** freemium  |  **Deployment:** local  |  Platforms: linux, macos, windows
+**Tags:** inference, llm, local, desktop, gui, llama-cpp, mlx
 
-*Open-source (MIT) personal AI assistant that runs on your own machine and answers you in the chat apps you already use — one self-hosted Gateway, any model.*
+*Desktop app for running local LLMs (llama.cpp and MLX) with an OpenAI-compatible server — now with Bionic, an agent for work and code, and optional US-hosted open-model inference.*
 
-OpenClaw is an open-source personal AI assistant. You run one Gateway
-process on your own computer or server, connect it to the messaging apps
-you already use — WhatsApp, Telegram, Slack, Discord, Signal, iMessage,
-Microsoft Teams, Matrix and many more — and talk to your agent from
-anywhere. The agent acts for you: it can work through email and
-calendar, run scheduled automations, drive a browser, and use skills
-and plugins.
+LM Studio is a desktop application for running open-weight LLMs on your
+own machine. It handles model discovery and download from Hugging Face,
+per-model GPU and context configuration, and chat. Its OpenAI-compatible
+local server and `lms` CLI let coding agents and other apps use whatever
+model is loaded. The runtime uses llama.cpp, plus Apple's MLX on Apple
+Silicon.
 
-It is model-agnostic. Bundled provider plugins cover the major model
-APIs, and custom providers point it at local inference servers. Skills
-and plugins are shared through ClawHub. Desktop apps for macOS, Windows
-and Linux install the Gateway together with a chat and configuration
-Control UI, and iOS and Android companion apps pair as device nodes.
-
-OpenClaw is MIT-licensed and, since July 2026, stewarded by the
-OpenClaw Foundation, an independent 501(c)(3) non-profit. There is no
-paid or hosted tier, and default telemetry is limited to a version
-check you can turn off. Its creator, Peter Steinberger, joined OpenAI
-in 2026 and continues to lead the project.
+In 2026 the app became LM Studio Bionic, built around Bionic, "LM
+Studio's agent for open models". Bionic creates and edits documents,
+helps with code, runs automations and can control the computer, and it
+includes local real-time voice transcription. Local use stays free.
+Paid plans (Bionic+ at $20/month and Pro at $100/month) add
+US-hosted, zero-data-retention inference for large open models such as
+Kimi K3, GLM 5.3 and DeepSeek V4, plus web search. LM Link connects
+multiple devices.
 
 **Features:**
-- Self-hosted Gateway with 20+ chat channels (WhatsApp, Telegram, Slack, Discord, Signal, iMessage, Teams, Matrix, …)
-- Any model provider via bundled provider plugins, custom endpoints and local inference servers
-- Skills and plugins distributed through the ClawHub marketplace
-- Automations — scheduled jobs, webhooks, Gmail Pub/Sub and IMAP triggers, standing orders
-- Long-term memory, multi-agent routing and subagents
-- Browser control, voice, and paired device nodes (camera, screen, location)
-- MCP servers and an A2A channel for external agents
-- Desktop apps for macOS, Windows and Linux; iOS and Android companion apps; browser Control UI
+- Desktop GUI for Hugging Face model browsing, download and configuration
+- Bionic agent for documents, coding, automations and computer control
+- OpenAI-compatible local server and `lms` CLI; lmstudio-js and lmstudio-python SDKs
+- llama.cpp and MLX backends
+- Local real-time voice transcription
+- Optional US-hosted, zero-data-retention cloud inference for large open models (paid plans)
+- LM Link to share models across devices
 
 **Use cases:**
-- A personal assistant you message from your phone that runs on hardware you control
-- Recurring chores (inbox, calendar, reports) handled by scheduled automations
-- A shared team assistant in Slack, Teams or Discord without a hosted vendor in the middle
-- Running a personal agent on local or self-chosen models
-
----
-
-## Raycast AI
-
-**URL:** https://www.raycast.com/core-features/ai
-**llms.txt:** https://manual.raycast.com/llms.txt (published)
-**License:** commercial  |  **Deployment:** local
-
-*AI assistant built into the Raycast launcher (Mac, Windows, iOS) — agents with projects, screen awareness, scheduled automations and bring-your-own model keys.*
+- Non-CLI users who want to run local LLMs with a GUI
+- Evaluating models side-by-side before committing to one
+- Private chat assistants for knowledge work
+- Local backend for coding assistants (Continue, Cursor via OpenAI proxy)
+- Teams piloting local LLMs before deploying server-side
 
 ---
 

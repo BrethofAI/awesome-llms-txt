@@ -1,0 +1,14 @@
+name: Gemini Embedding
+slug: gemini-embedding
+url: https://ai.google.dev/gemini-api/docs/embeddings
+category: embeddings
+repository: null
+llms_txt: https://ai.google.dev/gemini-api/docs/llms.txt
+llms_txt_status: published
+status: stub
+tagline: One embedding API for text, pictures, sound and video, and the strongest hosted one on the broad multilingual benchmark.
+license: commercial
+deployment: saas
+added: '2026-12-31'
+verified: '2026-12-31'
+rank: 2

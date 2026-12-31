@@ -1,0 +1,14 @@
+name: ChatGPT desktop app
+slug: chatgpt-desktop
+url: https://chatgpt.com/download/
+category: desktop-apps
+repository: null
+llms_txt: https://learn.chatgpt.com/docs/llms.txt
+llms_txt_status: published
+status: stub
+tagline: 'The best desktop app for running many coding tasks at once: Codex inside, each task in its own git worktree, with review built in.'
+license: commercial
+deployment: local
+added: '2026-12-31'
+verified: '2026-12-31'
+rank: 1

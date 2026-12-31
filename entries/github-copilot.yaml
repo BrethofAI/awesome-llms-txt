@@ -4,48 +4,64 @@ url: https://github.com/features/copilot
 repository: null
 llms_txt: https://docs.github.com/llms.txt
 llms_txt_status: published
-
 category: coding-agents
 subcategory: ide-coding-assistant
-
 tagline: GitHub's AI coding agent — completions, chat and agent mode in major IDEs, Copilot CLI, a desktop app, and a cloud agent that works from issue to pull request.
+description: 'GitHub Copilot is the original and most widely deployed AI coding
 
-description: |
-  GitHub Copilot is the original and most widely deployed AI coding
   assistant, integrated natively into VS Code, Visual Studio, JetBrains
+
   IDEs, Neovim, Xcode, and GitHub itself. It offers inline code completion,
+
   chat, a multi-file agent mode, pull-request summaries, and command-line
+
   assistance via `gh copilot`.
 
+
   Under the hood Copilot routes to multiple LLMs — GPT, Claude Sonnet,
+
   Gemini — with model choice exposed to users on the paid tiers. Its
+
   reach within the GitHub platform (issues, PRs, code review, Actions)
+
   makes it a practical default for teams already on GitHub.
 
+
   For enterprise deployments, Copilot offers SOC 2 compliance, data
+
   residency, code reference filtering, and the ability to restrict
+
   external traffic — the most mature enterprise posture in the category.
 
+  '
 features:
-  - VS Code, Visual Studio, JetBrains, Neovim, Xcode integrations
-  - Inline autocomplete, chat and agent mode in the IDE
-  - Copilot CLI for agentic work in the terminal
-  - GitHub Copilot desktop app for managing agent-driven work
-  - Cloud agent that plans, codes on a branch and opens pull requests; third-party agents (Claude, Codex) assignable
-  - Pull-request code review and MCP server support (including the GitHub MCP Server)
-  - Free plan for everyone; Student plan for verified students; usage-based AI Credits on paid plans
-
+- VS Code, Visual Studio, JetBrains, Neovim, Xcode integrations
+- Inline autocomplete, chat and agent mode in the IDE
+- Copilot CLI for agentic work in the terminal
+- GitHub Copilot desktop app for managing agent-driven work
+- Cloud agent that plans, codes on a branch and opens pull requests; third-party agents (Claude, Codex) assignable
+- Pull-request code review and MCP server support (including the GitHub MCP Server)
+- Free plan for everyone; Student plan for verified students; usage-based AI Credits on paid plans
 use_cases:
-  - Professional development at organizations already on GitHub
-  - Teams needing enterprise compliance posture out of the box
-  - Delegating issues to a cloud agent and reviewing the resulting PRs
-  - Cross-IDE consistency (one subscription, many editors)
-  - Students and individual developers on the Free or Student plan
-
+- Professional development at organizations already on GitHub
+- Teams needing enterprise compliance posture out of the box
+- Delegating issues to a cloud agent and reviewing the resulting PRs
+- Cross-IDE consistency (one subscription, many editors)
+- Students and individual developers on the Free or Student plan
 license: commercial
 deployment: local
-platforms: [linux, macos, windows]
-tags: [coding-agent, github, copilot, ide, enterprise, commercial]
+platforms:
+- linux
+- macos
+- windows
+tags:
+- coding-agent
+- github
+- copilot
+- ide
+- enterprise
+- commercial
 maintainer: GitHub / Microsoft
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 6

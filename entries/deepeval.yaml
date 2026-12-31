@@ -4,11 +4,10 @@ url: https://deepeval.com
 llms_txt: https://www.deepeval.com/llms.txt
 llms_txt_status: published
 status: stub
-
 category: evaluation
 tagline: Open-source, pytest-style LLM evaluation framework with 50+ metrics for agents, RAG and chatbots, plus CI/CD integration.
-
 license: open-source
 deployment: library
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 4

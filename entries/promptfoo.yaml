@@ -5,13 +5,12 @@ repository: https://github.com/promptfoo/promptfoo
 llms_txt: https://www.promptfoo.dev/llms.txt
 llms_txt_status: published
 status: stub
-
 category: evaluation
 tagline: Open-source (MIT) CLI for evaluating, red-teaming and security-testing LLM apps and agents from config files — now part of OpenAI.
-
 license: open-source
 deployment: cli
 maintainer: Promptfoo (OpenAI)
 added: 2026-04-24
 verified: '2026-10-21'
-release_tag: '^\d'
+release_tag: ^\d
+rank: 2

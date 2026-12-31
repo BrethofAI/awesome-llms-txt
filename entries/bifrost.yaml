@@ -1,0 +1,14 @@
+name: Bifrost
+slug: bifrost
+url: https://www.getbifrost.ai
+category: llm-gateways
+repository: https://github.com/maximhq/bifrost
+llms_txt: https://docs.getbifrost.ai/llms.txt
+llms_txt_status: published
+status: stub
+tagline: 'The best gateway to run yourself: 970 requests a second where LiteLLM managed 55 in the same independent test, and closed to strangers by default. Apache-2.0.'
+license: open-source
+deployment: self-hosted
+added: '2026-12-31'
+verified: '2026-12-31'
+rank: 1

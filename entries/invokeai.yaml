@@ -4,11 +4,10 @@ url: https://invoke.ai
 llms_txt: https://invoke.ai/llms.txt
 llms_txt_status: published
 status: stub
-
 category: image-gen
 tagline: Free, open-source (Apache 2.0) self-hosted creative engine for AI image generation with a layer-based unified canvas and node workflows.
-
 license: open-source
 deployment: local
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 3

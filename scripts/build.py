@@ -79,7 +79,7 @@ def load_entries() -> list[dict[str, Any]]:
 
 
 def _quality_sort_key(e: dict) -> tuple:
-    """Rank within a category:
+    """The best first (`rank`), then, where no rank is given:
 
     1. Full (non-stub) entries before stubs.
     2. llms_txt_status: published before missing before unknown.
@@ -92,7 +92,7 @@ def _quality_sort_key(e: dict) -> tuple:
     is_stub = 1 if e.get("status") == "stub" else 0
     status = e.get("llms_txt_status", "")
     status_rank = {"published": 0, "missing": 1}.get(status, 2)
-    return (is_stub, status_rank, e.get("name", "").lower())
+    return (e.get("rank", 999), is_stub, status_rank, e.get("name", "").lower())
 
 
 def group_by_category(entries: list[dict]) -> dict[str, list[dict]]:

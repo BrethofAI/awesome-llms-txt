@@ -4,11 +4,10 @@ url: https://www.braintrust.dev
 llms_txt: https://docs.braintrust.dev/llms.txt
 llms_txt_status: published
 status: stub
-
 category: evaluation
 tagline: Evals and observability platform for agents that traces production, runs evaluations and catches regressions before release.
-
 license: commercial
 deployment: saas
 added: 2026-09-29
 verified: '2026-10-05'
+rank: 3

@@ -1,0 +1,14 @@
+name: agentgateway
+slug: agentgateway
+url: https://agentgateway.dev
+category: llm-gateways
+repository: https://github.com/agentgateway/agentgateway
+llms_txt: https://agentgateway.dev/llms.txt
+llms_txt_status: published
+status: stub
+tagline: 'The best gateway for agents and MCP traffic, and the lightest: 8 MB of memory at rest, 3,336 requests a second in the same test. Linux Foundation, Apache-2.0.'
+license: open-source
+deployment: self-hosted
+added: '2026-12-31'
+verified: '2026-12-31'
+rank: 2

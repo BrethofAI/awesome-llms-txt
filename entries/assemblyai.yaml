@@ -1,0 +1,14 @@
+name: AssemblyAI
+slug: assemblyai
+url: https://www.assemblyai.com
+category: voice
+repository: null
+llms_txt: https://www.assemblyai.com/docs/llms.txt
+llms_txt_status: published
+status: stub
+tagline: 'The best speech-to-text for live voice agents: second of 36 on accuracy in independent daily tests, with a first word in under half a second.'
+license: commercial
+deployment: saas
+added: '2026-12-31'
+verified: '2026-12-31'
+rank: 2

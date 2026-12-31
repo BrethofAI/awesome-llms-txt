@@ -4,11 +4,10 @@ url: https://pydantic.dev/docs/ai/overview/
 llms_txt: https://pydantic.dev/docs/ai/llms.txt
 llms_txt_status: published
 status: stub
-
 category: agent-frameworks
 tagline: Agent framework built on Pydantic with type-safe tool use and structured responses.
-
 license: open-source
 deployment: library
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 3

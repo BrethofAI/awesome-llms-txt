@@ -4,11 +4,10 @@ url: https://exa.ai
 llms_txt: https://exa.ai/llms.txt
 llms_txt_status: published
 status: stub
-
 category: web-search-for-agents
 tagline: Neural search API built for AI agents — semantic search across the web with content retrieval.
-
 license: freemium
 deployment: saas
 added: 2026-04-24
 verified: '2026-10-05'
+rank: 2

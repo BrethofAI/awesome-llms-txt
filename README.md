@@ -2,7 +2,7 @@
 
 > A curated list of AI tools, platforms, and services that publish `llms.txt` — making them discoverable to AI agents doing research on behalf of human users.
 
-**104 entries** — 59 with full descriptions, 45 stubs. **96** currently publish a working `llms.txt`.
+**69 entries** — 37 with full descriptions, 32 stubs. **66** currently publish a working `llms.txt`.
 
 ## Why this list exists
 
@@ -28,167 +28,103 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 <!-- LIST:START -->
 ## Contents
 
-- [Inference Runtimes](#inference-runtimes) (7)
+- [Inference Runtimes](#inference-runtimes) (2)
 - [LLM Gateways](#llm-gateways) (3)
-- [Agent Frameworks](#agent-frameworks) (12)
-- [Agent SDKs](#agent-sdks) (4)
-- [Coding Agents](#coding-agents) (12)
-- [Workflow Tools](#workflow-tools) (4)
-- [Voice (STT / TTS)](#voice-stt--tts) (4)
-- [Image Generation](#image-generation) (2)
+- [Agent Frameworks](#agent-frameworks) (7)
+- [Coding Agents](#coding-agents) (6)
+- [Workflow Tools](#workflow-tools) (2)
+- [Voice (STT / TTS)](#voice-stt--tts) (3)
+- [Image Generation](#image-generation) (3)
 - [Vector Databases](#vector-databases) (8)
-- [RAG Frameworks](#rag-frameworks) (4)
+- [RAG Frameworks](#rag-frameworks) (2)
 - [Agent Memory](#agent-memory) (2)
 - [Embeddings](#embeddings) (2)
 - [Observability](#observability) (5)
 - [Evaluation](#evaluation) (4)
 - [Training & Fine-tuning](#training--fine-tuning) (4)
-- [Web Search for Agents](#web-search-for-agents) (9)
+- [Web Search for Agents](#web-search-for-agents) (3)
 - [OCR & Document Parsing](#ocr--document-parsing) (5)
-- [Deployment & Hosting](#deployment--hosting) (10)
+- [Deployment & Hosting](#deployment--hosting) (5)
 - [Desktop Applications](#desktop-applications) (3)
 
 ## Inference Runtimes
 
-- **[HuggingFace Transformers](https://huggingface.co/docs/transformers)** — ✅ llms.txt  
-  Hugging Face's model-definition framework for text, vision, audio, video and multimodal models — PyTorch-based inference and training for 1M+ Hub checkpoints.  
-  <sub>★ 170.4k · v5.27.1 (2026-12-11)</sub>
-- **[LM Studio](https://lmstudio.ai)** — ✅ llms.txt  
-  Desktop app for running local LLMs (llama.cpp and MLX) with an OpenAI-compatible server — now with Bionic, an agent for work and code, and optional US-hosted open-model inference.
-- **[Ollama](https://ollama.com)** — ✅ llms.txt  
-  Run open models locally via a single-binary server with a built-in model library — with optional Ollama Cloud for models too big for your hardware.  
-  <sub>★ 191.6k · v0.40.26 (2026-12-24)</sub>
-- **[Open WebUI](https://openwebui.com)** — ✅ llms.txt  
-  Self-hosted, feature-rich chat interface for local and cloud LLMs — the "ChatGPT clone" of the open-source world.  
-  <sub>★ 162.3k · v0.14.3 (2026-12-18)</sub>
 - **[vLLM](https://docs.vllm.ai)** — ✅ llms.txt  
   High-throughput, memory-efficient LLM inference engine with PagedAttention and continuous batching.  
   <sub>★ 99.7k · v0.36.0 (2026-12-25)</sub>
-- **[llama.cpp](https://llama.app)** — ❌ llms.txt  
-  Reference C++ implementation for running LLaMA-family and other transformer models with GGUF quantization.  
-  <sub>★ 141k · v1.2.0 (2026-12-16)</sub>
 - **[SGLang](https://docs.sglang.io)** — ✅ llms.txt 🚧 stub  
   Fast LLM and VLM serving runtime with RadixAttention cache and structured output support.
 
 ## LLM Gateways
 
-- **[Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/)** — ✅ llms.txt  
-  Managed gateway in front of OpenAI, Anthropic, Bedrock and dozens of providers — analytics, caching, rate limiting and model fallback via one OpenAI-compatible endpoint.
-- **[LiteLLM](https://www.litellm.ai)** — ✅ llms.txt  
-  Unified OpenAI-compatible proxy and SDK that routes calls across 100+ LLM providers with load balancing, fallbacks, and cost tracking.  
-  <sub>★ 66.2k · v1.115.1 (2026-12-25)</sub>
+- **[Bifrost](https://www.getbifrost.ai)** — ✅ llms.txt 🚧 stub  
+  The best gateway to run yourself: 970 requests a second where LiteLLM managed 55 in the same independent test, and closed to strangers by default. Apache-2.0.
+- **[agentgateway](https://agentgateway.dev)** — ✅ llms.txt 🚧 stub  
+  The best gateway for agents and MCP traffic, and the lightest: 8 MB of memory at rest, 3,336 requests a second in the same test. Linux Foundation, Apache-2.0.
 - **[OpenRouter](https://openrouter.ai)** — ✅ llms.txt 🚧 stub  
   One API for hundreds of models from many providers, with routing and fallbacks and no subscription.
 
 ## Agent Frameworks
 
-- **[Agent Development Kit (ADK)](https://adk.dev)** — ✅ llms.txt  
-  Google's open-source, code-first toolkit for building, evaluating and deploying multi-agent systems in Python, TypeScript, Go, Java and Kotlin.  
-  <sub>★ 22.9k · v2.17.1 (2026-12-17)</sub>
-- **[CrewAI](https://www.crewai.com)** — ✅ llms.txt  
-  Python framework for orchestrating role-based multi-agent systems with sequential and hierarchical workflows.  
-  <sub>★ 62.3k · 1.15.56 (2026-12-27)</sub>
-- **[LangChain](https://www.langchain.com)** — ✅ llms.txt  
-  Open-source Python/TypeScript framework for building LLM agents — create_agent harness with middleware, built on LangGraph, with hundreds of integrations.  
-  <sub>★ 151.3k · langchain==1.7.1 (2026-12-21)</sub>
 - **[LangGraph](https://docs.langchain.com/oss/python/langgraph/)** — ✅ llms.txt  
   Graph-based library for building stateful multi-agent workflows with explicit control flow and durability.  
   <sub>★ 46.9k · 1.3.6 (2026-12-22)</sub>
-- **[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/overview/)** — ❌ llms.txt  
-  Microsoft's open-source framework for production AI agents and multi-agent workflows in Python, .NET and Go, and the successor to AutoGen.  
-  <sub>★ 521 · python-1.29.0 (2026-12-18)</sub>
-- **[Agno](https://docs.agno.com)** — ✅ llms.txt 🚧 stub  
-  Open-source framework and runtime for agent platforms — build with the Agno SDK, run on the AgentOS runtime, manage from the AgentOS control plane.  
-  <sub>★ 43.6k · v3.3.6 (2026-12-23)</sub>
-- **[Browser Use](https://browser-use.com)** — ✅ llms.txt 🚧 stub  
-  Open-source browser agent: give it a task and a model does it in a real browser, locally or in their cloud.
-- **[DSPy](https://dspy.ai)** — ✅ llms.txt 🚧 stub  
-  Framework for programming rather than prompting LLMs — composable modules with optimizers.
-- **[Mastra](https://mastra.ai)** — ✅ llms.txt 🚧 stub  
-  TypeScript framework for AI agents and apps with memory, tools, MCP and observability built in.  
-  <sub>★ 30.4k · @mastra/core@1.91.0 (2026-12-18)</sub>
-- **[Pydantic AI](https://pydantic.dev/docs/ai/overview/)** — ✅ llms.txt 🚧 stub  
-  Agent framework built on Pydantic with type-safe tool use and structured responses.
-- **[smolagents](https://huggingface.co/docs/smolagents)** — ✅ llms.txt 🚧 stub  
-  Minimal agent library from HuggingFace centered on code-writing agents.
-- **[Vercel AI SDK](https://ai-sdk.dev)** — ✅ llms.txt 🚧 stub  
-  TypeScript toolkit for building AI apps with unified APIs across providers and framework helpers.
-
-## Agent SDKs
-
-- **[Anthropic SDK](https://platform.claude.com/docs/en/api/overview)** — ✅ llms.txt  
-  Official Anthropic client SDKs for the Claude API in Python, TypeScript, C#, Go, Java, PHP and Ruby, plus the ant CLI.  
-  <sub>★ 4.2k · v2.25.0 (2026-12-22)</sub>
-- **[Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)** — ✅ llms.txt  
-  Anthropic's official SDK for building custom agents on top of Claude with tool use, subagents, and hooks.  
-  <sub>★ 8.9k · v0.2.205 (2026-12-24)</sub>
-- **[FastMCP](https://gofastmcp.com)** — ✅ llms.txt 🚧 stub  
-  The leading Python framework for building MCP servers and clients.
 - **[OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)** — ✅ llms.txt 🚧 stub  
   OpenAI's provider-agnostic multi-agent SDK with handoffs, guardrails, sessions, tracing and voice agents. It replaces Swarm.  
   <sub>★ 31.6k · v0.30.0 (2026-12-24)</sub>
+- **[Pydantic AI](https://pydantic.dev/docs/ai/overview/)** — ✅ llms.txt 🚧 stub  
+  Agent framework built on Pydantic with type-safe tool use and structured responses.
+- **[Agent Development Kit (ADK)](https://adk.dev)** — ✅ llms.txt  
+  Google's open-source, code-first toolkit for building, evaluating and deploying multi-agent systems in Python, TypeScript, Go, Java and Kotlin.  
+  <sub>★ 22.9k · v2.17.1 (2026-12-17)</sub>
+- **[Vercel AI SDK](https://ai-sdk.dev)** — ✅ llms.txt 🚧 stub  
+  TypeScript toolkit for building AI apps with unified APIs across providers and framework helpers.
+- **[Mastra](https://mastra.ai)** — ✅ llms.txt 🚧 stub  
+  TypeScript framework for AI agents and apps with memory, tools, MCP and observability built in.  
+  <sub>★ 30.4k · @mastra/core@1.91.0 (2026-12-18)</sub>
+- **[DSPy](https://dspy.ai)** — ✅ llms.txt 🚧 stub  
+  Framework for programming rather than prompting LLMs — composable modules with optimizers.
 
 ## Coding Agents
 
-- **[Claude Code](https://claude.com/product/claude-code)** — ✅ llms.txt  
-  Anthropic's terminal-first agentic coding assistant with deep tool use and codebase awareness.
-- **[Devin Desktop](https://devin.ai/desktop)** — ✅ llms.txt  
-  Cognition's AI IDE (formerly Windsurf) that runs local and cloud coding agents from one Agent Command Center.
-- **[GitHub Copilot](https://github.com/features/copilot)** — ✅ llms.txt  
-  GitHub's AI coding agent — completions, chat and agent mode in major IDEs, Copilot CLI, a desktop app, and a cloud agent that works from issue to pull request.
-- **[Grok Build (formerly Cursor)](https://grok.com/build)** — ✅ llms.txt  
-  The AI code editor known as Cursor until 2026-11-30 — desktop app with an Agents Window and an IDE, cloud agents, and a terminal companion.
-- **[Kilo Code](https://kilo.ai)** — ✅ llms.txt  
-  MIT-licensed coding agent for VS Code, JetBrains, the CLI and the cloud — 500+ models at provider cost, bring-your-own-keys and local models.  
-  <sub>★ 28.4k · v7.11.3 (2026-12-23)</sub>
-- **[Kiro](https://kiro.dev)** — ✅ llms.txt  
-  AWS's spec-driven AI coding agent (IDE, CLI, web, mobile) — the successor to Amazon Q Developer, whose IDE plugins reach end of support on 2027-04-30.  
-  <sub>★ 4.6k · last push 2026-12-08</sub>
-- **[Qwen Code](https://qwenlm.github.io/qwen-code-docs/)** — ✅ llms.txt  
-  Alibaba Qwen team's Apache-2.0 coding agent for terminal, editor, desktop, browser and chat — OpenAI, Anthropic, Gemini and Qwen APIs or local models.  
-  <sub>★ 31.6k · v0.32.0 (2026-12-26)</sub>
-- **[goose](https://goose-docs.ai/)** — ✅ llms.txt 🚧 stub  
-  Open-source agent with a desktop app and CLI, for any model; part of the Agentic AI Foundation at the Linux Foundation.
 - **[OpenAI Codex](https://learn.chatgpt.com/docs/codex/cli)** — ✅ llms.txt 🚧 stub  
   OpenAI's coding agent, available as an open-source terminal CLI, an IDE extension and cloud automation.  
   <sub>★ 140.3k · rust-v0.180.0 (2026-12-23)</sub>
+- **[Claude Code](https://claude.com/product/claude-code)** — ✅ llms.txt  
+  Anthropic's terminal-first agentic coding assistant with deep tool use and codebase awareness.
 - **[OpenCode](https://opencode.ai)** — ✅ llms.txt 🚧 stub  
   Open-source terminal coding agent (OpenCode 2), with a desktop app, web UI and ACP for editors; models from the models.dev catalog or local Ollama, LM Studio and vLLM.  
   <sub>★ 236.9k · v2.6.7 (2026-12-22)</sub>
-- **[OpenHands](https://openhands.dev)** — ✅ llms.txt 🚧 stub  
-  Self-hosted control center that runs its own coding agent, Claude Code, Codex and others, locally or on a server.
 - **[Zed](https://zed.dev)** — ✅ llms.txt 🚧 stub  
   Fast open-source code editor with its own agent; also runs Claude, Codex and other agents inside the editor.
+- **[Grok Build (formerly Cursor)](https://grok.com/build)** — ✅ llms.txt  
+  The AI code editor known as Cursor until 2026-11-30 — desktop app with an Agents Window and an IDE, cloud agents, and a terminal companion.
+- **[GitHub Copilot](https://github.com/features/copilot)** — ✅ llms.txt  
+  GitHub's AI coding agent — completions, chat and agent mode in major IDEs, Copilot CLI, a desktop app, and a cloud agent that works from issue to pull request.
 
 ## Workflow Tools
+
+- **[n8n](https://n8n.io)** — ✅ llms.txt  
+  Fair-code workflow automation with native AI nodes, 500+ integrations, and first-class self-hosting.  
+  <sub>★ 215.8k · n8n@3.7.6 (2026-12-24)</sub>
+- **[Dify](https://dify.ai)** — ✅ llms.txt  
+  Open-source LLM app development platform with visual prompt IDE, RAG pipelines, and agent builder in one product.  
+  <sub>★ 163.8k · 1.21.1 (2026-12-25)</sub>
+
+## Voice (STT / TTS)
+
+- **[ElevenLabs](https://elevenlabs.io)** — ✅ llms.txt 🚧 stub  
+  APIs and SDKs for text-to-speech, voice cloning, speech-to-text and conversational voice agents.
+- **[AssemblyAI](https://www.assemblyai.com)** — ✅ llms.txt 🚧 stub  
+  The best speech-to-text for live voice agents: second of 36 on accuracy in independent daily tests, with a first word in under half a second.
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — ✅ llms.txt  
+  Live captions and live translation of your own voice in any app, plus transcription and subtitles, on your own Linux or Windows computer.
+
+## Image Generation
 
 - **[ComfyUI](https://www.comfy.org)** — ✅ llms.txt  
   Node-based interface for building image, video, and audio generation workflows with any diffusion or multimodal model.  
   <sub>★ 153.4k · v0.50.0 (2026-12-23)</sub>
-- **[Dify](https://dify.ai)** — ✅ llms.txt  
-  Open-source LLM app development platform with visual prompt IDE, RAG pipelines, and agent builder in one product.  
-  <sub>★ 163.8k · 1.21.1 (2026-12-25)</sub>
-- **[n8n](https://n8n.io)** — ✅ llms.txt  
-  Fair-code workflow automation with native AI nodes, 500+ integrations, and first-class self-hosting.  
-  <sub>★ 215.8k · n8n@3.7.6 (2026-12-24)</sub>
-- **[Langflow](https://www.langflow.org)** — ✅ llms.txt 🚧 stub  
-  Open-source (MIT) low-code visual builder for AI agents, RAG and MCP workflows — run locally, via Docker, or as Langflow Desktop.  
-  <sub>★ 157.6k · v1.14.1 (2026-12-15)</sub>
-
-## Voice (STT / TTS)
-
-- **[Brethof Voice Pro](https://brethof.com/voice/)** — ✅ llms.txt  
-  Live captions and live translation of your own voice in any app, plus transcription and subtitles, on your own Linux or Windows computer.
-- **[Deepgram](https://deepgram.com)** — ✅ llms.txt  
-  Speech-to-text (Nova-3, Flux), text-to-speech (Aura) and voice-agent APIs, with SDKs, a CLI, an MCP server and a self-hosted option.
-- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — ❌ llms.txt  
-  C++ port of OpenAI Whisper for local speech-to-text — no Python, runs on CPU and many GPU backends.  
-  <sub>★ 56.5k · v1.9.6 (2026-11-23)</sub>
-- **[ElevenLabs](https://elevenlabs.io)** — ✅ llms.txt 🚧 stub  
-  APIs and SDKs for text-to-speech, voice cloning, speech-to-text and conversational voice agents.
-
-## Image Generation
-
 - **[Diffusers](https://huggingface.co/docs/diffusers)** — ✅ llms.txt  
   Hugging Face's library of pretrained diffusion pipelines for generating images, video and audio, with LoRA, quantization, offloading and training.  
   <sub>★ 35.2k · v0.43.0 (2026-11-12)</sub>
@@ -228,11 +164,6 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - **[LlamaIndex](https://developers.llamaindex.ai/python/framework/)** — ✅ llms.txt  
   Open-source Python framework for RAG and agents over private data — loaders, indexes, retrievers, query engines and workflows (from the makers of LlamaParse).  
   <sub>★ 53.4k · v0.14.26 (2026-11-13)</sub>
-- **[PrivateGPT](https://docs.privategpt.dev)** — ✅ llms.txt 🚧 stub  
-  Open-source (Apache-2.0) Claude-API-style layer for private AI apps on any local OpenAI-compatible model server — agentic RAG with citations, tools, MCP and data access.  
-  <sub>★ 57.7k · v1.0.1 (2026-06-18)</sub>
-- **[AnythingLLM](https://anythingllm.com)** — ❌ llms.txt 🚧 stub  
-  All-in-one desktop and Docker RAG app — document ingestion, agents, multi-user.
 
 ## Agent Memory
 
@@ -246,8 +177,8 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 - **[Voyage AI](https://www.voyageai.com)** — ✅ llms.txt  
   MongoDB's Voyage AI embedding and reranking API — text, contextualized-chunk and multimodal embeddings for retrieval and RAG.
-- **[Sentence Transformers](https://sbert.net)** — ❌ llms.txt 🚧 stub  
-  Python framework for state-of-the-art sentence, text, and image embeddings.
+- **[Gemini Embedding](https://ai.google.dev/gemini-api/docs/embeddings)** — ✅ llms.txt 🚧 stub  
+  One embedding API for text, pictures, sound and video, and the strongest hosted one on the broad multilingual benchmark.
 
 ## Observability
 
@@ -271,13 +202,13 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - **[Inspect](https://inspect.aisi.org.uk)** — ✅ llms.txt  
   Open-source (MIT) framework for frontier LLM and agent evaluations from the UK AI Security Institute — 200+ pre-built evals, sandboxing and a log viewer.  
   <sub>★ 3.7k · 0.3.298 (2026-12-16)</sub>
+- **[Promptfoo](https://www.promptfoo.dev)** — ✅ llms.txt 🚧 stub  
+  Open-source (MIT) CLI for evaluating, red-teaming and security-testing LLM apps and agents from config files — now part of OpenAI.  
+  <sub>★ 28.9k · 0.128.0 (2026-12-13)</sub>
 - **[Braintrust](https://www.braintrust.dev)** — ✅ llms.txt 🚧 stub  
   Evals and observability platform for agents that traces production, runs evaluations and catches regressions before release.
 - **[DeepEval](https://deepeval.com)** — ✅ llms.txt 🚧 stub  
   Open-source, pytest-style LLM evaluation framework with 50+ metrics for agents, RAG and chatbots, plus CI/CD integration.
-- **[Promptfoo](https://www.promptfoo.dev)** — ✅ llms.txt 🚧 stub  
-  Open-source (MIT) CLI for evaluating, red-teaming and security-testing LLM apps and agents from config files — now part of OpenAI.  
-  <sub>★ 28.9k · 0.128.0 (2026-12-13)</sub>
 
 ## Training & Fine-tuning
 
@@ -298,23 +229,11 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 - **[Parallel](https://parallel.ai)** — ✅ llms.txt  
   Web APIs for AI agents — Search, Extract, Task / Deep Research, FindAll and Monitor — returning LLM-optimized excerpts.
-- **[Brave Search API](https://brave.com/search/api/)** — ✅ llms.txt 🚧 stub  
-  Independent web search API with no tracking — alternative to Google / Bing for agent use.
-- **[Context7](https://context7.com)** — ✅ llms.txt 🚧 stub  
-  Gives coding agents current, version-specific library documentation, over MCP or a CLI.
-- **[Crawl4AI](https://docs.crawl4ai.com)** — ✅ llms.txt 🚧 stub  
-  Open-source crawler that turns web pages into clean Markdown for models; a hosted version exists.
 - **[Exa](https://exa.ai)** — ✅ llms.txt 🚧 stub  
   Neural search API built for AI agents — semantic search across the web with content retrieval.
 - **[Firecrawl](https://www.firecrawl.dev)** — ✅ llms.txt 🚧 stub  
   Web data API that searches, scrapes and interacts with the web and returns clean Markdown or structured data for agents.  
   <sub>★ 224.6k · v2.11.0 (2026-06-19)</sub>
-- **[Perplexity API](https://docs.perplexity.ai)** — ✅ llms.txt 🚧 stub  
-  Perplexity API Platform — Agent API for web-grounded answers with citations, plus Search, Router and Embeddings APIs, a CLI and an MCP server.
-- **[SerpAPI](https://serpapi.com)** — ✅ llms.txt 🚧 stub  
-  Scraping API for Google, Bing, DuckDuckGo and 15+ search engines — structured JSON results.
-- **[Tavily](https://tavily.com)** — ✅ llms.txt 🚧 stub  
-  Web access layer for AI agents (by Nebius) — real-time search, extraction, crawl, map and cited research via API, CLI and MCP.
 
 ## OCR & Document Parsing
 
@@ -334,36 +253,25 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 ## Deployment & Hosting
 
-- **[Baseten](https://www.baseten.co)** — ✅ llms.txt  
-  Inference and training platform — hosted Model APIs (OpenAI- and Anthropic-compatible), dedicated deployments of your own models, and fine-tuning on production GPUs.
-- **[Cerebras Inference](https://www.cerebras.ai/inference)** — ✅ llms.txt  
-  Wafer-scale inference cloud with an OpenAI-compatible API — thousands of tokens per second on open models, plus dedicated endpoints for custom weights.
-- **[Fireworks AI](https://fireworks.ai)** — ✅ llms.txt  
-  Training and inference platform for open models — serverless and dedicated GPU deployments, fine-tuning, and Fireworks Nexus model routers for coding agents.
-- **[Groq](https://groq.com)** — ✅ llms.txt  
-  Fast-inference "neocloud" — GroqCloud's OpenAI-compatible API on Groq LPUs alongside NVIDIA accelerated computing.
 - **[Modal](https://modal.com)** — ✅ llms.txt  
   Serverless cloud platform for Python with first-class GPU support — deploy LLMs, training jobs, and batch pipelines from code.
-- **[Replicate](https://replicate.com)** — ✅ llms.txt  
-  Run thousands of open-source ML models via simple API calls — image, video, audio, text — with per-second billing.
-- **[Runpod](https://runpod.io)** — ✅ llms.txt  
-  GPU cloud platform with on-demand instances, serverless endpoints, and a community GPU marketplace — priced for AI workloads.
-- **[SpaceXSI (xAI)](https://spacexsi.com)** — ✅ llms.txt  
-  SpaceXSI (formerly SpaceXAI and xAI) Grok API for reasoning, code, voice, image and video models, usable with the OpenAI SDK.
+- **[Baseten](https://www.baseten.co)** — ✅ llms.txt  
+  Inference and training platform — hosted Model APIs (OpenAI- and Anthropic-compatible), dedicated deployments of your own models, and fine-tuning on production GPUs.
+- **[Fireworks AI](https://fireworks.ai)** — ✅ llms.txt  
+  Training and inference platform for open models — serverless and dedicated GPU deployments, fine-tuning, and Fireworks Nexus model routers for coding agents.
 - **[Together AI](https://www.together.ai)** — ✅ llms.txt  
   Serverless inference for 200+ open-source models with OpenAI-compatible API — low latency, competitive pricing.
-- **[Mistral AI](https://mistral.ai)** — ✅ llms.txt 🚧 stub  
-  Mistral's API platform and Studio for building, fine-tuning and deploying agents and apps on its models, including open-weight ones.
+- **[Cerebras Inference](https://www.cerebras.ai/inference)** — ✅ llms.txt  
+  Wafer-scale inference cloud with an OpenAI-compatible API — thousands of tokens per second on open models, plus dedicated endpoints for custom weights.
 
 ## Desktop Applications
 
+- **[ChatGPT desktop app](https://chatgpt.com/download/)** — ✅ llms.txt 🚧 stub  
+  The best desktop app for running many coding tasks at once: Codex inside, each task in its own git worktree, with review built in.
 - **[Claude Desktop](https://claude.com/download)** — ✅ llms.txt  
   Anthropic's desktop app for Claude — chat, Cowork for long-running agentic tasks, and Claude Code in one app, with connectors (MCP), skills and plugins.
-- **[OpenClaw](https://openclaw.ai)** — ✅ llms.txt  
-  Open-source (MIT) personal AI assistant that runs on your own machine and answers you in the chat apps you already use — one self-hosted Gateway, any model.  
-  <sub>★ 396.9k · v2026.12.21 (2026-12-25)</sub>
-- **[Raycast AI](https://www.raycast.com/core-features/ai)** — ✅ llms.txt 🚧 stub  
-  AI assistant built into the Raycast launcher (Mac, Windows, iOS) — agents with projects, screen awareness, scheduled automations and bring-your-own model keys.
+- **[LM Studio](https://lmstudio.ai)** — ✅ llms.txt  
+  Desktop app for running local LLMs (llama.cpp and MLX) with an OpenAI-compatible server — now with Bionic, an agent for work and code, and optional US-hosted open-model inference.
 
 <!-- LIST:END -->
 

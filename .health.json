@@ -3,7 +3,7 @@
  "_comment": "Machine state for scripts/validate.py. Consecutive-outcome streaks per entry, capped at their thresholds and carrying no timestamps, so this file only changes when a URL's real state changes. Do not hand-edit.",
  "entries": {
   "agentgateway": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -19,7 +19,7 @@
    "ok_streak": 2
   },
   "assemblyai": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -35,7 +35,7 @@
    "ok_streak": 2
   },
   "bifrost": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -67,7 +67,7 @@
    "ok_streak": 2
   },
   "chatgpt-desktop": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -187,7 +187,7 @@
    "ok_streak": 2
   },
   "gemini-embedding": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -211,7 +211,7 @@
    "ok_streak": 2
   },
   "graphiti": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -331,7 +331,7 @@
    "ok_streak": 2
   },
   "mineru": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -547,7 +547,7 @@
    "ok_streak": 2
   },
   "zed": {
-   "ok_streak": 1,
+   "ok_streak": 2,
    "fail_streak": 0,
    "last": {
     "state": "ok",

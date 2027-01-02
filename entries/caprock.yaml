@@ -1,0 +1,13 @@
+name: Caprock
+slug: caprock
+url: https://caprock.dev/?ref=llms-list
+llms_txt: https://caprock.dev/llms.txt
+llms_txt_status: published
+status: stub
+
+category: coding-agents
+tagline: A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window.
+
+license: open-source
+deployment: local
+added: 2026-12-26

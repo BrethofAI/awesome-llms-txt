@@ -643,146 +643,6 @@ definitions.
 
 # Vector Databases
 
-## Chroma
-
-**URL:** https://www.trychroma.com
-**Repository:** https://github.com/chroma-core/chroma
-**llms.txt:** https://docs.trychroma.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** vector-db, chroma, rag, embedded, embeddings, sqlite
-
-*Open-source search infrastructure for AI — embedded, client-server or Chroma Cloud, with vector, full-text and (in Cloud) hybrid search.*
-
-Chroma is a widely used open-source vector database / search
-infrastructure for LLM applications. It's designed with developer
-experience as the priority: a simple Python / JavaScript API, no cluster
-configuration needed to start, and sensible defaults for the RAG use
-case.
-
-Chroma runs in three modes: embedded (in-process, SQLite-backed — ideal
-for prototyping and small apps), standalone server (Docker, single node),
-and Chroma Cloud (managed). The same API works across all three, letting
-projects graduate from local dev to production without rewrites.
-
-It supports full-text search, metadata filtering, multi-modal embeddings,
-and several distance functions. Integrations with LangChain, LlamaIndex,
-LiteLLM, and HuggingFace embeddings make it a common first-pick for new
-RAG projects.
-
-**Features:**
-- Embedded (in-process), client-server, and Chroma Cloud modes with one API
-- Official Python, TypeScript/JavaScript and Rust clients
-- Full-text and regex search alongside vector search
-- Metadata filtering with boolean and comparison operators
-- Multiple distance metrics (cosine, L2, inner product)
-- Built-in embedding functions (OpenAI, HF, ONNX, and more)
-- Chroma CLI for running a local server, browsing and copying collections
-- Chroma Cloud Search API with sparse vectors and hybrid search (RRF)
-
-**Use cases:**
-- Prototyping RAG applications quickly without infra overhead
-- Local / embedded vector search in desktop or mobile apps
-- Small-to-medium RAG deployments (up to millions of vectors)
-- Teaching / learning RAG patterns
-- Applications graduating from embedded to cloud without rewrites
-
----
-
-## Milvus
-
-**URL:** https://milvus.io
-**Repository:** https://github.com/milvus-io/milvus
-**llms.txt:** https://milvus.io/llms.txt (published)
-**License:** open-source  |  **Deployment:** self-hosted  |  Platforms: linux
-**Tags:** vector-db, milvus, distributed, billion-scale, gpu, rag
-
-*Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute.*
-
-Milvus is a distributed vector database designed for the largest vector
-workloads — billions of vectors, hundreds of billions of searches per
-day. Its architecture separates storage, compute, and coordination into
-independent services, letting each scale horizontally. At the cost of
-more operational complexity than smaller vector DBs, Milvus handles
-scale few other options reach.
-
-Milvus supports multiple index types optimized for different trade-offs
-(IVF_FLAT, IVF_SQ8, HNSW, SCANN, DISKANN, GPU_IVF_FLAT for GPU-accelerated
-search), multiple distance metrics, hybrid search, and filtered search
-with complex boolean predicates. Attu provides a graphical admin UI for
-cluster operations.
-
-For teams with smaller scale requirements, Milvus Lite ships as an
-embedded Python library using the same API as the full cluster — start
-local, graduate to distributed when the workload demands it.
-
-**Features:**
-- {'Distributed architecture': 'separated storage, compute, coordination'}
-- Multiple index types (IVF, HNSW, SCANN, DISKANN, GPU-accelerated)
-- {'Hybrid search': 'dense + sparse vectors + filters'}
-- Multi-tenancy through partitions and databases
-- Milvus Lite for embedded / local use with same API
-- GPU search support for large-scale low-latency workloads
-- Attu admin UI and CLI tools
-
-**Use cases:**
-- Vector search at 1B+ scale
-- High-QPS inference products with sub-50ms retrieval SLOs
-- Multi-tenant vector search in a single deployment
-- GPU-accelerated similarity search
-- Teams graduating from Milvus Lite (local) to production cluster
-
----
-
-## Pinecone
-
-**URL:** https://www.pinecone.io
-**llms.txt:** https://docs.pinecone.io/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: linux, macos, windows
-**Tags:** vector-db, pinecone, saas, managed, serverless, rag
-
-*Managed serverless vector database plus Nexus knowledge engine and Assistant — Pinecone's "AI knowledge platform" for agents and RAG.*
-
-Pinecone is the original managed vector database and remains the most
-widely adopted SaaS option for production vector search. Its
-serverless architecture abstracts away every operational concern:
-no cluster sizing, no replication config, no reindexing during
-scaling events. Queries return in single-digit milliseconds at
-billion-vector scale.
-
-Pinecone's product expanded beyond pure vector search to include
-Assistant (hosted RAG as a service — upload documents, get a chatbot
-endpoint), embedding inference (text → embedding via the same API
-that stores them), and reranking. For teams that want a complete
-managed RAG stack without operating any infrastructure, Pinecone's
-breadth is hard to match.
-
-Trade-offs: proprietary (closed-source), most expensive option at
-scale versus self-hosted Qdrant/Milvus/Weaviate, and vendor lock-in
-for teams building on its Assistant layer. For small indexes it's
-often cheaper than self-hosting; for very large indexes the
-calculus shifts.
-
-**Features:**
-- Serverless — no cluster management, automatic scaling
-- Sub-10ms query latency at billion-vector scale
-- Metadata filtering with complex boolean queries
-- Hybrid search (dense + sparse vectors)
-- {'Pinecone Assistant': 'managed RAG as an API'}
-- Built-in embedding inference and reranking
-- Multi-region deployment for latency
-- Clients in Python, JavaScript, Go, Java, .NET, Rust
-- Pinecone Nexus — compiles sources into queryable knowledge and serves cited answers to agents
-- Bring Your Own Cloud (BYOC) deployment
-
-**Use cases:**
-- Production RAG without operating vector-DB infrastructure
-- Applications needing sub-10ms vector query SLOs
-- Teams that want a complete managed RAG stack (DB + embeddings + RAG)
-- Companies where ops time is more expensive than storage cost
-- Multi-region vector search for global applications
-
----
-
 ## Qdrant
 
 **URL:** https://qdrant.tech
@@ -857,104 +717,59 @@ built-in embedding and multiple regions.
 
 ---
 
-## Weaviate
+## Milvus
 
-**URL:** https://weaviate.io
-**Repository:** https://github.com/weaviate/weaviate
-**llms.txt:** https://weaviate.io/llms.txt (published)
+**URL:** https://milvus.io
+**Repository:** https://github.com/milvus-io/milvus
+**llms.txt:** https://milvus.io/llms.txt (published)
 **License:** open-source  |  **Deployment:** self-hosted  |  Platforms: linux
-**Tags:** vector-db, weaviate, hybrid-search, multi-tenancy, rag, go
+**Tags:** vector-db, milvus, distributed, billion-scale, gpu, rag
 
-*Open-source vector database with built-in ML modules, hybrid search, and first-class RAG tooling.*
+*Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute.*
 
-Weaviate is an open-source vector database written in Go, designed for
-AI-native applications. It distinguishes itself from minimal vector
-stores by bundling vectorization modules (OpenAI, Cohere, HuggingFace,
-Ollama, and more) directly into the database — you can ingest raw text
-and have Weaviate embed it for you, without a separate embedding
-service.
+Milvus is a distributed vector database designed for the largest vector
+workloads — billions of vectors, hundreds of billions of searches per
+day. Its architecture separates storage, compute, and coordination into
+independent services, letting each scale horizontally. At the cost of
+more operational complexity than smaller vector DBs, Milvus handles
+scale few other options reach.
 
-Weaviate supports hybrid search (dense + sparse, BM25F), multi-tenancy
-through tenants-per-class isolation, generative modules (RAG inside the
-database: query → retrieve → generate as one call), and gRPC and REST
-APIs (GraphQL is legacy). Cluster mode handles sharding and replication
-for production-scale deployments.
+Milvus supports multiple index types optimized for different trade-offs
+(IVF_FLAT, IVF_SQ8, HNSW, SCANN, DISKANN, GPU_IVF_FLAT for GPU-accelerated
+search), multiple distance metrics, hybrid search, and filtered search
+with complex boolean predicates. Attu provides a graphical admin UI for
+cluster operations.
 
-Weaviate Cloud (serverless managed) is available for teams that don't
-want to operate the cluster themselves.
+For teams with smaller scale requirements, Milvus Lite ships as an
+embedded Python library using the same API as the full cluster — start
+local, graduate to distributed when the workload demands it.
 
 **Features:**
-- Built-in vectorization modules (no separate embedding service needed)
-- Hybrid search combining dense vectors and BM25F sparse
-- Generative modules — RAG as a single database call
-- Multi-tenancy with per-tenant data isolation
-- Cluster mode with sharding and replication
-- gRPC (data operations) and REST APIs; legacy GraphQL API still available
-- Official Python, TypeScript, Java and C# clients (Go client being updated)
-- Weaviate Cloud agents — Query Agent (managed RAG) and Engram agent memory (preview)
+- {'Distributed architecture': 'separated storage, compute, coordination'}
+- Multiple index types (IVF, HNSW, SCANN, DISKANN, GPU-accelerated)
+- {'Hybrid search': 'dense + sparse vectors + filters'}
+- Multi-tenancy through partitions and databases
+- Milvus Lite for embedded / local use with same API
+- GPU search support for large-scale low-latency workloads
+- Attu admin UI and CLI tools
 
 **Use cases:**
-- Production RAG systems with built-in embedding pipelines
-- Multi-tenant SaaS where each customer needs isolated vector search
-- Applications combining keyword and semantic search
-- Teams wanting RAG-in-the-database rather than separate components
-- Hybrid search use cases requiring BM25F + vectors
+- Vector search at 1B+ scale
+- High-QPS inference products with sub-50ms retrieval SLOs
+- Multi-tenant vector search in a single deployment
+- GPU-accelerated similarity search
+- Teams graduating from Milvus Lite (local) to production cluster
 
 ---
 
-## pgvector
+## Vespa
 
-**URL:** https://github.com/pgvector/pgvector
-**Repository:** https://github.com/pgvector/pgvector
-**llms.txt:** https://github.com/pgvector/pgvector/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library  |  Platforms: linux, macos, windows
-**Tags:** vector-db, postgres, pgvector, extension, rag, hnsw
+**URL:** https://vespa.ai
+**Repository:** https://github.com/vespa-engine/vespa
+**llms.txt:** https://docs.vespa.ai/llms.txt (published)
+**License:** open-source  |  **Deployment:** self-hosted
 
-*Postgres extension adding vector similarity search — the "just use Postgres" option for RAG.*
-
-pgvector is a PostgreSQL extension that adds vector similarity search
-to any Postgres database. It supports L2, inner product, and cosine
-distance; exact and approximate nearest-neighbor search via IVFFlat and
-HNSW indexes; and integrates with every Postgres client library on
-every platform.
-
-The appeal is simplicity: organizations already running Postgres can
-add vector search without provisioning a separate vector database,
-managing a second replication topology, or introducing a new client
-library. ACID transactions that join vector data with traditional
-relational data work out of the box.
-
-pgvector is supported by every major managed Postgres provider
-(Supabase, Neon, AWS RDS, GCP Cloud SQL, Azure Database for PostgreSQL,
-Crunchy Bridge), making it a safe default for RAG applications that
-don't have billion-scale vector requirements.
-
-**Features:**
-- Native Postgres extension — vectors as a first-class column type
-- Exact and approximate search (IVFFlat, HNSW indexes)
-- L2, inner product, and cosine distance
-- Integrates with every Postgres driver and ORM
-- ACID transactions joining vector and relational data
-- Supported by all major managed Postgres providers
-- Up to 16,000 dimensions per vector
-
-**Use cases:**
-- RAG applications where Postgres is already in the stack
-- Teams avoiding the operational burden of a dedicated vector DB
-- Applications mixing relational queries with vector search
-- Small-to-medium RAG (up to low-millions of vectors per table)
-- Rapid prototyping using free-tier Supabase / Neon
-
----
-
-## LanceDB
-
-**URL:** https://www.lancedb.com
-**Repository:** https://github.com/lancedb/lancedb
-**llms.txt:** https://www.lancedb.com/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
-
-*Multimodal lakehouse and embedded vector database on the open Lance format — vector, full-text and hybrid search plus training-data curation.*
+*Search engine for the cases where ranking decides: your own ranking models, vector and text search in one query, and personal results at scale.*
 
 ---
 
@@ -1248,42 +1063,6 @@ OpenAI or Anthropic SDKs can send traces to LangSmith with minimal setup.
 
 ---
 
-## Opik
-
-**URL:** https://www.comet.com/site/products/opik/
-**Repository:** https://github.com/comet-ml/opik
-**llms.txt:** https://www.comet.com/docs/opik/llms.txt (published)
-**License:** open-source  |  **Deployment:** self-hosted  |  Platforms: linux, macos, windows, web
-**Tags:** observability, tracing, evaluation, open-source, mcp
-
-*Open-source (Apache-2.0) tracing, evaluation and prompt optimization for LLM apps, RAG and agents, from Comet — self-host or cloud.*
-
-Opik is Comet's open-source platform for debugging, evaluating and monitoring LLM
-applications, RAG systems and agentic workflows. It records traces of LLM calls,
-tools and agent steps. It runs automated evaluations (LLM-as-judge and heuristic
-metrics) against datasets and experiments, and provides production dashboards and
-prompt optimization.
-
-It ships an MCP server so coding assistants can read traces, find failing ones and
-check fixes against real data, plus a built-in assistant ("Ollie") for analysing
-traces. Opik is Apache-2.0 licensed and can be self-hosted or used as a managed
-service on Comet.
-
-**Features:**
-- Tracing for LLM calls, tools, RAG steps and agents
-- Automated evaluations, datasets and experiments
-- Production monitoring dashboards
-- Prompt management and optimization
-- MCP server for coding assistants
-- Self-hosted (Apache-2.0) or Comet-hosted
-
-**Use cases:**
-- Open-source alternative to hosted LLM observability
-- Regression-testing prompts and agents against datasets
-- Letting a coding agent debug from production traces over MCP
-
----
-
 ## Arize Phoenix
 
 **URL:** https://arize.com/phoenix/
@@ -1292,17 +1071,6 @@ service on Comet.
 **License:** source-available  |  **Deployment:** self-hosted
 
 *AI observability and evaluation platform built on OpenTelemetry — tracing, evals, prompt playground, datasets and experiments; self-host or Arize cloud.*
-
----
-
-## Weights & Biases
-
-**URL:** https://wandb.ai/site
-**Repository:** https://github.com/wandb/wandb
-**llms.txt:** https://docs.coreweave.com/llms.txt (published)
-**License:** freemium  |  **Deployment:** saas
-
-*ML experiment tracking (W&B Models) and LLM/agent tracing and evaluation (W&B Weave), now part of CoreWeave Forge.*
 
 ---
 
@@ -1380,38 +1148,14 @@ VS Code extension help monitor and debug runs.
 
 # Training & Fine-tuning
 
-## Tinker
+## TRL (HuggingFace)
 
-**URL:** https://thinkingmachines.ai/tinker/
-**Repository:** https://github.com/thinking-machines-lab/tinker-cookbook
-**llms.txt:** https://tinker-docs.thinkingmachines.ai/llms.txt (published)
-**License:** commercial  |  **Deployment:** saas  |  Platforms: web
-**Tags:** training, fine-tuning, rl, lora, api
+**URL:** https://huggingface.co/docs/trl
+**Repository:** https://github.com/huggingface/trl
+**llms.txt:** https://huggingface.co/docs/trl/llms.txt (published)
+**License:** open-source  |  **Deployment:** library
 
-*Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs.*
-
-Tinker is a training API for researchers and developers doing LLM post-training. You
-write a simple loop that runs on a CPU-only machine, containing your data or RL
-environment, loss function and evals. You call `forward_backward`, `optim_step`,
-`sample` and `save_state`, and Tinker executes the exact computation efficiently on
-distributed GPUs, handling hardware failures transparently.
-
-It fine-tunes dense and mixture-of-experts open-weight models from 1B to 1T+
-parameters, including vision-language models, using LoRA rather than full
-fine-tuning. Trained weights can be downloaded and served elsewhere. The open-source
-Tinker Cookbook provides recipes for SFT, RL and distillation.
-
-**Features:**
-- Low-level primitives (forward_backward, optim_step, sample) with full control of the loop
-- Built-in and custom losses (cross-entropy, importance sampling, PPO, CISPO, DRO)
-- LoRA fine-tuning of dense and MoE models from 1B to 1T+ parameters, including VLMs
-- Managed distributed training with fault tolerance
-- Downloadable trained weights
-- Open-source cookbook of recipes
-
-**Use cases:**
-- RL and SFT research without managing GPU clusters
-- Custom post-training algorithms on large open-weight models
+*Hugging Face's post-training library for transformer LLMs — SFT, GRPO, RLOO, DPO, KTO, reward modeling and distillation, with vLLM, PEFT and DeepSpeed integration.*
 
 ---
 
@@ -1460,24 +1204,38 @@ Unsloth Studio) are AGPL-3.0.
 
 ---
 
-## TRL (HuggingFace)
+## Tinker
 
-**URL:** https://huggingface.co/docs/trl
-**Repository:** https://github.com/huggingface/trl
-**llms.txt:** https://huggingface.co/docs/trl/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
+**URL:** https://thinkingmachines.ai/tinker/
+**Repository:** https://github.com/thinking-machines-lab/tinker-cookbook
+**llms.txt:** https://tinker-docs.thinkingmachines.ai/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas  |  Platforms: web
+**Tags:** training, fine-tuning, rl, lora, api
 
-*Hugging Face's post-training library for transformer LLMs — SFT, GRPO, RLOO, DPO, KTO, reward modeling and distillation, with vLLM, PEFT and DeepSpeed integration.*
+*Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs.*
 
----
+Tinker is a training API for researchers and developers doing LLM post-training. You
+write a simple loop that runs on a CPU-only machine, containing your data or RL
+environment, loss function and evals. You call `forward_backward`, `optim_step`,
+`sample` and `save_state`, and Tinker executes the exact computation efficiently on
+distributed GPUs, handling hardware failures transparently.
 
-## LlamaFactory
+It fine-tunes dense and mixture-of-experts open-weight models from 1B to 1T+
+parameters, including vision-language models, using LoRA rather than full
+fine-tuning. Trained weights can be downloaded and served elsewhere. The open-source
+Tinker Cookbook provides recipes for SFT, RL and distillation.
 
-**URL:** https://github.com/hiyouga/LlamaFactory
-**llms.txt:** https://github.com/hiyouga/LlamaFactory/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library
+**Features:**
+- Low-level primitives (forward_backward, optim_step, sample) with full control of the loop
+- Built-in and custom losses (cross-entropy, importance sampling, PPO, CISPO, DRO)
+- LoRA fine-tuning of dense and MoE models from 1B to 1T+ parameters, including VLMs
+- Managed distributed training with fault tolerance
+- Downloadable trained weights
+- Open-source cookbook of recipes
 
-*WebUI-based fine-tuning framework supporting 100+ models with LoRA, QLoRA, DPO, and more.*
+**Use cases:**
+- RL and SFT research without managing GPU clusters
+- Custom post-training algorithms on large open-weight models
 
 ---
 
@@ -1571,14 +1329,13 @@ server let coding agents call the platform directly.
 
 ---
 
-## Marker
+## LlamaParse
 
-**URL:** https://github.com/datalab-to/marker
-**Repository:** https://github.com/datalab-to/marker
-**llms.txt:** https://www.datalab.to/llms.txt (published)
-**License:** open-source  |  **Deployment:** library
+**URL:** https://www.llamaindex.ai/llamaparse
+**llms.txt:** https://developers.llamaindex.ai/llms.txt (published)
+**License:** commercial  |  **Deployment:** saas
 
-*Fast, accurate document conversion (PDF, images, Office, HTML, EPUB) to Markdown, JSON, chunks or HTML — tables, equations and structure preserved; code Apache-2.0, weights OpenRAIL-M with commercial limits.*
+*Hosted document parsing that is strong on layout and tables. As accurate as Reducto on redlined contracts, but several times dearer at its top level.*
 
 ---
 
@@ -1590,28 +1347,6 @@ server let coding agents call the platform directly.
 **License:** open-source  |  **Deployment:** local
 
 *Turns PDFs, scans and Office files into Markdown or structured JSON.*
-
----
-
-## Unstructured
-
-**URL:** https://unstructured.io
-**Repository:** https://github.com/Unstructured-IO/unstructured
-**llms.txt:** https://docs.unstructured.io/llms.txt (published)
-**License:** freemium  |  **Deployment:** library
-
-*Document ETL for GenAI — the open-source unstructured library plus the hosted Unstructured Transform API/MCP server, turning 65+ file types into RAG-ready elements and structured data.*
-
----
-
-## Docling
-
-**URL:** https://docling-project.github.io/docling/
-**Repository:** https://github.com/docling-project/docling
-**llms.txt:** https://docling-project.github.io/docling/llms.txt (missing)
-**License:** open-source  |  **Deployment:** library
-
-*Open-source document conversion toolkit (LF AI & Data, started at IBM Research) — PDF, Office, HTML, images, audio and more into Markdown/JSON for RAG and agents, with VLM and MCP support.*
 
 ---
 

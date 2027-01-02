@@ -77,21 +77,14 @@
 
 ## Vector Databases
 
-- [Chroma](https://www.trychroma.com): Open-source search infrastructure for AI — embedded, client-server or Chroma Cloud, with vector, full-text and (in Cloud) hybrid search. ✓
-  - llms.txt: https://docs.trychroma.com/llms.txt
-- [Milvus](https://milvus.io): Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute. ✓
-  - llms.txt: https://milvus.io/llms.txt
-- [Pinecone](https://www.pinecone.io): Managed serverless vector database plus Nexus knowledge engine and Assistant — Pinecone's "AI knowledge platform" for agents and RAG. ✓
-  - llms.txt: https://docs.pinecone.io/llms.txt
 - [Qdrant](https://qdrant.tech): Open-source, Rust-written vector database built for production scale — rich filtering, hybrid search, and multi-tenancy. ✓
   - llms.txt: https://qdrant.tech/llms.txt
 - [turbopuffer](https://turbopuffer.com): Serverless vector and full-text search engine built on object storage — fast, low-cost and scaling to 1T+ documents. ✓
   - llms.txt: https://turbopuffer.com/llms.txt
-- [Weaviate](https://weaviate.io): Open-source vector database with built-in ML modules, hybrid search, and first-class RAG tooling. ✓
-  - llms.txt: https://weaviate.io/llms.txt
-- [pgvector](https://github.com/pgvector/pgvector): Postgres extension adding vector similarity search — the "just use Postgres" option for RAG. ✗
-- [LanceDB](https://www.lancedb.com): Multimodal lakehouse and embedded vector database on the open Lance format — vector, full-text and hybrid search plus training-data curation. ✓
-  - llms.txt: https://www.lancedb.com/llms.txt
+- [Milvus](https://milvus.io): Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute. ✓
+  - llms.txt: https://milvus.io/llms.txt
+- [Vespa](https://vespa.ai): Search engine for the cases where ranking decides: your own ranking models, vector and text search in one query, and personal results at scale. ✓
+  - llms.txt: https://docs.vespa.ai/llms.txt
 
 ## RAG Frameworks
 
@@ -120,12 +113,8 @@
   - llms.txt: https://langfuse.com/llms.txt
 - [LangSmith](https://www.langchain.com/langsmith): Commercial observability, debugging, and evaluation platform for LLM and agent applications. ✓
   - llms.txt: https://docs.langchain.com/llms.txt
-- [Opik](https://www.comet.com/site/products/opik/): Open-source (Apache-2.0) tracing, evaluation and prompt optimization for LLM apps, RAG and agents, from Comet — self-host or cloud. ✓
-  - llms.txt: https://www.comet.com/docs/opik/llms.txt
 - [Arize Phoenix](https://arize.com/phoenix/): AI observability and evaluation platform built on OpenTelemetry — tracing, evals, prompt playground, datasets and experiments; self-host or Arize cloud. ✓
   - llms.txt: https://arize.com/docs/phoenix/llms.txt
-- [Weights & Biases](https://wandb.ai/site): ML experiment tracking (W&B Models) and LLM/agent tracing and evaluation (W&B Weave), now part of CoreWeave Forge. ✓
-  - llms.txt: https://docs.coreweave.com/llms.txt
 
 ## Evaluation
 
@@ -140,13 +129,12 @@
 
 ## Training & Fine-tuning
 
-- [Tinker](https://thinkingmachines.ai/tinker/): Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs. ✓
-  - llms.txt: https://tinker-docs.thinkingmachines.ai/llms.txt
-- [Unsloth](https://unsloth.ai): Open-source app and library to run and fine-tune models locally — about 2x faster training with ~70% less VRAM for LLMs, diffusion, TTS and embedding models. ✓
-  - llms.txt: https://unsloth.ai/docs/llms.txt
 - [TRL (HuggingFace)](https://huggingface.co/docs/trl): Hugging Face's post-training library for transformer LLMs — SFT, GRPO, RLOO, DPO, KTO, reward modeling and distillation, with vLLM, PEFT and DeepSpeed integration. ✓
   - llms.txt: https://huggingface.co/docs/trl/llms.txt
-- [LlamaFactory](https://github.com/hiyouga/LlamaFactory): WebUI-based fine-tuning framework supporting 100+ models with LoRA, QLoRA, DPO, and more. ✗
+- [Unsloth](https://unsloth.ai): Open-source app and library to run and fine-tune models locally — about 2x faster training with ~70% less VRAM for LLMs, diffusion, TTS and embedding models. ✓
+  - llms.txt: https://unsloth.ai/docs/llms.txt
+- [Tinker](https://thinkingmachines.ai/tinker/): Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs. ✓
+  - llms.txt: https://tinker-docs.thinkingmachines.ai/llms.txt
 
 ## Web Search for Agents
 
@@ -161,13 +149,10 @@
 
 - [Reducto](https://reducto.ai): Agentic document platform — classify, parse, extract, split and edit documents into LLM-ready content and structured JSON via API, CLI or MCP. ✓
   - llms.txt: https://docs.reducto.ai/llms.txt
-- [Marker](https://github.com/datalab-to/marker): Fast, accurate document conversion (PDF, images, Office, HTML, EPUB) to Markdown, JSON, chunks or HTML — tables, equations and structure preserved; code Apache-2.0, weights OpenRAIL-M with commercial limits. ✓
-  - llms.txt: https://www.datalab.to/llms.txt
+- [LlamaParse](https://www.llamaindex.ai/llamaparse): Hosted document parsing that is strong on layout and tables. As accurate as Reducto on redlined contracts, but several times dearer at its top level. ✓
+  - llms.txt: https://developers.llamaindex.ai/llms.txt
 - [MinerU](https://mineru.net): Turns PDFs, scans and Office files into Markdown or structured JSON. ✓
   - llms.txt: https://mineru.net/llms.txt
-- [Unstructured](https://unstructured.io): Document ETL for GenAI — the open-source unstructured library plus the hosted Unstructured Transform API/MCP server, turning 65+ file types into RAG-ready elements and structured data. ✓
-  - llms.txt: https://docs.unstructured.io/llms.txt
-- [Docling](https://docling-project.github.io/docling/): Open-source document conversion toolkit (LF AI & Data, started at IBM Research) — PDF, Office, HTML, images, audio and more into Markdown/JSON for RAG and agents, with VLM and MCP support. ✗
 
 ## Deployment & Hosting
 

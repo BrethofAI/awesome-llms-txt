@@ -1,0 +1,15 @@
+name: Vespa
+slug: vespa
+url: https://vespa.ai
+category: vector-dbs
+repository: https://github.com/vespa-engine/vespa
+llms_txt: https://docs.vespa.ai/llms.txt
+llms_full_txt: https://docs.vespa.ai/llms-full.txt
+llms_txt_status: published
+status: stub
+tagline: 'Search engine for the cases where ranking decides: your own ranking models, vector and text search in one query, and personal results at scale.'
+license: open-source
+deployment: self-hosted
+added: '2027-01-02'
+verified: '2027-01-02'
+rank: 4

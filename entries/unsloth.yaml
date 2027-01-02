@@ -5,50 +5,69 @@ repository: https://github.com/unslothai/unsloth
 llms_txt: https://unsloth.ai/docs/llms.txt
 llms_full_txt: https://unsloth.ai/docs/llms-full.txt
 llms_txt_status: published
-
 category: training
 subcategory: llm-fine-tuning
-
 tagline: Open-source app and library to run and fine-tune models locally — about 2x faster training with ~70% less VRAM for LLMs, diffusion, TTS and embedding models.
+description: 'Unsloth is a fine-tuning library that rewrites HuggingFace''s training
 
-description: |
-  Unsloth is a fine-tuning library that rewrites HuggingFace's training
   code with hand-tuned Triton kernels and careful memory management to
+
   achieve roughly 2x speedups and 70% memory savings versus vanilla
+
   Transformers + PEFT. It supports LoRA, QLoRA, full fine-tuning, and
+
   continued pretraining across Llama, Qwen, Mistral, Gemma, Phi, and most
+
   modern architectures.
 
+
   The project is known for free, working Colab notebooks that take users
+
   from zero to a fine-tuned model in under an hour — genuine entry-point
-  material for the LLM fine-tuning community. It's compatible with the
+
+  material for the LLM fine-tuning community. It''s compatible with the
+
   HuggingFace ecosystem: PEFT adapters, Trainer API, TRL DPO, datasets,
+
   and every output format (LoRA, merged, GGUF, AWQ) downstream tools
+
   expect.
 
+
   The core package is Apache-2.0; some optional components (such as
+
   Unsloth Studio) are AGPL-3.0.
 
+  '
 features:
-  - 2x faster LoRA, QLoRA and full fine-tuning vs vanilla Transformers, ~70% less VRAM
-  - Unsloth Desktop (native app), Unsloth Studio (web UI) and Unsloth Core (Python library)
-  - Trains LLMs, vision, diffusion, TTS and embedding models; RL via GRPO and TRL integration
-  - Multi-GPU and NVIDIA / AMD / Intel GPU, CPU and Vulkan support
-  - Export to GGUF, NVFP4, FP8, merged or LoRA-only formats
-  - Data Recipes for building datasets from PDFs, CSVs and DOCX files
-  - Free Colab notebooks for common fine-tuning recipes
-
+- 2x faster LoRA, QLoRA and full fine-tuning vs vanilla Transformers, ~70% less VRAM
+- Unsloth Desktop (native app), Unsloth Studio (web UI) and Unsloth Core (Python library)
+- Trains LLMs, vision, diffusion, TTS and embedding models; RL via GRPO and TRL integration
+- Multi-GPU and NVIDIA / AMD / Intel GPU, CPU and Vulkan support
+- Export to GGUF, NVFP4, FP8, merged or LoRA-only formats
+- Data Recipes for building datasets from PDFs, CSVs and DOCX files
+- Free Colab notebooks for common fine-tuning recipes
 use_cases:
-  - Fine-tuning LLMs on consumer GPUs (24GB and below)
-  - Cost-effective domain adaptation for internal applications
-  - Teaching / learning fine-tuning with working starter notebooks
-  - Rapid iteration on fine-tunes before scaling to multi-GPU
-  - Reducing training costs on cloud GPU providers
-
+- Fine-tuning LLMs on consumer GPUs (24GB and below)
+- Cost-effective domain adaptation for internal applications
+- Teaching / learning fine-tuning with working starter notebooks
+- Rapid iteration on fine-tunes before scaling to multi-GPU
+- Reducing training costs on cloud GPU providers
 license: open-source
 deployment: library
-platforms: [linux, windows, macos]
-tags: [fine-tuning, training, lora, qlora, unsloth, triton, python]
+platforms:
+- linux
+- windows
+- macos
+tags:
+- fine-tuning
+- training
+- lora
+- qlora
+- unsloth
+- triton
+- python
 maintainer: Unsloth AI
 added: 2026-04-24
 verified: '2026-11-12'
+rank: 2

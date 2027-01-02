@@ -5,50 +5,66 @@ repository: https://github.com/langfuse/langfuse
 llms_txt: https://langfuse.com/llms.txt
 llms_full_txt: https://langfuse.com/llms-full.txt
 llms_txt_status: published
-
 category: observability
 subcategory: open-source-llm-observability
-
 tagline: Open-source LLM engineering platform for tracing, evaluation, prompt management, and observability — self-host or cloud.
+description: 'Langfuse is an open-source AI engineering platform (acquired by
 
-description: |
-  Langfuse is an open-source AI engineering platform (acquired by
   ClickHouse, which kept it open source and self-hostable). It provides
+
   traces, evaluations, prompt versioning, datasets and cost tracking, with
+
   the core under the MIT license (enterprise features in `ee/` directories
+
   are commercially licensed) and a straightforward self-hosted option for
+
   teams that need data sovereignty.
 
+
   It integrates with LangChain, LangGraph, Llama-Index, OpenAI SDK,
+
   Anthropic SDK, LiteLLM, and any HTTP-based LLM call via its OpenTelemetry
+
   support. Traces capture full LLM inputs/outputs, tool calls, latencies,
+
   and costs. The prompt management UI lets product teams iterate on prompts
+
   outside of code and deploy changes without shipping releases.
 
+
   Langfuse publishes both `llms.txt` and `llms-full.txt` at well-known
+
   paths, making it easy for agents to answer questions about its APIs and
+
   usage patterns.
 
+  '
 features:
-  - Full trace capture (LLM calls, tool calls, sessions, users)
-  - Prompt management with versioning, labels, and A/B rollouts
-  - Dataset and evaluation runs (LLM-as-judge, custom, exact-match)
-  - Cost and latency analytics dashboards
-  - OpenTelemetry-based instrumentation; framework-agnostic
-  - Self-host (Docker Compose, Kubernetes) or Langfuse Cloud
-  - MIT-licensed core (enterprise `ee/` features under a commercial license)
-
+- Full trace capture (LLM calls, tool calls, sessions, users)
+- Prompt management with versioning, labels, and A/B rollouts
+- Dataset and evaluation runs (LLM-as-judge, custom, exact-match)
+- Cost and latency analytics dashboards
+- OpenTelemetry-based instrumentation; framework-agnostic
+- Self-host (Docker Compose, Kubernetes) or Langfuse Cloud
+- MIT-licensed core (enterprise `ee/` features under a commercial license)
 use_cases:
-  - Open-source observability for LLM apps
-  - Self-hosted deployments where data can't leave the org
-  - Prompt A/B testing and versioned rollouts
-  - Cost monitoring across many agents / features / users
-  - Replacing paid observability with a self-operated stack
-
+- Open-source observability for LLM apps
+- Self-hosted deployments where data can't leave the org
+- Prompt A/B testing and versioned rollouts
+- Cost monitoring across many agents / features / users
+- Replacing paid observability with a self-operated stack
 license: open-source
 deployment: self-hosted
-platforms: [linux]
-tags: [observability, tracing, open-source, self-hosted, evaluation, prompt-management]
+platforms:
+- linux
+tags:
+- observability
+- tracing
+- open-source
+- self-hosted
+- evaluation
+- prompt-management
 maintainer: Langfuse (ClickHouse)
 added: 2026-04-24
 verified: '2026-11-12'
+rank: 1

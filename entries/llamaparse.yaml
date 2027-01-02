@@ -1,0 +1,14 @@
+name: LlamaParse
+slug: llamaparse
+url: https://www.llamaindex.ai/llamaparse
+category: ocr-doc-parsing
+repository: null
+llms_txt: https://developers.llamaindex.ai/llms.txt
+llms_txt_status: published
+status: stub
+tagline: Hosted document parsing that is strong on layout and tables. As accurate as Reducto on redlined contracts, but several times dearer at its top level.
+license: commercial
+deployment: saas
+added: '2027-01-02'
+verified: '2027-01-02'
+rank: 2

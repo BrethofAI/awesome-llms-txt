@@ -2,7 +2,7 @@
 
 > A curated list of AI tools, platforms, and services that publish `llms.txt` — making them discoverable to AI agents doing research on behalf of human users.
 
-**69 entries** — 37 with full descriptions, 32 stubs. **66** currently publish a working `llms.txt`.
+**60 entries** — 32 with full descriptions, 28 stubs. **60** currently publish a working `llms.txt`.
 
 ## Why this list exists
 
@@ -35,15 +35,15 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 - [Workflow Tools](#workflow-tools) (2)
 - [Voice (STT / TTS)](#voice-stt--tts) (3)
 - [Image Generation](#image-generation) (3)
-- [Vector Databases](#vector-databases) (8)
+- [Vector Databases](#vector-databases) (4)
 - [RAG Frameworks](#rag-frameworks) (2)
 - [Agent Memory](#agent-memory) (2)
 - [Embeddings](#embeddings) (2)
-- [Observability](#observability) (5)
+- [Observability](#observability) (3)
 - [Evaluation](#evaluation) (4)
-- [Training & Fine-tuning](#training--fine-tuning) (4)
+- [Training & Fine-tuning](#training--fine-tuning) (3)
 - [Web Search for Agents](#web-search-for-agents) (3)
-- [OCR & Document Parsing](#ocr--document-parsing) (5)
+- [OCR & Document Parsing](#ocr--document-parsing) (3)
 - [Deployment & Hosting](#deployment--hosting) (5)
 - [Desktop Applications](#desktop-applications) (3)
 
@@ -133,28 +133,16 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 ## Vector Databases
 
-- **[Chroma](https://www.trychroma.com)** — ✅ llms.txt  
-  Open-source search infrastructure for AI — embedded, client-server or Chroma Cloud, with vector, full-text and (in Cloud) hybrid search.  
-  <sub>★ 30k · 1.5.9 (2026-05-05)</sub>
-- **[Milvus](https://milvus.io)** — ✅ llms.txt  
-  Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute.  
-  <sub>★ 47k · v3.0.8 (2026-12-16)</sub>
-- **[Pinecone](https://www.pinecone.io)** — ✅ llms.txt  
-  Managed serverless vector database plus Nexus knowledge engine and Assistant — Pinecone's "AI knowledge platform" for agents and RAG.
 - **[Qdrant](https://qdrant.tech)** — ✅ llms.txt  
   Open-source, Rust-written vector database built for production scale — rich filtering, hybrid search, and multi-tenancy.  
   <sub>★ 36.2k · v1.21.0 (2026-12-21)</sub>
 - **[turbopuffer](https://turbopuffer.com)** — ✅ llms.txt  
   Serverless vector and full-text search engine built on object storage — fast, low-cost and scaling to 1T+ documents.
-- **[Weaviate](https://weaviate.io)** — ✅ llms.txt  
-  Open-source vector database with built-in ML modules, hybrid search, and first-class RAG tooling.  
-  <sub>★ 17k · v1.41.3 (2026-12-10)</sub>
-- **[pgvector](https://github.com/pgvector/pgvector)** — ❌ llms.txt  
-  Postgres extension adding vector similarity search — the "just use Postgres" option for RAG.  
-  <sub>★ 24.1k · last push 2026-12-26</sub>
-- **[LanceDB](https://www.lancedb.com)** — ✅ llms.txt 🚧 stub  
-  Multimodal lakehouse and embedded vector database on the open Lance format — vector, full-text and hybrid search plus training-data curation.  
-  <sub>★ 12.2k · v0.42.1 (2026-11-30)</sub>
+- **[Milvus](https://milvus.io)** — ✅ llms.txt  
+  Open-source cloud-native vector database built for billion-scale similarity search with separation of storage and compute.  
+  <sub>★ 47k · v3.0.8 (2026-12-16)</sub>
+- **[Vespa](https://vespa.ai)** — ✅ llms.txt 🚧 stub  
+  Search engine for the cases where ranking decides: your own ranking models, vector and text search in one query, and personal results at scale.
 
 ## RAG Frameworks
 
@@ -187,15 +175,9 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
   <sub>★ 39.1k · v4.106.0 (2026-12-27)</sub>
 - **[LangSmith](https://www.langchain.com/langsmith)** — ✅ llms.txt  
   Commercial observability, debugging, and evaluation platform for LLM and agent applications.
-- **[Opik](https://www.comet.com/site/products/opik/)** — ✅ llms.txt  
-  Open-source (Apache-2.0) tracing, evaluation and prompt optimization for LLM apps, RAG and agents, from Comet — self-host or cloud.  
-  <sub>★ 23.7k · 2.5.16 (2026-12-24)</sub>
 - **[Arize Phoenix](https://arize.com/phoenix/)** — ✅ llms.txt 🚧 stub  
   AI observability and evaluation platform built on OpenTelemetry — tracing, evals, prompt playground, datasets and experiments; self-host or Arize cloud.  
   <sub>★ 12.8k · arize-phoenix-v23.3.0 (2026-12-23)</sub>
-- **[Weights & Biases](https://wandb.ai/site)** — ✅ llms.txt 🚧 stub  
-  ML experiment tracking (W&B Models) and LLM/agent tracing and evaluation (W&B Weave), now part of CoreWeave Forge.  
-  <sub>★ 11.4k · v0.32.0 (2026-12-19)</sub>
 
 ## Evaluation
 
@@ -212,18 +194,15 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 ## Training & Fine-tuning
 
-- **[Tinker](https://thinkingmachines.ai/tinker/)** — ✅ llms.txt  
-  Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs.  
-  <sub>★ 4.5k · v0.9.0 (2026-12-24)</sub>
-- **[Unsloth](https://unsloth.ai)** — ✅ llms.txt  
-  Open-source app and library to run and fine-tune models locally — about 2x faster training with ~70% less VRAM for LLMs, diffusion, TTS and embedding models.  
-  <sub>★ 85.5k · v0.1.942-beta (2026-12-24)</sub>
 - **[TRL (HuggingFace)](https://huggingface.co/docs/trl)** — ✅ llms.txt 🚧 stub  
   Hugging Face's post-training library for transformer LLMs — SFT, GRPO, RLOO, DPO, KTO, reward modeling and distillation, with vLLM, PEFT and DeepSpeed integration.  
   <sub>★ 20.1k · v1.20.0 (2026-12-09)</sub>
-- **[LlamaFactory](https://github.com/hiyouga/LlamaFactory)** — ❌ llms.txt 🚧 stub  
-  WebUI-based fine-tuning framework supporting 100+ models with LoRA, QLoRA, DPO, and more.  
-  <sub>★ 76.7k · v0.9.5 (2026-05-30)</sub>
+- **[Unsloth](https://unsloth.ai)** — ✅ llms.txt  
+  Open-source app and library to run and fine-tune models locally — about 2x faster training with ~70% less VRAM for LLMs, diffusion, TTS and embedding models.  
+  <sub>★ 85.5k · v0.1.942-beta (2026-12-24)</sub>
+- **[Tinker](https://thinkingmachines.ai/tinker/)** — ✅ llms.txt  
+  Training API from Thinking Machines — write the training loop in Python, run LoRA fine-tuning and RL on open-weight models from 1B to 1T+ parameters on managed GPUs.  
+  <sub>★ 4.5k · v0.9.0 (2026-12-24)</sub>
 
 ## Web Search for Agents
 
@@ -239,17 +218,10 @@ The `llms.txt` status is re-derived daily from what each URL actually serves —
 
 - **[Reducto](https://reducto.ai)** — ✅ llms.txt  
   Agentic document platform — classify, parse, extract, split and edit documents into LLM-ready content and structured JSON via API, CLI or MCP.
-- **[Marker](https://github.com/datalab-to/marker)** — ✅ llms.txt 🚧 stub  
-  Fast, accurate document conversion (PDF, images, Office, HTML, EPUB) to Markdown, JSON, chunks or HTML — tables, equations and structure preserved; code Apache-2.0, weights OpenRAIL-M with commercial limits.  
-  <sub>★ 41.4k · v2.2.1 (2026-12-07)</sub>
+- **[LlamaParse](https://www.llamaindex.ai/llamaparse)** — ✅ llms.txt 🚧 stub  
+  Hosted document parsing that is strong on layout and tables. As accurate as Reducto on redlined contracts, but several times dearer at its top level.
 - **[MinerU](https://mineru.net)** — ✅ llms.txt 🚧 stub  
   Turns PDFs, scans and Office files into Markdown or structured JSON.
-- **[Unstructured](https://unstructured.io)** — ✅ llms.txt 🚧 stub  
-  Document ETL for GenAI — the open-source unstructured library plus the hosted Unstructured Transform API/MCP server, turning 65+ file types into RAG-ready elements and structured data.  
-  <sub>★ 16k · 0.27.40 (2026-12-20)</sub>
-- **[Docling](https://docling-project.github.io/docling/)** — ❌ llms.txt 🚧 stub  
-  Open-source document conversion toolkit (LF AI & Data, started at IBM Research) — PDF, Office, HTML, images, audio and more into Markdown/JSON for RAG and agents, with VLM and MCP support.  
-  <sub>★ 72.5k · v2.159.2 (2026-12-23)</sub>
 
 ## Deployment & Hosting
 

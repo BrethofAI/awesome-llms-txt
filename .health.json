@@ -74,14 +74,6 @@
     "code": 200
    }
   },
-  "chroma": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "claude-code": {
    "fail_streak": 0,
    "last": {
@@ -137,14 +129,6 @@
     "code": 200
    },
    "ok_streak": 2
-  },
-  "docling": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
   },
   "dspy": {
    "fail_streak": 0,
@@ -242,14 +226,6 @@
    },
    "ok_streak": 2
   },
-  "lancedb": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "langfuse": {
    "fail_streak": 0,
    "last": {
@@ -274,14 +250,6 @@
    },
    "ok_streak": 2
   },
-  "llama-factory": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
   "llamaindex": {
    "fail_streak": 0,
    "last": {
@@ -290,15 +258,15 @@
    },
    "ok_streak": 2
   },
-  "lm-studio": {
+  "llamaparse": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
     "code": 200
-   },
-   "ok_streak": 2
+   }
   },
-  "marker": {
+  "lm-studio": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -386,31 +354,7 @@
    },
    "ok_streak": 2
   },
-  "opik": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "parallel": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "pgvector": {
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   },
-   "ok_streak": 0
-  },
-  "pinecone": {
    "fail_streak": 0,
    "last": {
     "state": "ok",
@@ -498,21 +442,21 @@
    },
    "ok_streak": 2
   },
-  "unstructured": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
   "vercel-ai-sdk": {
    "fail_streak": 0,
    "last": {
-    "state": "ok",
-    "code": 200
+    "state": "transient",
+    "code": -1
    },
    "ok_streak": 2
+  },
+  "vespa": {
+   "ok_streak": 1,
+   "fail_streak": 0,
+   "last": {
+    "state": "ok",
+    "code": 200
+   }
   },
   "vllm": {
    "fail_streak": 0,
@@ -523,22 +467,6 @@
    "ok_streak": 2
   },
   "voyage-ai": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "wandb": {
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   },
-   "ok_streak": 2
-  },
-  "weaviate": {
    "fail_streak": 0,
    "last": {
     "state": "ok",

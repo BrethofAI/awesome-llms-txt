@@ -1,0 +1,55 @@
+name: AI K-Stock Data (aikstockdata)
+slug: aikstockdata
+url: https://aikstockdata.com/en
+repository: https://github.com/na77tech-creator/aikstockdata
+llms_txt: https://aikstockdata.com/llms.txt
+llms_full_txt: https://aikstockdata.com/llms-full.txt
+llms_txt_status: published
+
+category: web-search-for-agents
+subcategory: financial-data-api
+
+tagline: Free, keyless Korean stock data API and remote MCP server — T+1 settled closes, DART filing receipt times, post-filing price paths and earnings for KOSPI, KOSDAQ and KONEX.
+
+description: |
+  AI K-Stock Data (aikstockdata.com) is run by SB Co., Ltd. in Seoul. Every trading
+  day, around 18:30 KST, it publishes JSON files built from Korean public-sector
+  data: T+1 settled closing prices, market caps and volumes for 2,774 KOSPI, KOSDAQ
+  and KONEX stocks, DART regulatory filings with receipt times (HH:MM KST — the
+  public filing API gives the date only), the median market-adjusted price path
+  after each filing type, and quarterly and provisional earnings.
+
+  For AI agents it offers a hosted remote MCP server at
+  https://mcp.aikstockdata.com/mcp (Streamable HTTP, no authentication, 12
+  read-only tools including get_today, search_stock, get_stock, get_disclosures,
+  get_disclosure_impact, get_earnings, get_history and get_earnings_calendar),
+  open JSON and CSV endpoints with no API key and no quota, an OpenAPI 3.1 spec,
+  JSON Schemas, llms.txt and llms-full.txt, and a dated dataset on Hugging Face and
+  Kaggle. The server source is MIT-licensed on GitHub.
+
+  Data is end-of-day only: no real-time or intraday quotes, no investor-type flows,
+  no forward PER and no sector classification. Data published under /data/public/
+  may be quoted and used for non-commercial purposes with attribution; commercial
+  redistribution is not permitted. Filing explanations are written in Korean, while
+  field names are English-friendly.
+
+features:
+  - Remote MCP server (Streamable HTTP, no authentication) with 12 read-only tools for Korean stock data
+  - T+1 settled closing prices, market caps and volumes for 2,774 KOSPI, KOSDAQ and KONEX stocks
+  - DART regulatory filings with receipt times (HH:MM KST) and the median price path after each filing type
+  - Quarterly and provisional earnings, an earnings calendar, and growth and 52-week rankings
+  - Free JSON and CSV endpoints, OpenAPI 3.1, JSON Schemas, llms.txt and llms-full.txt, no API key
+
+use_cases:
+  - An agent answers "what did Samsung Electronics report and file this week" from settled closes and DART filings
+  - A quant researcher downloads daily closes, earnings and filing receipt times for Korean stocks as JSON or CSV
+  - A Claude or ChatGPT user adds the remote MCP server as a custom connector to look up Korean stocks
+
+license: commercial
+deployment: saas
+platforms: [web]
+tags: [finance, stocks, korea, kospi, kosdaq, dart, filing, market-data, mcp, llms-txt, openapi]
+
+maintainer: SB Co., Ltd.
+added: 2026-12-26
+verified: '2026-12-26'

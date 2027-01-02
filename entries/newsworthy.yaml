@@ -1,0 +1,11 @@
+name: Newsworthy
+slug: newsworthy
+url: https://newsworthy-indol.vercel.app/
+llms_txt: https://newsworthy-indol.vercel.app/llms.txt
+llms_txt_status: published
+status: stub
+category: web-search-for-agents
+tagline: World news rated by significance, as one JSON reading with a 1 to 10 score and source links.
+license: freemium
+deployment: saas
+added: 2026-12-29
